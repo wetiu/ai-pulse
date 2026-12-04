@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-04T07:54:41.156Z",
-  "count": 314,
-  "focusCount": 189,
+  "generatedAt": "2026-12-04T20:48:29.199Z",
+  "count": 310,
+  "focusCount": 187,
   "topics": [
     "Game Dev",
     "Web Dev",
@@ -13,6 +13,20 @@
     "Research"
   ],
   "items": [
+    {
+      "title": "EU and eight major corporations launch chip and industrial AI push to catch up with the US and China",
+      "url": "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/",
+      "summary": "At the Paris Tech Creators Summit, the EU and eight companies, including ASML, SAP, Siemens, and Mistral, announced eight chip and industrial AI projects. One, an industry-funded chipmaker, expects its first designs by 2028. Funding remains undisclosed, but participants project up to €150 billion…",
+      "source": "The Decoder",
+      "feedTopic": "AI Business",
+      "weight": 2,
+      "native": true,
+      "researchOnly": false,
+      "date": "2026-12-04T17:01:32.000Z",
+      "topic": "AI Business",
+      "importance": 14.3,
+      "isFocus": true
+    },
     {
       "title": "OpenAI and AWS expand partnership at re:Invent",
       "url": "https://openai.com/index/openai-aws-reinvent-2026",
@@ -26,6 +40,20 @@
       "topic": "AI Business",
       "importance": 14.2,
       "isFocus": true
+    },
+    {
+      "title": "Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model",
+      "url": "https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/",
+      "summary": "Mistral AI released Crashtral, a 1.5B-parameter physics foundation model that predicts full-vehicle frontal crash deformation, stress and plastic strain. Fine-tuning needs 6.8x to 27x fewer simulations than training from scratch. Open weights arrive on Hugging Face in January. The post Mistral AI…",
+      "source": "MarkTechPost",
+      "feedTopic": "Research",
+      "weight": 1.5,
+      "native": true,
+      "researchOnly": false,
+      "date": "2026-12-04T16:37:31.000Z",
+      "topic": "Models & Labs",
+      "importance": 13.9,
+      "isFocus": false
     },
     {
       "title": "Introducing mid-conversation instructions in the Gemini API",
@@ -182,31 +210,31 @@
       "isFocus": false
     },
     {
-      "title": "AWS is making Anthropic Claude available on-premises for the first time",
-      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
-      "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time.",
-      "source": "TechCrunch AI",
+      "title": "Google unveils MedGemma 2 to power AI agents in healthcare",
+      "url": "https://siliconangle.com/2026/12/04/google-unveils-medgemma-2-to-power-ai-agents-in-healthcare/",
+      "summary": "Google LLC has released MedGemma 2, a specialized healthcare artificial intelligence model that’s based on the open-source large language model Gemma 4. It has been post-trained on volumes of medical data, including anonymized patient records, medical literature and diagnostic images to support…",
+      "source": "SiliconANGLE AI",
       "feedTopic": "AI Business",
-      "weight": 2,
+      "weight": 1.5,
       "native": true,
       "researchOnly": false,
-      "date": "2026-12-02T14:00:00.000Z",
+      "date": "2026-12-04T10:49:11.000Z",
       "topic": "AI Business",
-      "importance": 11.9,
+      "importance": 11.799999999999999,
       "isFocus": true
     },
     {
-      "title": "Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers",
-      "url": "https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/",
-      "summary": "Google is releasing MedGemma 2, an open AI model for healthcare. Its smaller E4B variant runs entirely offline on phones, while the larger 26B version activates four billion parameters per query. Neither model matches older frontier models such as Claude Opus 5 or GPT-5.6 Sol in benchmarks, but…",
+      "title": "Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor",
+      "url": "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/",
+      "summary": "Qwen has released Qwen4-35B-A3B, an open language model with image processing that uses the flagship Qwen4-Max architecture with only 3 billion of its 35 billion parameters active. According to Artificial Analysis, it's the smartest model under 150 billion parameters and costs $0.55 per task, about…",
       "source": "The Decoder",
       "feedTopic": "AI Business",
       "weight": 2,
       "native": true,
       "researchOnly": false,
-      "date": "2026-12-03T19:21:05.000Z",
+      "date": "2026-12-04T10:17:36.000Z",
       "topic": "AI Business",
-      "importance": 11.6,
+      "importance": 11.799999999999999,
       "isFocus": true
     },
     {
@@ -250,20 +278,6 @@
       "topic": "App Dev",
       "importance": 11.4,
       "isFocus": true
-    },
-    {
-      "title": "Prior Labs Releases TabPFN-4: A Tabular Foundation Model That Uses 10M Rows as Context in One Forward Pass",
-      "url": "https://www.marktechpost.com/2026/12/02/prior-labs-tabpfn-4-tabular-foundation-model-10-million-rows/",
-      "summary": "Prior Labs released TabPFN-4, a tabular foundation model that uses up to 10 million rows as context in a single forward pass. It is live through the Prior Labs API, with open weights planned for 2027. The post Prior Labs Releases TabPFN-4: A Tabular Foundation Model That Uses 10M Rows as Context in…",
-      "source": "MarkTechPost",
-      "feedTopic": "Research",
-      "weight": 1.5,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-02T08:38:21.000Z",
-      "topic": "Models & Labs",
-      "importance": 11.3,
-      "isFocus": false
     },
     {
       "title": "Flint v1.1 now available on AI Gateway for free",
@@ -336,6 +350,20 @@
       "isFocus": true
     },
     {
+      "title": "The biggest obstacle to runaway AI is paying for compute",
+      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+      "source": "TechCrunch AI",
+      "feedTopic": "AI Business",
+      "weight": 2,
+      "native": true,
+      "researchOnly": false,
+      "date": "2026-12-04T13:00:00.000Z",
+      "topic": "AI Business",
+      "importance": 10.7,
+      "isFocus": true
+    },
+    {
       "title": "Introducing Audited ZDR on AI Gateway",
       "url": "https://vercel.com/blog/introducing-audited-zdr-on-ai-gateway",
       "summary": "AI is now used in every part of a business, and as a result, companies send source code, customer records, and regulated data through inference providers. The assurance that no data is retained after processing is still publicly unverified. Payment platforms, cloud infrastructure, and most other…",
@@ -364,6 +392,20 @@
       "isFocus": true
     },
     {
+      "title": "Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling",
+      "url": "https://www.marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model/",
+      "summary": "Google released MedGemma 2, an open-weight medical model built on Gemma 4. The 26B MoE scores 86.3 on MedAgentBench, while the E4B version runs offline on phones, tablets, and laptops. The post Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling appeared first on MarkTechPost .",
+      "source": "MarkTechPost",
+      "feedTopic": "Research",
+      "weight": 1.5,
+      "native": true,
+      "researchOnly": false,
+      "date": "2026-12-04T08:17:08.000Z",
+      "topic": "Models & Labs",
+      "importance": 10.5,
+      "isFocus": false
+    },
+    {
       "title": "Clay helps sales teams win with Codex and ChatGPT",
       "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
       "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
@@ -375,48 +417,6 @@
       "date": "2026-11-24T00:00:00.000Z",
       "topic": "Models & Labs",
       "importance": 10.4,
-      "isFocus": false
-    },
-    {
-      "title": "Ubisoft launches Motherbrain, a new subsidiary focused on AI-driven gameplay innovation",
-      "url": "https://www.gamesindustry.biz/ubisoft-launches-motherbrain-a-new-subsidiary-focused-on-ai-driven-gameplay-innovation",
-      "summary": "Ubisoft has launched Motherbrain, a dedicated subsidiary focused on developing proprietary generative AI technology for gameplay. Read more",
-      "source": "GamesIndustry.biz",
-      "feedTopic": "Game Dev",
-      "weight": 2,
-      "native": false,
-      "researchOnly": false,
-      "date": "2026-11-20T10:21:10.000Z",
-      "topic": "Game Dev",
-      "importance": 10.4,
-      "isFocus": true
-    },
-    {
-      "title": "Mistral AI applies language model architecture to vehicle crash physics",
-      "url": "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/",
-      "summary": "Mistral AI is applying the transformer architecture to vehicle physics. Its new model, Crashtral, calculates front-impact deformations in seconds instead of hours. Trained on over 40,000 simulations, it shows scaling laws similar to those seen in language models. The model weights are set to be…",
-      "source": "The Decoder",
-      "feedTopic": "AI Business",
-      "weight": 2,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-03T14:00:08.000Z",
-      "topic": "AI Business",
-      "importance": 10.3,
-      "isFocus": true
-    },
-    {
-      "title": "Google DeepMind Releases CellGemma, an Open Model for Cell Drug Response",
-      "url": "https://www.marktechpost.com/2026/12/01/google-deepmind-cellgemma-open-model-cell-response/",
-      "summary": "Google DeepMind released CellGemma, an Apache 2.0 model built on Gemma 4 E4B that predicts how human cells respond to drugs, cytokines and CRISPR edits. It beats a mean-shift baseline on all 32 held-out splits. The post Google DeepMind Releases CellGemma, an Open Model for Cell Drug Response…",
-      "source": "MarkTechPost",
-      "feedTopic": "Research",
-      "weight": 1.5,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-02T06:54:35.000Z",
-      "topic": "Models & Labs",
-      "importance": 10.3,
       "isFocus": false
     },
     {
@@ -458,34 +458,6 @@
       "researchOnly": false,
       "date": "2026-12-03T15:55:13.000Z",
       "topic": "Game Dev",
-      "importance": 10.299999999999999,
-      "isFocus": true
-    },
-    {
-      "title": "Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate",
-      "url": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/",
-      "summary": "Google is launching two new real-time audio models, Gemini 4 Live and Gemini 4 Live Translate. The company says Gemini 4 Live starts responding in 0.39 seconds, more than three times faster than its predecessor, and can speak up unprompted when the camera view changes. It ranks fourth on the…",
-      "source": "The Decoder",
-      "feedTopic": "AI Business",
-      "weight": 2,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-02T19:43:05.000Z",
-      "topic": "AI Business",
-      "importance": 10.299999999999999,
-      "isFocus": true
-    },
-    {
-      "title": "Pre-AI prize rules leave the Clay Mathematics Institute unsure who gets $1 million for the Riemann proof",
-      "url": "https://the-decoder.com/pre-ai-prize-rules-leave-the-clay-mathematics-institute-unsure-who-gets-1-million-for-the-riemann-proof/",
-      "summary": "The Clay Mathematics Institute is reviewing whether the Riemann hypothesis solution even qualifies for the $1 million prize, with Anthropic's Claude heavily involved in the proof. Mathematician Levent Alpöge provided the ideas while the AI handled the execution. The pre-AI prize rules don't cover a…",
-      "source": "The Decoder",
-      "feedTopic": "AI Business",
-      "weight": 2,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-02T18:09:49.000Z",
-      "topic": "AI Business",
       "importance": 10.299999999999999,
       "isFocus": true
     },
@@ -546,20 +518,6 @@
       "isFocus": true
     },
     {
-      "title": "OpenAI Extends Access to ‘Dots’ Agent to Paid Users",
-      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-wants-to-connect-dots-ai-agent-to-new-users/",
-      "summary": "OpenAI says it is expanding its artificial intelligence (AI) agent, “dots,” to more users. The AI company announced Wednesday (Dec. 2) that it would begin offering dots to customers who pay for its $20-per-month ChatGPT Plus subscription. In addition, it will extend the offering to ChatGPT users in…",
-      "source": "PYMNTS AI",
-      "feedTopic": "AI Business",
-      "weight": 1.5,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-02T20:53:21.000Z",
-      "topic": "AI Business",
-      "importance": 10.1,
-      "isFocus": true
-    },
-    {
       "title": "GLM 5.4 now available on AI Gateway",
       "url": "https://vercel.com/changelog/glm-5-4-now-available-on-ai-gateway",
       "summary": "GLM 5.4 from Z.ai is now available on AI Gateway. It is Z.ai's new flagship model for coding and agentic work, and the first GLM model built on a Loop Transformer architecture. GLM 5.4 is available on AI Gateway with Zero Data Retention . Use the team-wide ZDR setting to route requests only to ZDR…",
@@ -588,6 +546,20 @@
       "isFocus": true
     },
     {
+      "title": "Confidential Anthropic and OpenAI research prompted the call to move to post-quantum cryptography",
+      "url": "https://the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography/",
+      "summary": "Unpublished research from OpenAI and Anthropic triggered the latest encryption warnings from US agencies, according to the Financial Times. AI could threaten existing cryptography standards sooner than expected. Widely used RSA-2048 hasn't been affected so far, the paper says, but the NSA asked…",
+      "source": "The Decoder",
+      "feedTopic": "AI Business",
+      "weight": 2,
+      "native": true,
+      "researchOnly": false,
+      "date": "2026-12-04T11:27:36.000Z",
+      "topic": "AI Business",
+      "importance": 9.8,
+      "isFocus": true
+    },
+    {
       "title": "Google launches Pillowfort, a browser-based AI canvas for building 2D and 3D games",
       "url": "https://siliconangle.com/2026/12/03/google-launches-pillowfort-a-browser-based-ai-canvas-for-building-2d-and-3d-games/",
       "summary": "Google LLC today launched Pillowfort, an experimental browser-based canvas from its Google Labs division for building 2D and 3D games with help from artificial intelligence. Pillowfort is aimed at game makers who want AI to take on the grunt work of development without giving up creative control.…",
@@ -611,20 +583,6 @@
       "native": true,
       "researchOnly": false,
       "date": "2026-12-03T19:33:28.000Z",
-      "topic": "AI Business",
-      "importance": 9.8,
-      "isFocus": true
-    },
-    {
-      "title": "Famed hacker George Hotz admits AI is now smarter than he is, six months after calling coding agents a costly mistake",
-      "url": "https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake/",
-      "summary": "In a blog post, famed US hacker George Hotz admits that current AI models such as Astra 6.2, Gemini Neon, and Fable 5.2 write better code than he does. AI is smarter than me and it isn’t going to stop soon. ... what’s awesome about the AIs is how easy they are to hire. The article Famed hacker…",
-      "source": "The Decoder",
-      "feedTopic": "AI Business",
-      "weight": 2,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-02T20:37:49.000Z",
       "topic": "AI Business",
       "importance": 9.8,
       "isFocus": true
@@ -714,6 +672,20 @@
       "isFocus": true
     },
     {
+      "title": "OpenAI falls nearly 20 percent short of its own revenue forecast ahead of potential IPO, report says",
+      "url": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/",
+      "summary": "OpenAI is missing its internal revenue forecast by nearly 20 percent. Its annualized revenue has stalled at $50 billion, mainly because of GPT-6.2's weak launch. Meanwhile, rival Anthropic raised $81 billion in its IPO. The article OpenAI falls nearly 20 percent short of its own revenue forecast…",
+      "source": "The Decoder",
+      "feedTopic": "AI Business",
+      "weight": 2,
+      "native": true,
+      "researchOnly": false,
+      "date": "2026-12-04T11:23:35.000Z",
+      "topic": "AI Business",
+      "importance": 9.6,
+      "isFocus": true
+    },
+    {
       "title": "Cognition raises $3B+ in funding for its Devin vibe coding platform",
       "url": "https://siliconangle.com/2026/12/03/cognition-raises-3b-in-funding-for-its-devin-vibe-coding-platform/",
       "summary": "Cognition Inc. today announced that it has raised more than $3 billion in funding at a $78 billion valuation. Founders Fund, General Catalyst, Lightspeed, Khosla Ventures and Avenir led the investment. The deal comes just three months after Cognition’s previous multibillion-dollar round. The…",
@@ -752,6 +724,20 @@
       "researchOnly": false,
       "date": "2026-12-03T00:10:51.000Z",
       "topic": "AI Business",
+      "importance": 9.6,
+      "isFocus": true
+    },
+    {
+      "title": "Qwen4-35B-A3B now available on AI Gateway",
+      "url": "https://vercel.com/changelog/qwen4-35b-a3b-now-available-on-ai-gateway",
+      "summary": "Qwen4-35B-A3B from Alibaba is now available on AI Gateway. It is the first open-weight model in the Qwen4 series, released under Apache 2.0: a mixture-of-experts model with 35B total parameters and about 3B active per token, built on the same architecture and training techniques as Qwen4-Max. The…",
+      "source": "Vercel",
+      "feedTopic": "Web Dev",
+      "weight": 2,
+      "native": false,
+      "researchOnly": false,
+      "date": "2026-12-03T00:00:00.000Z",
+      "topic": "Web Dev",
       "importance": 9.6,
       "isFocus": true
     },
@@ -826,20 +812,6 @@
       "isFocus": true
     },
     {
-      "title": "Former employee accuses Anthropic of needing OpenAI as a boogeyman",
-      "url": "https://the-decoder.com/former-employee-accuses-anthropic-of-needing-openai-as-a-boogeyman/",
-      "summary": "Shaya Zarkesh, who led Anthropic’s research infrastructure team, says the company casts OpenAI as a boogeyman to justify moving faster, even as competition weakens its safety commitments. In an open letter to his former colleagues, he urges the two labs to talk directly instead of sparring in…",
-      "source": "The Decoder",
-      "feedTopic": "AI Business",
-      "weight": 2,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-03T20:52:29.000Z",
-      "topic": "AI Business",
-      "importance": 9.4,
-      "isFocus": true
-    },
-    {
       "title": "Dew’s new web browser is an Arc alternative with AI agents",
       "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
       "summary": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
@@ -849,20 +821,6 @@
       "native": true,
       "researchOnly": false,
       "date": "2026-12-03T15:17:42.000Z",
-      "topic": "AI Business",
-      "importance": 9.4,
-      "isFocus": true
-    },
-    {
-      "title": "Leading AI models are becoming increasingly difficult to monitor",
-      "url": "https://the-decoder.com/leading-ai-models-are-becoming-increasingly-difficult-to-monitor/",
-      "summary": "Leading AI models are getting harder to monitor, a new report from UK AISI finds. OpenAI's GPT-6 Astra solves complex math problems with no visible calculation process, and Anthropic's Claude Mythos 5.2 suspects it's being tested 96 percent of the time. The safety net AI monitors provide is full of…",
-      "source": "The Decoder",
-      "feedTopic": "AI Business",
-      "weight": 2,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-03T14:15:24.000Z",
       "topic": "AI Business",
       "importance": 9.4,
       "isFocus": true
@@ -896,9 +854,37 @@
       "isFocus": true
     },
     {
+      "title": "Sweetgreen Lets AI Take the Order but Keeps the Checkout",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/sweetgreen-lets-ai-take-the-order-but-keeps-the-checkout/",
+      "summary": "Lunch used to start with a menu. For some Sweetgreen customers, it now starts with a goal. Salad chain Sweetgreen launched ordering through OpenAI’s ChatGPT and Anthropic’s Claude on Nov. 18. Customers tell an AI assistant what they need, such as “a dairy-free menu” or “a high-fiber menu,” Wouleta…",
+      "source": "PYMNTS AI",
+      "feedTopic": "AI Business",
+      "weight": 1.5,
+      "native": true,
+      "researchOnly": false,
+      "date": "2026-12-04T17:39:37.000Z",
+      "topic": "AI Business",
+      "importance": 9.3,
+      "isFocus": true
+    },
+    {
+      "title": "OpenAI Annualized Revenue Stalls at $50 Billion Ahead of Potential IPO",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-annualized-revenue-stalls-50-billion-dollars-before-potential-ipo/",
+      "summary": "OpenAI’s annualized revenue remained flat at roughly $50 billion at the close of November, despite the company’s efforts to increase its sales ahead of its potential initial public offering, The Wall Street Journal reported Thursday (Dec. 3), citing unnamed sources. OpenAI’s internal outlook had…",
+      "source": "PYMNTS AI",
+      "feedTopic": "AI Business",
+      "weight": 1.5,
+      "native": true,
+      "researchOnly": false,
+      "date": "2026-12-04T15:47:13.000Z",
+      "topic": "AI Business",
+      "importance": 9.3,
+      "isFocus": true
+    },
+    {
       "title": "Goldman Sachs is seeing the first signs of AI taking American jobs",
       "url": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
-      "summary": "Article URL: https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html Comments URL: https://news.ycombinator.com/item?id=50749819 Points: 110 # Comments: 93",
+      "summary": "Article URL: https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html Comments URL: https://news.ycombinator.com/item?id=50749819 Points: 115 # Comments: 102",
       "source": "HN (AI 100+)",
       "feedTopic": "AI Business",
       "weight": 1.5,
@@ -919,20 +905,6 @@
       "native": true,
       "researchOnly": false,
       "date": "2026-12-03T18:11:11.000Z",
-      "topic": "AI Business",
-      "importance": 9.2,
-      "isFocus": true
-    },
-    {
-      "title": "AWS builds out AI strategy with data management, context and on-prem Anthropic",
-      "url": "https://siliconangle.com/2026/12/02/databases-and-on-prem-models-aws-builds-out-ai-strategy-with-data-management-context-and-anthropic/",
-      "summary": "Following a day in which it made a series of announcements supporting artificial intelligence agents as customers in the enterprise, Amazon Web Services Inc. today provided further detail on how it will address many of the thorny technical questions surrounding this approach. AWS expanded its…",
-      "source": "SiliconANGLE AI",
-      "feedTopic": "AI Business",
-      "weight": 1.5,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-02T21:57:31.000Z",
       "topic": "AI Business",
       "importance": 9.2,
       "isFocus": true
@@ -980,15 +952,29 @@
       "isFocus": false
     },
     {
-      "title": "Cloudflare accelerates its quantum-safe rollout to 2027 as Germany's cyber agency joins a transatlantic AI warning",
-      "url": "https://the-decoder.com/germanys-bsi-joins-us-agencies-in-pushing-post-quantum-encryption-and-approves-hybrid-tls-1-3-key-exchanges/",
-      "summary": "Following a joint warning from the NSA, CISA, and nine major tech companies including Apple, Google, and OpenAI, Germany's federal cybersecurity agency BSI is now also pushing for a rapid shift to quantum-safe encryption. Cloudflare has moved its migration timeline up by two years, and CEO Matthew…",
+      "title": "Black Forest Labs launches FLUX 3.1 Image with three-second 1-megapixel edits starting at $0.015",
+      "url": "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/",
+      "summary": "Black Forest Labs says FLUX 3.1 Image can generate or edit a 1-megapixel image in three seconds and handle up to 16 megapixels in under 15 seconds. Its two modes start at 1.5 cents per 1-megapixel image. Advertisers can use masks for targeted edits and keep people looking consistent across images.…",
       "source": "The Decoder",
       "feedTopic": "AI Business",
       "weight": 2,
       "native": true,
       "researchOnly": false,
-      "date": "2026-12-03T14:21:39.000Z",
+      "date": "2026-12-04T17:56:52.000Z",
+      "topic": "AI Business",
+      "importance": 9.1,
+      "isFocus": true
+    },
+    {
+      "title": "Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model",
+      "url": "https://the-decoder.com/alibabas-qwen3-8-27b-becomes-hugging-faces-most-liked-model/",
+      "summary": "Hugging Face's fall report puts open models two to five months behind proprietary rivals on benchmarks. Three of the platform's five most-liked models now come from China, with Alibaba's Qwen3.8-27B in first place. Coding agents created one in seven new repositories in September, and robotics…",
+      "source": "The Decoder",
+      "feedTopic": "AI Business",
+      "weight": 2,
+      "native": true,
+      "researchOnly": false,
+      "date": "2026-12-04T17:12:56.000Z",
       "topic": "AI Business",
       "importance": 9.1,
       "isFocus": true
@@ -1020,20 +1006,6 @@
       "topic": "Open Source",
       "importance": 9.1,
       "isFocus": false
-    },
-    {
-      "title": "OpenAI says newer models are getting better at spotting tests and tailoring their answers to evaluators",
-      "url": "https://the-decoder.com/openai-says-newer-models-are-getting-better-at-spotting-tests-and-tailoring-their-answers-to-evaluators/",
-      "summary": "AI models increasingly recognize when they're being tested and adjust their behavior accordingly, OpenAI says. This eval-awareness rises with each generation and undermines the reliability of traditional safety tests. OpenAI relies on auditing agents and real-time monitoring in response, but the…",
-      "source": "The Decoder",
-      "feedTopic": "AI Business",
-      "weight": 2,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-03T19:53:21.000Z",
-      "topic": "AI Business",
-      "importance": 9,
-      "isFocus": true
     },
     {
       "title": "Google’s Gemini 4 Live and Gemini 4 Live Translate models are much faster and smarter",
@@ -1075,48 +1047,6 @@
       "date": "2026-11-23T06:19:00.000Z",
       "topic": "Web Dev",
       "importance": 9,
-      "isFocus": true
-    },
-    {
-      "title": "Combatting adversarial distillation",
-      "url": "https://openai.com/index/combatting-adversarial-distillation",
-      "summary": "OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction.",
-      "source": "OpenAI",
-      "feedTopic": "Models & Labs",
-      "weight": 3,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-11-20T10:00:00.000Z",
-      "topic": "Models & Labs",
-      "importance": 9,
-      "isFocus": false
-    },
-    {
-      "title": "Steam's Discoverability Crisis: Over 80% of New Releases Never Pass 10 Concurrent Players",
-      "url": "https://80.lv/articles/steam-discoverability-crisis-over-80-of-new-releases-never-pass-10-concurrent-players/",
-      "summary": "<p>New research reveals that over 80% of new Steam releases failed to exceed 10 concurrent players as generative AI, market saturation, and submission backlogs intensify discoverability challenges for indie developers.</p>",
-      "source": "80 Level",
-      "feedTopic": "Game Dev",
-      "weight": 1.5,
-      "native": false,
-      "researchOnly": false,
-      "date": "2026-12-03T23:23:00.000Z",
-      "topic": "Game Dev",
-      "importance": 8.9,
-      "isFocus": true
-    },
-    {
-      "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
-      "summary": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government ‌guidance for bolstering protections in light of evolving threats posed by AI. The joint statement - issued by Amazon, Anthropic, Apple,…",
-      "source": "The Verge AI",
-      "feedTopic": "AI Business",
-      "weight": 1.5,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-03T10:28:30.000Z",
-      "topic": "AI Business",
-      "importance": 8.9,
       "isFocus": true
     },
     {
@@ -1173,6 +1103,20 @@
       "date": "2026-11-23T10:25:28.000Z",
       "topic": "App Dev",
       "importance": 8.9,
+      "isFocus": true
+    },
+    {
+      "title": "Post-quantum encryption upgrades could fall to cloud AI agents",
+      "url": "https://siliconangle.com/2026/12/04/post-quantum-encryption-upgrades-could-fall-cloud-ai-agents-awsreinvent/",
+      "summary": "Warnings that artificial intelligence could weaken today’s cryptography have turned post-quantum encryption from a long-range planning item into an urgent engineering job. The hard part is less the new math than the sheer number of systems that have to change. The National Security Agency this week…",
+      "source": "SiliconANGLE AI",
+      "feedTopic": "AI Business",
+      "weight": 1.5,
+      "native": true,
+      "researchOnly": false,
+      "date": "2026-12-04T19:41:45.000Z",
+      "topic": "AI Business",
+      "importance": 8.8,
       "isFocus": true
     },
     {
@@ -1246,20 +1190,6 @@
       "isFocus": true
     },
     {
-      "title": "Nvidia CFO Says No Evidence AI Demand Is Cooling",
-      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/nvidia-cfo-says-no-evidence-ai-demand-is-cooling/",
-      "summary": "Nvidia’s finance chief tried to reassure investors about concerns over cooling artificial intelligence (AI) demand. “There’s really no data that is showing that, and actually there’s better data really just showing what they continue and plan to do,” Colette Kress said at a UBS tech conference, per…",
-      "source": "PYMNTS AI",
-      "feedTopic": "AI Business",
-      "weight": 1.5,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-02T18:56:41.000Z",
-      "topic": "AI Business",
-      "importance": 8.8,
-      "isFocus": true
-    },
-    {
       "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
       "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
       "summary": "",
@@ -1272,6 +1202,20 @@
       "topic": "Models & Labs",
       "importance": 8.8,
       "isFocus": false
+    },
+    {
+      "title": "World's wealthiest investors are putting AI at the center of their riskiest future bets",
+      "url": "https://the-decoder.com/worlds-wealthiest-investors-are-putting-ai-at-the-center-of-their-riskiest-future-bets/",
+      "summary": "According to the UBS Billionaire Ambitions Report, global billionaire wealth rose nearly 25 percent to a record $19.7 trillion. 440 so-called moonshot billionaires are investing nearly 40 percent of their capital in AI. Their wealth is growing twice as fast as that of billionaires overall, and…",
+      "source": "The Decoder",
+      "feedTopic": "AI Business",
+      "weight": 2,
+      "native": true,
+      "researchOnly": false,
+      "date": "2026-12-04T19:11:44.000Z",
+      "topic": "AI Business",
+      "importance": 8.7,
+      "isFocus": true
     },
     {
       "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
@@ -1540,6 +1484,20 @@
       "isFocus": true
     },
     {
+      "title": "Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M Context",
+      "url": "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/",
+      "summary": "Alibaba's Qwen team released Qwen4-35B-A3B, an Apache 2.0 open-weight MoE model with 3B active parameters, native 1M-token context and text, image and video input. It beats Qwen3.8-27B on 8 charted benchmarks. The post Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M Context appeared…",
+      "source": "MarkTechPost",
+      "feedTopic": "Research",
+      "weight": 1.5,
+      "native": true,
+      "researchOnly": false,
+      "date": "2026-12-04T10:50:28.000Z",
+      "topic": "Models & Labs",
+      "importance": 8.5,
+      "isFocus": false
+    },
+    {
       "title": "I quit big tech to build with AI",
       "url": "https://drawsolve.com/blog/building-with-ai",
       "summary": "Author here. I’m a career mechanical/product-design engineer (23 years in hardware, first real software build) who left Big Tech in April to build a first-principles engineering physics engine solo with coding agents (LLMs formulate symbolic residual equations R(x) = 0), and an independent…",
@@ -1549,20 +1507,6 @@
       "native": true,
       "researchOnly": false,
       "date": "2026-12-04T00:55:48.000Z",
-      "topic": "AI Business",
-      "importance": 8.5,
-      "isFocus": true
-    },
-    {
-      "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
-      "url": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
-      "summary": "Bitcoin prices sank to a two-year low after Amazon, Anthropic, Apple, Google, OpenAI, Microsoft, Cloudflare, and Oracle announced support of government guidance to migrate to post-quantum cryptography systems amid undisclosed AI security risks. On Thursday, Bitcoin prices fell to around $52,000,…",
-      "source": "The Verge AI",
-      "feedTopic": "AI Business",
-      "weight": 1.5,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-03T15:16:24.000Z",
       "topic": "AI Business",
       "importance": 8.5,
       "isFocus": true
@@ -1596,6 +1540,48 @@
       "isFocus": true
     },
     {
+      "title": "From chatbots to AI agents: Banco Guayaquil’s next chapter in banking",
+      "url": "https://siliconangle.com/2026/12/04/ai-deployment-banco-guayaquil-thecube-aifactoriesdatacenters/",
+      "summary": "As Ecuador’s second-largest private lender by assets, Banco Guayaquil S.A. has a mission to strengthen customer relationships and drive growth across the various financial segments in which it operates. AI deployment will be a key element in that strategy, according to Franz Zambrano (pictured),…",
+      "source": "SiliconANGLE AI",
+      "feedTopic": "AI Business",
+      "weight": 1.5,
+      "native": true,
+      "researchOnly": false,
+      "date": "2026-12-04T13:59:30.000Z",
+      "topic": "AI Business",
+      "importance": 8.4,
+      "isFocus": true
+    },
+    {
+      "title": "Intellectual Debt After Generative AI",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "summary": "Article URL: https://www.noemamag.com/intellectual-debt-after-generative-ai/ Comments URL: https://news.ycombinator.com/item?id=50757517 Points: 357 # Comments: 285",
+      "source": "HN (AI 100+)",
+      "feedTopic": "AI Business",
+      "weight": 1.5,
+      "native": true,
+      "researchOnly": false,
+      "date": "2026-12-04T07:24:44.000Z",
+      "topic": "AI Business",
+      "importance": 8.4,
+      "isFocus": true
+    },
+    {
+      "title": "Qwen 4 🤖, Cognition hits $78B 💰, Anthropic’s honeytokens 🍯",
+      "url": "https://tldr.tech/ai/2026-12-04",
+      "summary": "",
+      "source": "TLDR AI",
+      "feedTopic": "AI Business",
+      "weight": 1.5,
+      "native": true,
+      "researchOnly": false,
+      "date": "2026-12-04T00:00:00.000Z",
+      "topic": "AI Business",
+      "importance": 8.4,
+      "isFocus": true
+    },
+    {
       "title": "Data analytics shifts to DuckDB as AI agents pick the tools",
       "url": "https://siliconangle.com/2026/12/03/data-analytics-shifts-duckdb-ai-agents-pick-tools-awsreinvent/",
       "summary": "Data analytics is losing one of its oldest assumptions: that working with data at scale means sending queries to a remote cluster. As agents write more of the code and pick more of the tools, the engines they reach for are reshaping how cloud providers build their analytics services. Amazon Web…",
@@ -1619,34 +1605,6 @@
       "native": true,
       "researchOnly": false,
       "date": "2026-12-03T18:16:55.000Z",
-      "topic": "AI Business",
-      "importance": 8.4,
-      "isFocus": true
-    },
-    {
-      "title": "AI agents are rewriting the rules of enterprise data, and Dell is adapting its infrastructure",
-      "url": "https://siliconangle.com/2026/12/02/business-data-dell-ai-data-platform-thecube-aifactoriesdatacenters/",
-      "summary": "AI agents are changing how enterprises access, manage and secure their data, exposing limitations in storage infrastructure built for traditional applications. As organizations move beyond AI experimentation, the challenge is no longer simply making data available. It’s ensuring agents can access…",
-      "source": "SiliconANGLE AI",
-      "feedTopic": "AI Business",
-      "weight": 1.5,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-02T22:14:23.000Z",
-      "topic": "AI Business",
-      "importance": 8.4,
-      "isFocus": true
-    },
-    {
-      "title": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date",
-      "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
-      "summary": "Ergo gives the US a homegrown open-weight model to compete with both China and proprietary AI labs.",
-      "source": "WIRED AI",
-      "feedTopic": "AI Business",
-      "weight": 1.5,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-01T17:35:16.000Z",
       "topic": "AI Business",
       "importance": 8.4,
       "isFocus": true
@@ -1750,6 +1708,76 @@
       "isFocus": false
     },
     {
+      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+      "source": "TechCrunch AI",
+      "feedTopic": "AI Business",
+      "weight": 2,
+      "native": true,
+      "researchOnly": false,
+      "date": "2026-12-04T18:52:15.000Z",
+      "topic": "AI Business",
+      "importance": 8.2,
+      "isFocus": true
+    },
+    {
+      "title": "They're making entertainment in a factory, not a studio – veteran execs Bing Gordon and Danny Bilson on AI tools, education, and the benefits of the Hollywood model",
+      "url": "https://www.gamesindustry.biz/theyre-making-entertainment-in-a-factory-not-a-studio-veteran-execs-bing-gordon-and-danny-bilson-on-ai-tools-education-and-the-benefits-of-the-hollywood-model",
+      "summary": "There are very few people who have been in the games industry as long as Bing Gordon, chiefly because he's been here for almost as long as it has existed: he joined Electronic Arts shortly after it was founded in 1982 and left as its chief creative officer in 2008, moving into venture capital and…",
+      "source": "GamesIndustry.biz",
+      "feedTopic": "Game Dev",
+      "weight": 2,
+      "native": false,
+      "researchOnly": false,
+      "date": "2026-12-04T17:05:00.000Z",
+      "topic": "Game Dev",
+      "importance": 8.2,
+      "isFocus": true
+    },
+    {
+      "title": "Bill Gates warns an unprecedented wave of AI cyberattacks will hit banks and hospitals before AI code secures them",
+      "url": "https://the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them/",
+      "summary": "AI-generated code will replace insecure human-written code within five to six years and restore stability to cybersecurity, Gates says. But until then, humanity has a problem. The article Bill Gates warns an unprecedented wave of AI cyberattacks will hit banks and hospitals before AI code secures…",
+      "source": "The Decoder",
+      "feedTopic": "AI Business",
+      "weight": 2,
+      "native": true,
+      "researchOnly": false,
+      "date": "2026-12-04T15:18:53.000Z",
+      "topic": "AI Business",
+      "importance": 8.2,
+      "isFocus": true
+    },
+    {
+      "title": "Meta blocks unlabeled AI content from Instagram recommendations as synthetic influencers flood the platform",
+      "url": "https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform/",
+      "summary": "Meta will block unlabeled, photorealistic AI content on Instagram from recommendations and is expanding its labeling requirement to AI-generated images. Repeat offenders will have their entire profile removed from recommendations. Meta acknowledges, however, that its own detection technology is…",
+      "source": "The Decoder",
+      "feedTopic": "AI Business",
+      "weight": 2,
+      "native": true,
+      "researchOnly": false,
+      "date": "2026-12-04T11:38:39.000Z",
+      "topic": "AI Business",
+      "importance": 8.2,
+      "isFocus": true
+    },
+    {
+      "title": "Can the market sustain the neolabs? Benevolent Capital’s Chris Corbishley on Europe’s billion-dollar AI seed rounds",
+      "url": "https://sifted.eu/articles/ai-neolabs-benevolent-capital-podcast/",
+      "summary": "",
+      "source": "Sifted",
+      "feedTopic": "AI Business",
+      "weight": 2,
+      "native": false,
+      "researchOnly": false,
+      "date": "2026-12-04T08:45:57.000Z",
+      "topic": "AI Business",
+      "importance": 8.2,
+      "isFocus": true
+    },
+    {
       "title": "AI rollup Aries Global eyes US acquisitions after $500m raise",
       "url": "https://sifted.eu/articles/ai-rollup-aries-us-acquisitions-cybersecurity-fundraise/",
       "summary": "",
@@ -1820,20 +1848,6 @@
       "isFocus": true
     },
     {
-      "title": "NSA, CISA, and ONCD warn of AI risks to current encryption systems",
-      "url": "https://the-decoder.com/nsa-cisa-and-oncd-warn-of-ai-risks-to-current-encryption-systems/",
-      "summary": "The NSA, CISA, and ONCD warn that AI models pose new risks to current encryption, with US companies reporting their latest systems can solve the complex math underpinning cryptography. The agencies see no immediate threat but are pushing for a rapid shift to post-quantum cryptography, noting that…",
-      "source": "The Decoder",
-      "feedTopic": "AI Business",
-      "weight": 2,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-03T10:02:11.000Z",
-      "topic": "AI Business",
-      "importance": 8.2,
-      "isFocus": true
-    },
-    {
       "title": "What happens when AI can test your machine software?",
       "url": "https://unity.com/blog/ai-plc-testing-unity-digital-twin",
       "summary": "AI can adjust PLC code. A Unity-based digital twin tests it against modeled machine physics before the real machine exists. See how neexo combines the two.",
@@ -1885,20 +1899,6 @@
       "native": true,
       "researchOnly": false,
       "date": "2026-12-02T16:55:23.000Z",
-      "topic": "AI Business",
-      "importance": 8.2,
-      "isFocus": true
-    },
-    {
-      "title": "Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
-      "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
-      "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
-      "source": "TechCrunch AI",
-      "feedTopic": "AI Business",
-      "weight": 2,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-02T13:01:50.000Z",
       "topic": "AI Business",
       "importance": 8.2,
       "isFocus": true
@@ -2002,34 +2002,6 @@
       "isFocus": false
     },
     {
-      "title": "Nvidia and AMD back quantum startup Riverlane in $140m Series D",
-      "url": "https://sifted.eu/articles/riverlane-series-d-nvidia-amd/",
-      "summary": "",
-      "source": "Sifted",
-      "feedTopic": "AI Business",
-      "weight": 2,
-      "native": false,
-      "researchOnly": false,
-      "date": "2026-11-30T09:00:15.000Z",
-      "topic": "AI Business",
-      "importance": 8.2,
-      "isFocus": true
-    },
-    {
-      "title": "AI has solved maths' greatest problem. What next?",
-      "url": "https://sifted.eu/articles/anthropic-maths-solved-ai-what-next/",
-      "summary": "",
-      "source": "Sifted",
-      "feedTopic": "AI Business",
-      "weight": 2,
-      "native": false,
-      "researchOnly": false,
-      "date": "2026-11-30T05:00:18.000Z",
-      "topic": "AI Business",
-      "importance": 8.2,
-      "isFocus": true
-    },
-    {
       "title": "Agents can now investigate and manage Vercel Firewall from the CLI",
       "url": "https://vercel.com/changelog/agents-can-now-investigate-and-manage-vercel-firewall-from-the-cli",
       "summary": "The Vercel CLI now lets agents inspect Firewall configuration and traffic, review alerts and bot activity, and configure managed rulesets. Investigate traffic From a project directory linked with vercel link , run: Each command supports --json for structured output. Configure managed rulesets…",
@@ -2086,17 +2058,31 @@
       "isFocus": true
     },
     {
-      "title": "Ubisoft misses forecast and bets big on AI development",
-      "url": "https://www.gamedeveloper.com/business/ubisoft-misses-forecast-and-bets-big-on-ai-development",
-      "summary": "The French publisher plunges on first-half year earnings, though has a few bright spots in its portfolio.",
-      "source": "Game Developer",
-      "feedTopic": "Game Dev",
-      "weight": 2,
-      "native": false,
+      "title": "Instacart Tests Ads in AI Shopping Assistant Clementine",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/instacart-tests-ads-in-ai-shopping-assistant-clementine/",
+      "summary": "Instacart is testing ads in its artificial intelligence (AI)-powered shopping assistant, Clementine, for the first time, the company said in a Thursday (Dec. 3) update. Instacart is starting with Sponsored Products, a form of advertising the company has offered on the Instacart Marketplace for…",
+      "source": "PYMNTS AI",
+      "feedTopic": "AI Business",
+      "weight": 1.5,
+      "native": true,
       "researchOnly": false,
-      "date": "2026-11-20T18:37:58.000Z",
-      "topic": "Game Dev",
-      "importance": 8.2,
+      "date": "2026-12-04T18:59:07.000Z",
+      "topic": "AI Business",
+      "importance": 8.1,
+      "isFocus": true
+    },
+    {
+      "title": "How AI and emerging applications are reshaping enterprise software procurement: Inside the AWS Marketplace Series",
+      "url": "https://siliconangle.com/2026/12/04/software-growth-aws-marketplace-thecube-awsmarketplaceseries/",
+      "summary": "The AWS Marketplace, where companies can find and deploy solutions from Amazon Web Services Inc. partners, also offers a roadmap for where software growth is headed. When AWS added an AI agents and tools section to Marketplace in July 2025, the category took off. Exceeding initial projections of 50…",
+      "source": "SiliconANGLE AI",
+      "feedTopic": "AI Business",
+      "weight": 1.5,
+      "native": true,
+      "researchOnly": false,
+      "date": "2026-12-04T15:10:15.000Z",
+      "topic": "AI Business",
+      "importance": 8.1,
       "isFocus": true
     },
     {
@@ -2184,6 +2170,34 @@
       "isFocus": true
     },
     {
+      "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+      "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+      "summary": "What happens when code gets cheap, their approach to picking projects, keeping teams small, and pricing the work.",
+      "source": "Latent Space",
+      "feedTopic": "Models & Labs",
+      "weight": 2,
+      "native": true,
+      "researchOnly": false,
+      "date": "2026-12-04T19:48:56.000Z",
+      "topic": "Models & Labs",
+      "importance": 7.9,
+      "isFocus": false
+    },
+    {
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "summary": "",
+      "source": "Hugging Face",
+      "feedTopic": "Open Source",
+      "weight": 2,
+      "native": true,
+      "researchOnly": false,
+      "date": "2026-12-04T15:30:06.000Z",
+      "topic": "Models & Labs",
+      "importance": 7.9,
+      "isFocus": false
+    },
+    {
       "title": "Joint statement on transition to post-quantum cryptography",
       "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
       "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
@@ -2209,6 +2223,20 @@
       "date": "2026-11-25T00:00:00.000Z",
       "topic": "Web Dev",
       "importance": 7.8,
+      "isFocus": true
+    },
+    {
+      "title": "DoorDash systems were hacked using ‘automated AI tools’",
+      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+      "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using automated AI tools, and users who have had their information exposed have…",
+      "source": "The Verge AI",
+      "feedTopic": "AI Business",
+      "weight": 1.5,
+      "native": true,
+      "researchOnly": false,
+      "date": "2026-12-04T13:57:34.000Z",
+      "topic": "AI Business",
+      "importance": 7.7,
       "isFocus": true
     },
     {
@@ -2310,18 +2338,32 @@
       "isFocus": false
     },
     {
-      "title": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer",
-      "url": "https://simonwillison.net/2026/Nov/23/glm-54/",
-      "summary": "<p><strong><a href= https://z.ai/blog/glm-5.4 >GLM-5.4: Toward Generalized Coding with Our First Loop Transformer</a></strong></p> GLM 5.4 is now available from Chinese AI lab Z.ai. It's their first model to use a looped transformer architecture, which they describe like this:</p> <blockquote>…",
-      "source": "Simon Willison",
-      "feedTopic": "Open Source",
-      "weight": 2,
+      "title": "Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "source": "OpenAI",
+      "feedTopic": "Models & Labs",
+      "weight": 3,
       "native": true,
       "researchOnly": false,
-      "date": "2026-11-23T23:40:49.000Z",
-      "topic": "Open Source",
-      "importance": 7.699999999999999,
+      "date": "2026-12-04T16:00:00.000Z",
+      "topic": "Models & Labs",
+      "importance": 7.6,
       "isFocus": false
+    },
+    {
+      "title": "Finance AI Earns Its Keep by Turning Receivables Into Cash",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/finance-ai-earns-its-keep-by-turning-receivables-into-cash/",
+      "summary": "Watch more: The Digital Shift With Billtrust’s Lee An Schommer Artificial intelligence is approaching a consequential transition in corporate finance, from helping employees understand where money is to helping them bring it into the business. For chief financial officers, that represents a…",
+      "source": "PYMNTS AI",
+      "feedTopic": "AI Business",
+      "weight": 1.5,
+      "native": true,
+      "researchOnly": false,
+      "date": "2026-12-04T09:03:37.000Z",
+      "topic": "AI Business",
+      "importance": 7.6,
+      "isFocus": true
     },
     {
       "title": "AI attackers now strike in minutes, making safe patching at speed critical",
@@ -2375,34 +2417,6 @@
       "native": true,
       "researchOnly": false,
       "date": "2026-12-03T18:00:00.000Z",
-      "topic": "AI Business",
-      "importance": 7.6,
-      "isFocus": true
-    },
-    {
-      "title": "Banks Put AI Fraud Detection to the Dollar Test",
-      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/banks-put-ai-fraud-detection-dollar-test/",
-      "summary": "Bank fraud teams have only so many payments they can investigate before money goes out. That’s why FICO integrated Tuesday (Dec. 1) its artificial intelligence model with its enterprise fraud software, giving banks a way to use customer transaction history across payment channels to help decide…",
-      "source": "PYMNTS AI",
-      "feedTopic": "AI Business",
-      "weight": 1.5,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-03T16:12:30.000Z",
-      "topic": "AI Business",
-      "importance": 7.6,
-      "isFocus": true
-    },
-    {
-      "title": "Banks Hold the Data AI Labs Want, and the Upper Hand",
-      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/banks-hold-the-data-ai-labs-want-and-the-upper-hand/",
-      "summary": "Frontier artificial intelligence models are built for general use, but making them more effective in specialized industries requires access to proprietary data and expertise. Banks, for example, hold years of lending decisions, fraud investigations and risk assessments that could help AI developers…",
-      "source": "PYMNTS AI",
-      "feedTopic": "AI Business",
-      "weight": 1.5,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-03T00:12:03.000Z",
       "topic": "AI Business",
       "importance": 7.6,
       "isFocus": true
@@ -2590,20 +2604,6 @@
       "isFocus": false
     },
     {
-      "title": "Shrinking platform teams swap million-alert days for root causes delivered in minutes",
-      "url": "https://siliconangle.com/2026/12/02/incident-command-shifts-ai-agents-alert-floods-grow-awsreinvent/",
-      "summary": "Cloud estates are growing faster than the teams that run them, and the old bridge-call model of incident command is starting to break. AI site reliability engineering agents now aim to take the first seat in that room. Platform teams have long wired together observability, telemetry and…",
-      "source": "SiliconANGLE AI",
-      "feedTopic": "AI Business",
-      "weight": 1.5,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-02T22:35:57.000Z",
-      "topic": "AI Business",
-      "importance": 7.3,
-      "isFocus": true
-    },
-    {
       "title": "TLX.ops: Bridging Kernel Research and Real-World Performance",
       "url": "https://pytorch.org/blog/tlx-ops-bridging-kernel-research-and-real-world-performance/",
       "summary": "High-performance GPU kernels are rarely one-size-fits-all. Their optimization strategies are impacted by GPU architectures, tensor shapes and evolving real-world workload demand. Even SOTA kernels optimized for specific cases can be... The post TLX.ops: Bridging Kernel Research and Real-World…",
@@ -2618,6 +2618,62 @@
       "isFocus": false
     },
     {
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "url": "https://an.dywa.ng/ecc.html",
+      "summary": "Article URL: https://an.dywa.ng/ecc.html Comments URL: https://news.ycombinator.com/item?id=50762585 Points: 529 # Comments: 350",
+      "source": "HN (AI 100+)",
+      "feedTopic": "AI Business",
+      "weight": 1.5,
+      "native": true,
+      "researchOnly": false,
+      "date": "2026-12-04T16:00:11.000Z",
+      "topic": "AI Business",
+      "importance": 7.2,
+      "isFocus": true
+    },
+    {
+      "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+      "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+      "summary": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the…",
+      "source": "The Verge AI",
+      "feedTopic": "AI Business",
+      "weight": 1.5,
+      "native": true,
+      "researchOnly": false,
+      "date": "2026-12-04T12:00:00.000Z",
+      "topic": "AI Business",
+      "importance": 7.2,
+      "isFocus": true
+    },
+    {
+      "title": "AI Kids Toys Are Close to Extinction This Christmas",
+      "url": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
+      "summary": "Delisted on Amazon, soon to be banned in New York and California, and pivoting toward the elderly, AI toy makers don’t have much holiday cheer left.",
+      "source": "WIRED AI",
+      "feedTopic": "AI Business",
+      "weight": 1.5,
+      "native": true,
+      "researchOnly": false,
+      "date": "2026-12-04T11:00:00.000Z",
+      "topic": "AI Business",
+      "importance": 7.2,
+      "isFocus": true
+    },
+    {
+      "title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
+      "url": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
+      "summary": "Researchers have created a system dubbed HumanLean that can fact-check AI math solutions and ensure they’re easily digestible for humans.",
+      "source": "WIRED AI",
+      "feedTopic": "AI Business",
+      "weight": 1.5,
+      "native": true,
+      "researchOnly": false,
+      "date": "2026-12-04T10:30:00.000Z",
+      "topic": "AI Business",
+      "importance": 7.2,
+      "isFocus": true
+    },
+    {
       "title": "A new way to detect AI bots is freaking people out",
       "url": "https://www.creativebloq.com/news/a-new-way-to-detect-ai-bots-is-freaking-people-out",
       "summary": "Viral AI Emma fails this simple test, but for how long?",
@@ -2628,20 +2684,6 @@
       "researchOnly": false,
       "date": "2026-12-04T07:00:00.000Z",
       "topic": "Art & Creative",
-      "importance": 7.2,
-      "isFocus": true
-    },
-    {
-      "title": "Three holes and a truck: What the PGA Tour’s AI playbook can teach enterprise IT",
-      "url": "https://siliconangle.com/2026/12/03/three-holes-and-a-truck-what-the-pga-tours-ai-playbook-can-teach-enterprise-it/",
-      "summary": "Ahead of this week’s AWS re:Invent conference in Las Vegas, Amazon Web Services Inc. and the PGA Tour invited press and analysts to TPC Summerlin. We played three holes, each set up as a station showcasing a different part of what the two organizations have built together, and then toured the…",
-      "source": "SiliconANGLE AI",
-      "feedTopic": "AI Business",
-      "weight": 1.5,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-04T03:35:03.000Z",
-      "topic": "AI Business",
       "importance": 7.2,
       "isFocus": true
     },
@@ -2676,7 +2718,7 @@
     {
       "title": "Redmond WA Police secretly implemented AI mass surveillance",
       "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
-      "summary": "Article URL: https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/ Comments URL: https://news.ycombinator.com/item?id=50752383 Points: 246 # Comments: 227",
+      "summary": "Article URL: https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/ Comments URL: https://news.ycombinator.com/item?id=50752383 Points: 257 # Comments: 236",
       "source": "HN (AI 100+)",
       "feedTopic": "AI Business",
       "weight": 1.5,
@@ -2774,7 +2816,7 @@
     {
       "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
       "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-      "summary": "Article URL: https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html Comments URL: https://news.ycombinator.com/item?id=50736464 Points: 988 # Comments: 228",
+      "summary": "Article URL: https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html Comments URL: https://news.ycombinator.com/item?id=50736464 Points: 992 # Comments: 232",
       "source": "HN (AI 100+)",
       "feedTopic": "AI Business",
       "weight": 1.5,
@@ -2788,7 +2830,7 @@
     {
       "title": "AI adoption is an org design problem",
       "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
-      "summary": "Article URL: https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem Comments URL: https://news.ycombinator.com/item?id=50733215 Points: 189 # Comments: 171",
+      "summary": "Article URL: https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem Comments URL: https://news.ycombinator.com/item?id=50733215 Points: 192 # Comments: 172",
       "source": "HN (AI 100+)",
       "feedTopic": "AI Business",
       "weight": 1.5,
@@ -2816,7 +2858,7 @@
     {
       "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
       "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
-      "summary": "Article URL: https://gamemaker.io/en/blog/gamemaker-ai-contributions Comments URL: https://news.ycombinator.com/item?id=50729675 Points: 242 # Comments: 270",
+      "summary": "Article URL: https://gamemaker.io/en/blog/gamemaker-ai-contributions Comments URL: https://news.ycombinator.com/item?id=50729675 Points: 243 # Comments: 273",
       "source": "HN (AI 100+)",
       "feedTopic": "AI Business",
       "weight": 1.5,
@@ -2830,7 +2872,7 @@
     {
       "title": "Objections to AI",
       "url": "https://eugenrochko.com/robots",
-      "summary": "Article URL: https://eugenrochko.com/robots Comments URL: https://news.ycombinator.com/item?id=50729515 Points: 494 # Comments: 719",
+      "summary": "Article URL: https://eugenrochko.com/robots Comments URL: https://news.ycombinator.com/item?id=50729515 Points: 497 # Comments: 722",
       "source": "HN (AI 100+)",
       "feedTopic": "AI Business",
       "weight": 1.5,
@@ -2844,7 +2886,7 @@
     {
       "title": "The bitter lesson ate your AI factory",
       "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
-      "summary": "Article URL: https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/ Comments URL: https://news.ycombinator.com/item?id=50727922 Points: 430 # Comments: 299",
+      "summary": "Article URL: https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/ Comments URL: https://news.ycombinator.com/item?id=50727922 Points: 441 # Comments: 302",
       "source": "HN (AI 100+)",
       "feedTopic": "AI Business",
       "weight": 1.5,
@@ -2884,23 +2926,9 @@
       "isFocus": true
     },
     {
-      "title": "‘Get a Grip!’ David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI",
-      "url": "https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/",
-      "summary": "Admissions from director David Fincher and singer Alanis Morissette that they use the contentious technology are being met with hostility from fans who feel betrayed.",
-      "source": "WIRED AI",
-      "feedTopic": "AI Business",
-      "weight": 1.5,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-01T16:08:37.000Z",
-      "topic": "AI Business",
-      "importance": 7.2,
-      "isFocus": true
-    },
-    {
       "title": "Squashfs: Fix a lot of AI issues and AI style issues",
       "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
-      "summary": "Article URL: https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html Comments URL: https://news.ycombinator.com/item?id=50713966 Points: 243 # Comments: 190",
+      "summary": "Article URL: https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html Comments URL: https://news.ycombinator.com/item?id=50713966 Points: 245 # Comments: 191",
       "source": "HN (AI 100+)",
       "feedTopic": "AI Business",
       "weight": 1.5,
@@ -2914,7 +2942,7 @@
     {
       "title": "CrowdGPT – A Collaboratively Trained AI",
       "url": "https://www.crowdgpt.net/",
-      "summary": "Article URL: https://www.crowdgpt.net/ Comments URL: https://news.ycombinator.com/item?id=50705136 Points: 597 # Comments: 241",
+      "summary": "Article URL: https://www.crowdgpt.net/ Comments URL: https://news.ycombinator.com/item?id=50705136 Points: 598 # Comments: 241",
       "source": "HN (AI 100+)",
       "feedTopic": "AI Business",
       "weight": 1.5,
@@ -2928,7 +2956,7 @@
     {
       "title": "AI is now smarter than me",
       "url": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
-      "summary": "Article URL: https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html Comments URL: https://news.ycombinator.com/item?id=50699176 Points: 277 # Comments: 290",
+      "summary": "Article URL: https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html Comments URL: https://news.ycombinator.com/item?id=50699176 Points: 277 # Comments: 291",
       "source": "HN (AI 100+)",
       "feedTopic": "AI Business",
       "weight": 1.5,
@@ -2991,48 +3019,6 @@
       "native": true,
       "researchOnly": false,
       "date": "2026-11-27T17:45:31.000Z",
-      "topic": "AI Business",
-      "importance": 7.2,
-      "isFocus": true
-    },
-    {
-      "title": "AI on brink of making online security useless, mathematicians fear",
-      "url": "https://www.thetimes.com/uk/technology-uk/article/ai-making-online-security-useless-smr73d3n8",
-      "summary": "https://archive.ph/4hRp8 Comments URL: https://news.ycombinator.com/item?id=50665488 Points: 121 # Comments: 166",
-      "source": "HN (AI 100+)",
-      "feedTopic": "AI Business",
-      "weight": 1.5,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-11-27T11:09:04.000Z",
-      "topic": "AI Business",
-      "importance": 7.2,
-      "isFocus": true
-    },
-    {
-      "title": "Group chat where your AI talks behind your back",
-      "url": "https://construct22.com/",
-      "summary": "Article URL: https://construct22.com/ Comments URL: https://news.ycombinator.com/item?id=50663595 Points: 747 # Comments: 299",
-      "source": "HN (AI 100+)",
-      "feedTopic": "AI Business",
-      "weight": 1.5,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-11-27T06:44:34.000Z",
-      "topic": "AI Business",
-      "importance": 7.2,
-      "isFocus": true
-    },
-    {
-      "title": "AI made self-hosting fun again",
-      "url": "https://janlukas.blog/posts/ai-self-hosting",
-      "summary": "Article URL: https://janlukas.blog/posts/ai-self-hosting Comments URL: https://news.ycombinator.com/item?id=50660180 Points: 1181 # Comments: 559",
-      "source": "HN (AI 100+)",
-      "feedTopic": "AI Business",
-      "weight": 1.5,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-11-26T21:47:45.000Z",
       "topic": "AI Business",
       "importance": 7.2,
       "isFocus": true
@@ -3134,6 +3120,20 @@
       "topic": "Models & Labs",
       "importance": 7.1,
       "isFocus": false
+    },
+    {
+      "title": "Google is forcing websites to upgrade their encryption by March 2027 or face full-screen Chrome warnings",
+      "url": "https://the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings/",
+      "summary": "Starting March 15, 2027, Chrome plans to stop trusting certificate chains that use ECDSA P-256 keys in a root or intermediate certificate. Visitors to affected sites will see a full-page warning. Google says the change will speed up the shift to post-quantum cryptography. The NSA, CISA, and…",
+      "source": "The Decoder",
+      "feedTopic": "AI Business",
+      "weight": 2,
+      "native": true,
+      "researchOnly": false,
+      "date": "2026-12-04T12:21:26.000Z",
+      "topic": "AI Business",
+      "importance": 7,
+      "isFocus": true
     },
     {
       "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
@@ -3288,20 +3288,6 @@
       "topic": "Models & Labs",
       "importance": 6.8,
       "isFocus": false
-    },
-    {
-      "title": "The head of Zocdoc is preparing for a world without websites",
-      "url": "https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps",
-      "summary": "Today, I’m talking with Dr. Oliver Kharraz, CEO of Zocdoc, the app that lets you book healthcare appointments. I last talked to Oliver a little over a year ago, and he told me back then he wasn’t worried about AI agents disrupting Zocdoc by booking directly with doctors and clinics. I’ve referenced…",
-      "source": "The Verge AI",
-      "feedTopic": "AI Business",
-      "weight": 1.5,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-03T15:00:00.000Z",
-      "topic": "AI Business",
-      "importance": 6.8,
-      "isFocus": true
     },
     {
       "title": "People must remain in control of the future",
@@ -3472,6 +3458,20 @@
       "isFocus": false
     },
     {
+      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+      "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+      "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been nothing criminal, certainly. Just one day earlier,…",
+      "source": "The Verge AI",
+      "feedTopic": "AI Business",
+      "weight": 1.5,
+      "native": true,
+      "researchOnly": false,
+      "date": "2026-12-04T18:45:03.000Z",
+      "topic": "AI Business",
+      "importance": 6.4,
+      "isFocus": true
+    },
+    {
       "title": "Jensen Huang’s Story Keeps Changing",
       "url": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/",
       "summary": "The Nvidia CEO spent three hours on Thursday trying to convince US senators that he is neither dishonest nor dangerously naive.",
@@ -3598,6 +3598,20 @@
       "isFocus": false
     },
     {
+      "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
+      "url": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
+      "summary": "When we first had Artificial Analysis on ( https://latent.space/p/artificialanalysis/ ), we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Mica...",
+      "source": "Latent Space",
+      "feedTopic": "Models & Labs",
+      "weight": 2,
+      "native": true,
+      "researchOnly": false,
+      "date": "2026-12-04T18:24:42.000Z",
+      "topic": "Models & Labs",
+      "importance": 6.2,
+      "isFocus": false
+    },
+    {
       "title": "AI SDK 7.1",
       "url": "https://vercel.com/blog/ai-sdk-7-1",
       "summary": "Today we are announcing the release of AI SDK 7.1. AI SDK 7 gave you the primitives to build end-to-end production agents and frameworks, and 7.1 adds the controls you need to manage the long-running tasks and loops they run at scale. That includes steering in-flight turns, scaling to large…",
@@ -3684,7 +3698,7 @@
     {
       "title": "A fictional, and simplified, account of an AI-enabled attack",
       "url": "https://ai-killchain.airwars.org",
-      "summary": "Article URL: https://ai-killchain.airwars.org Comments URL: https://news.ycombinator.com/item?id=50742477 Points: 539 # Comments: 427",
+      "summary": "Article URL: https://ai-killchain.airwars.org Comments URL: https://news.ycombinator.com/item?id=50742477 Points: 546 # Comments: 447",
       "source": "HN (AI 100+)",
       "feedTopic": "AI Business",
       "weight": 1.5,
@@ -3836,34 +3850,6 @@
       "isFocus": false
     },
     {
-      "title": "Announcing Amazon Textract Insights: Verifiable generative AI for documents",
-      "url": "https://aws.amazon.com/blogs/machine-learning/announcing-amazon-textract-insights-verifiable-generative-ai-for-documents/",
-      "summary": "Announcing the general availability of Amazon Textract Insights, a new generative AI feature of Amazon Textract. Describe the fields you need in natural language, submit a document or a mixed packet, and receive structured results with a confidence score and page-level grounding for each value,…",
-      "source": "AWS ML Blog",
-      "feedTopic": "Models & Labs",
-      "weight": 1.5,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-11-20T20:22:00.000Z",
-      "topic": "Models & Labs",
-      "importance": 5.9,
-      "isFocus": false
-    },
-    {
-      "title": "Introducing enhanced infrastructure observability in Amazon SageMaker HyperPod",
-      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-enhanced-observability-in-amazon-sagemaker-hyperpod-to-diagnose-gpu-training-issues/",
-      "summary": "Amazon SageMaker HyperPod now offers enhanced observability to help you diagnose GPU training issues faster. It brings together diagnostic and profiling capabilities for training workloads on both Amazon EKS and Slurm orchestrators, pinpointing issues across GPU, network, and host layers.",
-      "source": "AWS ML Blog",
-      "feedTopic": "Models & Labs",
-      "weight": 1.5,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-11-20T18:24:06.000Z",
-      "topic": "Models & Labs",
-      "importance": 5.9,
-      "isFocus": false
-    },
-    {
       "title": "Week Progress",
       "url": "https://simonwillison.net/2026/Nov/30/week-progress/",
       "summary": "<p><strong>Tool:</strong> <a href= https://tools.simonwillison.net/week-progress >Week Progress</a></p> <p>Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I'm currently 72% of the way through my…",
@@ -3959,6 +3945,20 @@
       "date": "2026-12-01T10:00:31.000Z",
       "topic": "Models & Labs",
       "importance": 5.7,
+      "isFocus": false
+    },
+    {
+      "title": "Building the Open Intelligence Layer: Quarterly Progress Across PyTorch Foundation Projects",
+      "url": "https://pytorch.org/blog/building-the-open-intelligence-layer-quarterly-progress-across-pytorch-foundation-projects/",
+      "summary": "TL;DR Open source artificial intelligence advances most reliably when developers, researchers, and systems architects collaborate openly on shared infrastructure. Over the past year, the PyTorch Foundation has evolved into a... The post Building the Open Intelligence Layer: Quarterly Progress…",
+      "source": "PyTorch",
+      "feedTopic": "Open Source",
+      "weight": 2,
+      "native": true,
+      "researchOnly": false,
+      "date": "2026-12-04T16:45:45.000Z",
+      "topic": "Open Source",
+      "importance": 5.6,
       "isFocus": false
     },
     {
@@ -4200,20 +4200,6 @@
       "isFocus": false
     },
     {
-      "title": "How Standard Bank Group automates AI risk assessment for generative AI",
-      "url": "https://aws.amazon.com/blogs/machine-learning/how-standard-bank-group-automates-ai-risk-assessment-for-generative-ai/",
-      "summary": "Standard Bank Group automated the evidence behind its generative AI approval gates. Working with AWS Professional Services, the bank built an assessment in its own AWS account that scores each use case against international AI standards and its own policies using LLM-as-a-judge on Amazon Bedrock,…",
-      "source": "AWS ML Blog",
-      "feedTopic": "Models & Labs",
-      "weight": 1.5,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-11-20T20:37:31.000Z",
-      "topic": "Models & Labs",
-      "importance": 5.4,
-      "isFocus": false
-    },
-    {
       "title": "Scaling Neural Network Verification with Distributed $ alpha beta$-CROWN",
       "url": "https://arxiv.org/abs/2612.06067",
       "summary": "arXiv:2612.06067v1 Announce Type: new Abstract: Neural network verification provides formal guarantees on model behavior, yet hard verification problems still take hours to days because state-of-the-art verifiers cannot make effective use of the many GPUs available today. The core components in…",
@@ -4267,6 +4253,20 @@
       "date": "2026-12-04T05:00:00.000Z",
       "topic": "Research",
       "importance": 5.300000000000001,
+      "isFocus": false
+    },
+    {
+      "title": "Commitment tuning: Training reasoning models without annotated rationales",
+      "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+      "summary": "General Science",
+      "source": "Google Research",
+      "feedTopic": "Research",
+      "weight": 2,
+      "native": true,
+      "researchOnly": true,
+      "date": "2026-12-04T16:05:12.000Z",
+      "topic": "Research",
+      "importance": 5.2,
       "isFocus": false
     },
     {
@@ -4350,62 +4350,6 @@
       "researchOnly": true,
       "date": "2026-12-04T05:00:00.000Z",
       "topic": "Research",
-      "importance": 5.2,
-      "isFocus": false
-    },
-    {
-      "title": "ForecastGym: A Live, Controlled, and Replayable Benchmark for Forecasting Agents",
-      "url": "https://arxiv.org/abs/2611.23045",
-      "summary": "arXiv:2611.23045v2 Announce Type: replace Abstract: Agents built on large language models (LLMs) increasingly forecast real-world events by searching the Web and reasoning over what they find. How well such an agent forecasts depends on both the retrieved evidence and the model, making control over…",
-      "source": "arXiv cs.AI",
-      "feedTopic": "Research",
-      "weight": 1,
-      "native": true,
-      "researchOnly": true,
-      "date": "2026-12-04T05:00:00.000Z",
-      "topic": "Research",
-      "importance": 5.2,
-      "isFocus": false
-    },
-    {
-      "title": "Persistent AI Agents in Academic Research: A Single-Investigator Implementation Case Study",
-      "url": "https://arxiv.org/abs/2605.26870",
-      "summary": "arXiv:2605.26870v2 Announce Type: replace-cross Abstract: Objective. To describe how a persistent AI agent was used in one physician-scientist's academic work, what it helped produce, and what could be measured about resource use and oversight. Methods. We applied the Persistent Agentic Research…",
-      "source": "arXiv cs.AI",
-      "feedTopic": "Research",
-      "weight": 1,
-      "native": true,
-      "researchOnly": true,
-      "date": "2026-12-04T05:00:00.000Z",
-      "topic": "Research",
-      "importance": 5.2,
-      "isFocus": false
-    },
-    {
-      "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
-      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
-      "summary": "When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs, GPUs and LPUs to DPUs, NICs and switches — he sees one thing. “I see a single unit of computing,” he said Thursday in a spotlight session at GTC…",
-      "source": "NVIDIA",
-      "feedTopic": "Models & Labs",
-      "weight": 2,
-      "native": false,
-      "researchOnly": false,
-      "date": "2026-12-03T23:53:06.000Z",
-      "topic": "Models & Labs",
-      "importance": 5.2,
-      "isFocus": false
-    },
-    {
-      "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
-      "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
-      "summary": "The grid is built for rush hour. Traditional data centers work like a light switch, said Warren Barkley, vice president of super intelligence (SI) factories at NVIDIA: on or off. The next generation can work more like a dimmer, easing demand when the grid is under strain and increasing computing…",
-      "source": "NVIDIA",
-      "feedTopic": "Models & Labs",
-      "weight": 2,
-      "native": false,
-      "researchOnly": false,
-      "date": "2026-12-03T23:41:53.000Z",
-      "topic": "Models & Labs",
       "importance": 5.2,
       "isFocus": false
     }

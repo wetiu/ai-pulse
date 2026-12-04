@@ -5,7 +5,15 @@
   <link>https://wetiu.github.io/ai-pulse/</link>
   <atom:link href="https://wetiu.github.io/ai-pulse/feed.xml" rel="self" type="application/rss+xml" />
   <description>Important AI news for builders - game dev, web dev, app dev, art &amp; creative, and the AI business.</description>
-  <lastBuildDate>Fri, 04 Dec 2026 07:54:41 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 20:48:29 GMT</lastBuildDate>
+  <item>
+    <title>EU and eight major corporations launch chip and industrial AI push to catch up with the US and China</title>
+    <link>https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/</link>
+    <guid isPermaLink="true">https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/</guid>
+    <pubDate>Fri, 04 Dec 2026 17:01:32 GMT</pubDate>
+    <category>AI Business</category>
+    <description>At the Paris Tech Creators Summit, the EU and eight companies, including ASML, SAP, Siemens, and Mistral, announced eight chip and industrial AI projects. One, an industry-funded chipmaker, expects its first designs by 2028. Funding remains undisclosed, but participants project up to €150 billion…</description>
+  </item>
   <item>
     <title>OpenAI and AWS expand partnership at re:Invent</title>
     <link>https://openai.com/index/openai-aws-reinvent-2026</link>
@@ -13,6 +21,14 @@
     <pubDate>Tue, 01 Dec 2026 16:30:00 GMT</pubDate>
     <category>AI Business</category>
     <description>OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.</description>
+  </item>
+  <item>
+    <title>Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model</title>
+    <link>https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/</link>
+    <guid isPermaLink="true">https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/</guid>
+    <pubDate>Fri, 04 Dec 2026 16:37:31 GMT</pubDate>
+    <category>Models &amp; Labs</category>
+    <description>Mistral AI released Crashtral, a 1.5B-parameter physics foundation model that predicts full-vehicle frontal crash deformation, stress and plastic strain. Fine-tuning needs 6.8x to 27x fewer simulations than training from scratch. Open weights arrive on Hugging Face in January. The post Mistral AI…</description>
   </item>
   <item>
     <title>Introducing mid-conversation instructions in the Gemini API</title>
@@ -103,20 +119,20 @@
     <description>Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model training, inference and agentic AI. The new EC2 P7 UltraServers and instances give…</description>
   </item>
   <item>
-    <title>AWS is making Anthropic Claude available on-premises for the first time</title>
-    <link>https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/</guid>
-    <pubDate>Wed, 02 Dec 2026 14:00:00 GMT</pubDate>
+    <title>Google unveils MedGemma 2 to power AI agents in healthcare</title>
+    <link>https://siliconangle.com/2026/12/04/google-unveils-medgemma-2-to-power-ai-agents-in-healthcare/</link>
+    <guid isPermaLink="true">https://siliconangle.com/2026/12/04/google-unveils-medgemma-2-to-power-ai-agents-in-healthcare/</guid>
+    <pubDate>Fri, 04 Dec 2026 10:49:11 GMT</pubDate>
     <category>AI Business</category>
-    <description>By becoming an option in AWS&#39;s fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers&#39; data centers for the first time.</description>
+    <description>Google LLC has released MedGemma 2, a specialized healthcare artificial intelligence model that’s based on the open-source large language model Gemma 4. It has been post-trained on volumes of medical data, including anonymized patient records, medical literature and diagnostic images to support…</description>
   </item>
   <item>
-    <title>Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers</title>
-    <link>https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/</link>
-    <guid isPermaLink="true">https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/</guid>
-    <pubDate>Thu, 03 Dec 2026 19:21:05 GMT</pubDate>
+    <title>Alibaba&#39;s new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor</title>
+    <link>https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/</link>
+    <guid isPermaLink="true">https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/</guid>
+    <pubDate>Fri, 04 Dec 2026 10:17:36 GMT</pubDate>
     <category>AI Business</category>
-    <description>Google is releasing MedGemma 2, an open AI model for healthcare. Its smaller E4B variant runs entirely offline on phones, while the larger 26B version activates four billion parameters per query. Neither model matches older frontier models such as Claude Opus 5 or GPT-5.6 Sol in benchmarks, but…</description>
+    <description>Qwen has released Qwen4-35B-A3B, an open language model with image processing that uses the flagship Qwen4-Max architecture with only 3 billion of its 35 billion parameters active. According to Artificial Analysis, it&#39;s the smartest model under 150 billion parameters and costs $0.55 per task, about…</description>
   </item>
   <item>
     <title>NVIDIA Releases CodonFM 5B, an Open Codon-Level RNA Foundation Model</title>
@@ -141,14 +157,6 @@
     <pubDate>Thu, 03 Dec 2026 09:15:32 GMT</pubDate>
     <category>App Dev</category>
     <description>Today, the Spring team, in strategic collaboration with JetBrains, released Spring AI Agent, a new experimental project for building reliable AI agents inside Spring Boot applications. It shares core design principles with – and was inspired by – Koog, JetBrains’ open-source agent framework for…</description>
-  </item>
-  <item>
-    <title>Prior Labs Releases TabPFN-4: A Tabular Foundation Model That Uses 10M Rows as Context in One Forward Pass</title>
-    <link>https://www.marktechpost.com/2026/12/02/prior-labs-tabpfn-4-tabular-foundation-model-10-million-rows/</link>
-    <guid isPermaLink="true">https://www.marktechpost.com/2026/12/02/prior-labs-tabpfn-4-tabular-foundation-model-10-million-rows/</guid>
-    <pubDate>Wed, 02 Dec 2026 08:38:21 GMT</pubDate>
-    <category>Models &amp; Labs</category>
-    <description>Prior Labs released TabPFN-4, a tabular foundation model that uses up to 10 million rows as context in a single forward pass. It is live through the Prior Labs API, with open weights planned for 2027. The post Prior Labs Releases TabPFN-4: A Tabular Foundation Model That Uses 10M Rows as Context in…</description>
   </item>
   <item>
     <title>Flint v1.1 now available on AI Gateway for free</title>
@@ -191,6 +199,14 @@
     <description>I think the biggest talking point over the next half year is going to be the time to market, and how devs are now afraid of how AI copies their games, says Alex Nichiporchik, the head of Tinybuild. Read more</description>
   </item>
   <item>
+    <title>The biggest obstacle to runaway AI is paying for compute</title>
+    <link>https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/</guid>
+    <pubDate>Fri, 04 Dec 2026 13:00:00 GMT</pubDate>
+    <category>AI Business</category>
+    <description>A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.</description>
+  </item>
+  <item>
     <title>Introducing Audited ZDR on AI Gateway</title>
     <link>https://vercel.com/blog/introducing-audited-zdr-on-ai-gateway</link>
     <guid isPermaLink="true">https://vercel.com/blog/introducing-audited-zdr-on-ai-gateway</guid>
@@ -207,36 +223,20 @@
     <description>OpenAI is also updating ChatGPT mobile app&#39;s design with a tab for dots.</description>
   </item>
   <item>
+    <title>Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling</title>
+    <link>https://www.marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model/</link>
+    <guid isPermaLink="true">https://www.marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model/</guid>
+    <pubDate>Fri, 04 Dec 2026 08:17:08 GMT</pubDate>
+    <category>Models &amp; Labs</category>
+    <description>Google released MedGemma 2, an open-weight medical model built on Gemma 4. The 26B MoE scores 86.3 on MedAgentBench, while the E4B version runs offline on phones, tablets, and laptops. The post Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling appeared first on MarkTechPost .</description>
+  </item>
+  <item>
     <title>Clay helps sales teams win with Codex and ChatGPT</title>
     <link>https://openai.com/business/customer-stories/clay-plugins-openai</link>
     <guid isPermaLink="true">https://openai.com/business/customer-stories/clay-plugins-openai</guid>
     <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
     <category>Models &amp; Labs</category>
     <description>ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.</description>
-  </item>
-  <item>
-    <title>Ubisoft launches Motherbrain, a new subsidiary focused on AI-driven gameplay innovation</title>
-    <link>https://www.gamesindustry.biz/ubisoft-launches-motherbrain-a-new-subsidiary-focused-on-ai-driven-gameplay-innovation</link>
-    <guid isPermaLink="true">https://www.gamesindustry.biz/ubisoft-launches-motherbrain-a-new-subsidiary-focused-on-ai-driven-gameplay-innovation</guid>
-    <pubDate>Fri, 20 Nov 2026 10:21:10 GMT</pubDate>
-    <category>Game Dev</category>
-    <description>Ubisoft has launched Motherbrain, a dedicated subsidiary focused on developing proprietary generative AI technology for gameplay. Read more</description>
-  </item>
-  <item>
-    <title>Mistral AI applies language model architecture to vehicle crash physics</title>
-    <link>https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/</link>
-    <guid isPermaLink="true">https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/</guid>
-    <pubDate>Thu, 03 Dec 2026 14:00:08 GMT</pubDate>
-    <category>AI Business</category>
-    <description>Mistral AI is applying the transformer architecture to vehicle physics. Its new model, Crashtral, calculates front-impact deformations in seconds instead of hours. Trained on over 40,000 simulations, it shows scaling laws similar to those seen in language models. The model weights are set to be…</description>
-  </item>
-  <item>
-    <title>Google DeepMind Releases CellGemma, an Open Model for Cell Drug Response</title>
-    <link>https://www.marktechpost.com/2026/12/01/google-deepmind-cellgemma-open-model-cell-response/</link>
-    <guid isPermaLink="true">https://www.marktechpost.com/2026/12/01/google-deepmind-cellgemma-open-model-cell-response/</guid>
-    <pubDate>Wed, 02 Dec 2026 06:54:35 GMT</pubDate>
-    <category>Models &amp; Labs</category>
-    <description>Google DeepMind released CellGemma, an Apache 2.0 model built on Gemma 4 E4B that predicts how human cells respond to drugs, cytokines and CRISPR edits. It beats a mean-shift baseline on all 32 held-out splits. The post Google DeepMind Releases CellGemma, an Open Model for Cell Drug Response…</description>
   </item>
   <item>
     <title>NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks</title>
@@ -261,22 +261,6 @@
     <pubDate>Thu, 03 Dec 2026 15:55:13 GMT</pubDate>
     <category>Game Dev</category>
     <description>Google&#39;s new &#39;experimental game creation tool,&#39; called Pillowfort, is pitched as allowing developers to &#39;shape a playable 2D or 3D game within minutes.&#39;</description>
-  </item>
-  <item>
-    <title>Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate</title>
-    <link>https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/</link>
-    <guid isPermaLink="true">https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/</guid>
-    <pubDate>Wed, 02 Dec 2026 19:43:05 GMT</pubDate>
-    <category>AI Business</category>
-    <description>Google is launching two new real-time audio models, Gemini 4 Live and Gemini 4 Live Translate. The company says Gemini 4 Live starts responding in 0.39 seconds, more than three times faster than its predecessor, and can speak up unprompted when the camera view changes. It ranks fourth on the…</description>
-  </item>
-  <item>
-    <title>Pre-AI prize rules leave the Clay Mathematics Institute unsure who gets $1 million for the Riemann proof</title>
-    <link>https://the-decoder.com/pre-ai-prize-rules-leave-the-clay-mathematics-institute-unsure-who-gets-1-million-for-the-riemann-proof/</link>
-    <guid isPermaLink="true">https://the-decoder.com/pre-ai-prize-rules-leave-the-clay-mathematics-institute-unsure-who-gets-1-million-for-the-riemann-proof/</guid>
-    <pubDate>Wed, 02 Dec 2026 18:09:49 GMT</pubDate>
-    <category>AI Business</category>
-    <description>The Clay Mathematics Institute is reviewing whether the Riemann hypothesis solution even qualifies for the $1 million prize, with Anthropic&#39;s Claude heavily involved in the proof. Mathematician Levent Alpöge provided the ideas while the AI handled the execution. The pre-AI prize rules don&#39;t cover a…</description>
   </item>
   <item>
     <title>Reonic raises €40m Series B to supercharge green energy rollout with AI</title>
@@ -311,14 +295,6 @@
     <description>Artificial intelligence startups Koah Labs Inc. and Sail Research Inc. have formed an alliance to try to bring an ad-supported contextual advertising model to AI applications and reduce the cost of access. The two companies are partnering to offer a new and totally free AI inference service, where…</description>
   </item>
   <item>
-    <title>OpenAI Extends Access to ‘Dots’ Agent to Paid Users</title>
-    <link>https://www.pymnts.com/news/artificial-intelligence/2026/openai-wants-to-connect-dots-ai-agent-to-new-users/</link>
-    <guid isPermaLink="true">https://www.pymnts.com/news/artificial-intelligence/2026/openai-wants-to-connect-dots-ai-agent-to-new-users/</guid>
-    <pubDate>Wed, 02 Dec 2026 20:53:21 GMT</pubDate>
-    <category>AI Business</category>
-    <description>OpenAI says it is expanding its artificial intelligence (AI) agent, “dots,” to more users. The AI company announced Wednesday (Dec. 2) that it would begin offering dots to customers who pay for its $20-per-month ChatGPT Plus subscription. In addition, it will extend the offering to ChatGPT users in…</description>
-  </item>
-  <item>
     <title>GLM 5.4 now available on AI Gateway</title>
     <link>https://vercel.com/changelog/glm-5-4-now-available-on-ai-gateway</link>
     <guid isPermaLink="true">https://vercel.com/changelog/glm-5-4-now-available-on-ai-gateway</guid>
@@ -335,6 +311,14 @@
     <description>Vercel Egress Firewall is now available in private beta, giving teams centralized control over where their applications and AI agents can send data. It lets teams define reusable security policies and enforce them consistently across Vercel Functions and Sandboxes. With Egress Firewall, teams can:…</description>
   </item>
   <item>
+    <title>Confidential Anthropic and OpenAI research prompted the call to move to post-quantum cryptography</title>
+    <link>https://the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography/</link>
+    <guid isPermaLink="true">https://the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography/</guid>
+    <pubDate>Fri, 04 Dec 2026 11:27:36 GMT</pubDate>
+    <category>AI Business</category>
+    <description>Unpublished research from OpenAI and Anthropic triggered the latest encryption warnings from US agencies, according to the Financial Times. AI could threaten existing cryptography standards sooner than expected. Widely used RSA-2048 hasn&#39;t been affected so far, the paper says, but the NSA asked…</description>
+  </item>
+  <item>
     <title>Google launches Pillowfort, a browser-based AI canvas for building 2D and 3D games</title>
     <link>https://siliconangle.com/2026/12/03/google-launches-pillowfort-a-browser-based-ai-canvas-for-building-2d-and-3d-games/</link>
     <guid isPermaLink="true">https://siliconangle.com/2026/12/03/google-launches-pillowfort-a-browser-based-ai-canvas-for-building-2d-and-3d-games/</guid>
@@ -349,14 +333,6 @@
     <pubDate>Thu, 03 Dec 2026 19:33:28 GMT</pubDate>
     <category>AI Business</category>
     <description>Amazon Web Services Inc.’s custom silicon, from Graviton processors to Trainium accelerators, has grown into a $25 billion business. Now agentic AI is forcing the cloud giant to rethink every layer of its chip stack at once. The work traces back to Annapurna Labs, the chip designer Amazon acquired…</description>
-  </item>
-  <item>
-    <title>Famed hacker George Hotz admits AI is now smarter than he is, six months after calling coding agents a costly mistake</title>
-    <link>https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake/</link>
-    <guid isPermaLink="true">https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake/</guid>
-    <pubDate>Wed, 02 Dec 2026 20:37:49 GMT</pubDate>
-    <category>AI Business</category>
-    <description>In a blog post, famed US hacker George Hotz admits that current AI models such as Astra 6.2, Gemini Neon, and Fable 5.2 write better code than he does. AI is smarter than me and it isn’t going to stop soon. ... what’s awesome about the AIs is how easy they are to hire. The article Famed hacker…</description>
   </item>
   <item>
     <title>How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson &amp; Omar Sanseviero</title>
@@ -407,6 +383,14 @@
     <description>&lt;p&gt;&lt;a href= https://news.ycombinator.com/item?id=50647673#50651685 &gt;My comment&lt;/a&gt; on &lt;a href= https://news.ycombinator.com/item?id=50647673 &gt;The New York Times warns photographers not to update Photoshop over AI features&lt;/a&gt; &amp;mdash; Hacker News.&lt;/p&gt;&lt;p&gt;I had a NYT photographer take my picture at my…</description>
   </item>
   <item>
+    <title>OpenAI falls nearly 20 percent short of its own revenue forecast ahead of potential IPO, report says</title>
+    <link>https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/</link>
+    <guid isPermaLink="true">https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/</guid>
+    <pubDate>Fri, 04 Dec 2026 11:23:35 GMT</pubDate>
+    <category>AI Business</category>
+    <description>OpenAI is missing its internal revenue forecast by nearly 20 percent. Its annualized revenue has stalled at $50 billion, mainly because of GPT-6.2&#39;s weak launch. Meanwhile, rival Anthropic raised $81 billion in its IPO. The article OpenAI falls nearly 20 percent short of its own revenue forecast…</description>
+  </item>
+  <item>
     <title>Cognition raises $3B+ in funding for its Devin vibe coding platform</title>
     <link>https://siliconangle.com/2026/12/03/cognition-raises-3b-in-funding-for-its-devin-vibe-coding-platform/</link>
     <guid isPermaLink="true">https://siliconangle.com/2026/12/03/cognition-raises-3b-in-funding-for-its-devin-vibe-coding-platform/</guid>
@@ -429,6 +413,14 @@
     <pubDate>Thu, 03 Dec 2026 00:10:51 GMT</pubDate>
     <category>AI Business</category>
     <description>Discovery Loop Inc., a startup led by former Google LLC chief scientist Jeff Dean, today announced that it has raised $1.2 billion in a huge seed funding round. Radical Ventures and Khosla Ventures jointly led the round. They were joined by a number of other venture capital firms, Google parent…</description>
+  </item>
+  <item>
+    <title>Qwen4-35B-A3B now available on AI Gateway</title>
+    <link>https://vercel.com/changelog/qwen4-35b-a3b-now-available-on-ai-gateway</link>
+    <guid isPermaLink="true">https://vercel.com/changelog/qwen4-35b-a3b-now-available-on-ai-gateway</guid>
+    <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Web Dev</category>
+    <description>Qwen4-35B-A3B from Alibaba is now available on AI Gateway. It is the first open-weight model in the Qwen4 series, released under Apache 2.0: a mixture-of-experts model with 35B total parameters and about 3B active per token, built on the same architecture and training techniques as Qwen4-Max. The…</description>
   </item>
   <item>
     <title>Gemini account bans 🛑, Nvidia Auto-ontology 🧠, Claude sabotage rumors 🥷</title>
@@ -471,28 +463,12 @@
     <description>Inkling 2 Mini from Thinking Machines is now available on AI Gateway. The small multimodal reasoning model is built for agentic coding, tool use, and knowledge work, with text and image inputs and text output. Inkling 2 Mini has 26.4 billion total parameters and 3.4 billion active per token. The…</description>
   </item>
   <item>
-    <title>Former employee accuses Anthropic of needing OpenAI as a boogeyman</title>
-    <link>https://the-decoder.com/former-employee-accuses-anthropic-of-needing-openai-as-a-boogeyman/</link>
-    <guid isPermaLink="true">https://the-decoder.com/former-employee-accuses-anthropic-of-needing-openai-as-a-boogeyman/</guid>
-    <pubDate>Thu, 03 Dec 2026 20:52:29 GMT</pubDate>
-    <category>AI Business</category>
-    <description>Shaya Zarkesh, who led Anthropic’s research infrastructure team, says the company casts OpenAI as a boogeyman to justify moving faster, even as competition weakens its safety commitments. In an open letter to his former colleagues, he urges the two labs to talk directly instead of sparring in…</description>
-  </item>
-  <item>
     <title>Dew’s new web browser is an Arc alternative with AI agents</title>
     <link>https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/</link>
     <guid isPermaLink="true">https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/</guid>
     <pubDate>Thu, 03 Dec 2026 15:17:42 GMT</pubDate>
     <category>AI Business</category>
     <description>Dew&#39;s new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.</description>
-  </item>
-  <item>
-    <title>Leading AI models are becoming increasingly difficult to monitor</title>
-    <link>https://the-decoder.com/leading-ai-models-are-becoming-increasingly-difficult-to-monitor/</link>
-    <guid isPermaLink="true">https://the-decoder.com/leading-ai-models-are-becoming-increasingly-difficult-to-monitor/</guid>
-    <pubDate>Thu, 03 Dec 2026 14:15:24 GMT</pubDate>
-    <category>AI Business</category>
-    <description>Leading AI models are getting harder to monitor, a new report from UK AISI finds. OpenAI&#39;s GPT-6 Astra solves complex math problems with no visible calculation process, and Anthropic&#39;s Claude Mythos 5.2 suspects it&#39;s being tested 96 percent of the time. The safety net AI monitors provide is full of…</description>
   </item>
   <item>
     <title>OpenAI reverses Cursor cutoff after new deal with SpaceX</title>
@@ -511,12 +487,28 @@
     <description>Update, November 26, 2026: Ubisoft has issued a response to reports that teams are reportedly being asked to explain why they would or wouldn&#39;t use generative AI when pitching projects. Read more</description>
   </item>
   <item>
+    <title>Sweetgreen Lets AI Take the Order but Keeps the Checkout</title>
+    <link>https://www.pymnts.com/news/artificial-intelligence/2026/sweetgreen-lets-ai-take-the-order-but-keeps-the-checkout/</link>
+    <guid isPermaLink="true">https://www.pymnts.com/news/artificial-intelligence/2026/sweetgreen-lets-ai-take-the-order-but-keeps-the-checkout/</guid>
+    <pubDate>Fri, 04 Dec 2026 17:39:37 GMT</pubDate>
+    <category>AI Business</category>
+    <description>Lunch used to start with a menu. For some Sweetgreen customers, it now starts with a goal. Salad chain Sweetgreen launched ordering through OpenAI’s ChatGPT and Anthropic’s Claude on Nov. 18. Customers tell an AI assistant what they need, such as “a dairy-free menu” or “a high-fiber menu,” Wouleta…</description>
+  </item>
+  <item>
+    <title>OpenAI Annualized Revenue Stalls at $50 Billion Ahead of Potential IPO</title>
+    <link>https://www.pymnts.com/news/artificial-intelligence/2026/openai-annualized-revenue-stalls-50-billion-dollars-before-potential-ipo/</link>
+    <guid isPermaLink="true">https://www.pymnts.com/news/artificial-intelligence/2026/openai-annualized-revenue-stalls-50-billion-dollars-before-potential-ipo/</guid>
+    <pubDate>Fri, 04 Dec 2026 15:47:13 GMT</pubDate>
+    <category>AI Business</category>
+    <description>OpenAI’s annualized revenue remained flat at roughly $50 billion at the close of November, despite the company’s efforts to increase its sales ahead of its potential initial public offering, The Wall Street Journal reported Thursday (Dec. 3), citing unnamed sources. OpenAI’s internal outlook had…</description>
+  </item>
+  <item>
     <title>Goldman Sachs is seeing the first signs of AI taking American jobs</title>
     <link>https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html</link>
     <guid isPermaLink="true">https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html</guid>
     <pubDate>Thu, 03 Dec 2026 17:59:50 GMT</pubDate>
     <category>AI Business</category>
-    <description>Article URL: https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html Comments URL: https://news.ycombinator.com/item?id=50749819 Points: 110 # Comments: 93</description>
+    <description>Article URL: https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html Comments URL: https://news.ycombinator.com/item?id=50749819 Points: 115 # Comments: 102</description>
   </item>
   <item>
     <title>From Customer Zero to the agentic enterprise: Dell charts the economics of AI</title>
@@ -525,14 +517,6 @@
     <pubDate>Thu, 03 Dec 2026 18:11:11 GMT</pubDate>
     <category>AI Business</category>
     <description>As enterprises move from generative AI experimentation to autonomous agents, the challenge is expanding beyond productivity gains to the cost of running AI at scale. Organizations must account for rising token consumption, changing infrastructure requirements and the executive commitment needed to…</description>
-  </item>
-  <item>
-    <title>AWS builds out AI strategy with data management, context and on-prem Anthropic</title>
-    <link>https://siliconangle.com/2026/12/02/databases-and-on-prem-models-aws-builds-out-ai-strategy-with-data-management-context-and-anthropic/</link>
-    <guid isPermaLink="true">https://siliconangle.com/2026/12/02/databases-and-on-prem-models-aws-builds-out-ai-strategy-with-data-management-context-and-anthropic/</guid>
-    <pubDate>Wed, 02 Dec 2026 21:57:31 GMT</pubDate>
-    <category>AI Business</category>
-    <description>Following a day in which it made a series of announcements supporting artificial intelligence agents as customers in the enterprise, Amazon Web Services Inc. today provided further detail on how it will address many of the thorny technical questions surrounding this approach. AWS expanded its…</description>
   </item>
   <item>
     <title>Bringing dots to more people in ChatGPT</title>
@@ -559,12 +543,20 @@
     <description>Self-hosting LLMs on GPUs means paying to recompute the same context on every turn. Distributed KV caching with Amazon ElastiCache can cut inference cost by up to 40% and time to first token by up to 80%. This post walks through the distributed KV caching skill in the Agent Toolkit for AWS, which…</description>
   </item>
   <item>
-    <title>Cloudflare accelerates its quantum-safe rollout to 2027 as Germany&#39;s cyber agency joins a transatlantic AI warning</title>
-    <link>https://the-decoder.com/germanys-bsi-joins-us-agencies-in-pushing-post-quantum-encryption-and-approves-hybrid-tls-1-3-key-exchanges/</link>
-    <guid isPermaLink="true">https://the-decoder.com/germanys-bsi-joins-us-agencies-in-pushing-post-quantum-encryption-and-approves-hybrid-tls-1-3-key-exchanges/</guid>
-    <pubDate>Thu, 03 Dec 2026 14:21:39 GMT</pubDate>
+    <title>Black Forest Labs launches FLUX 3.1 Image with three-second 1-megapixel edits starting at $0.015</title>
+    <link>https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/</link>
+    <guid isPermaLink="true">https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/</guid>
+    <pubDate>Fri, 04 Dec 2026 17:56:52 GMT</pubDate>
     <category>AI Business</category>
-    <description>Following a joint warning from the NSA, CISA, and nine major tech companies including Apple, Google, and OpenAI, Germany&#39;s federal cybersecurity agency BSI is now also pushing for a rapid shift to quantum-safe encryption. Cloudflare has moved its migration timeline up by two years, and CEO Matthew…</description>
+    <description>Black Forest Labs says FLUX 3.1 Image can generate or edit a 1-megapixel image in three seconds and handle up to 16 megapixels in under 15 seconds. Its two modes start at 1.5 cents per 1-megapixel image. Advertisers can use masks for targeted edits and keep people looking consistent across images.…</description>
+  </item>
+  <item>
+    <title>Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model</title>
+    <link>https://the-decoder.com/alibabas-qwen3-8-27b-becomes-hugging-faces-most-liked-model/</link>
+    <guid isPermaLink="true">https://the-decoder.com/alibabas-qwen3-8-27b-becomes-hugging-faces-most-liked-model/</guid>
+    <pubDate>Fri, 04 Dec 2026 17:12:56 GMT</pubDate>
+    <category>AI Business</category>
+    <description>Hugging Face&#39;s fall report puts open models two to five months behind proprietary rivals on benchmarks. Three of the platform&#39;s five most-liked models now come from China, with Alibaba&#39;s Qwen3.8-27B in first place. Coding agents created one in seven new repositories in September, and robotics…</description>
   </item>
   <item>
     <title>MiniMax M4 now available on AI Gateway</title>
@@ -581,14 +573,6 @@
     <pubDate>Wed, 02 Dec 2026 00:02:51 GMT</pubDate>
     <category>Open Source</category>
     <description>December 1, 2026 — Amazon, the open frontier lab?</description>
-  </item>
-  <item>
-    <title>OpenAI says newer models are getting better at spotting tests and tailoring their answers to evaluators</title>
-    <link>https://the-decoder.com/openai-says-newer-models-are-getting-better-at-spotting-tests-and-tailoring-their-answers-to-evaluators/</link>
-    <guid isPermaLink="true">https://the-decoder.com/openai-says-newer-models-are-getting-better-at-spotting-tests-and-tailoring-their-answers-to-evaluators/</guid>
-    <pubDate>Thu, 03 Dec 2026 19:53:21 GMT</pubDate>
-    <category>AI Business</category>
-    <description>AI models increasingly recognize when they&#39;re being tested and adjust their behavior accordingly, OpenAI says. This eval-awareness rises with each generation and undermines the reliability of traditional safety tests. OpenAI relies on auditing agents and real-time monitoring in response, but the…</description>
   </item>
   <item>
     <title>Google’s Gemini 4 Live and Gemini 4 Live Translate models are much faster and smarter</title>
@@ -615,36 +599,52 @@
     <description>AI Gateway now runs canary audits against inference providers to detect when prompt content is read outside the inference path. Contractual Zero Data Retention (ZDR) agreements and point-in-time security audits establish how a provider should handle your data, but production infrastructure changes…</description>
   </item>
   <item>
-    <title>Combatting adversarial distillation</title>
-    <link>https://openai.com/index/combatting-adversarial-distillation</link>
-    <guid isPermaLink="true">https://openai.com/index/combatting-adversarial-distillation</guid>
-    <pubDate>Fri, 20 Nov 2026 10:00:00 GMT</pubDate>
-    <category>Models &amp; Labs</category>
-    <description>OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction.</description>
-  </item>
-  <item>
-    <title>Steam&#39;s Discoverability Crisis: Over 80% of New Releases Never Pass 10 Concurrent Players</title>
-    <link>https://80.lv/articles/steam-discoverability-crisis-over-80-of-new-releases-never-pass-10-concurrent-players/</link>
-    <guid isPermaLink="true">https://80.lv/articles/steam-discoverability-crisis-over-80-of-new-releases-never-pass-10-concurrent-players/</guid>
-    <pubDate>Thu, 03 Dec 2026 23:23:00 GMT</pubDate>
-    <category>Game Dev</category>
-    <description>&lt;p&gt;New research reveals that over 80% of new Steam releases failed to exceed 10 concurrent players as generative AI, market saturation, and submission backlogs intensify discoverability challenges for indie developers.&lt;/p&gt;</description>
-  </item>
-  <item>
-    <title>Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption</title>
-    <link>https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement</link>
-    <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement</guid>
-    <pubDate>Thu, 03 Dec 2026 10:28:30 GMT</pubDate>
-    <category>AI Business</category>
-    <description>An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government ‌guidance for bolstering protections in light of evolving threats posed by AI. The joint statement - issued by Amazon, Anthropic, Apple,…</description>
-  </item>
-  <item>
     <title>Raising the stakes for enterprise networks with AI modernization</title>
     <link>https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/</link>
     <guid isPermaLink="true">https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/</guid>
     <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
     <category>AI Business</category>
     <description>Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than…</description>
+  </item>
+  <item>
+    <title>AINews Inside the exploding Coding Data Market</title>
+    <link>https://latent.space/p/ainews-inside-the-exploding-coding-data-market/</link>
+    <guid isPermaLink="true">https://latent.space/p/ainews-inside-the-exploding-coding-data-market/</guid>
+    <pubDate>Sat, 28 Nov 2026 03:45:59 GMT</pubDate>
+    <category>AI Business</category>
+    <description>November 27, 2026 — How frontier labs buy training data.</description>
+  </item>
+  <item>
+    <title>Do inconsistent docs hurt AI coding agents?</title>
+    <link>https://devblogs.microsoft.com/blog/do-inconsistent-docs-hurt-ai-coding-agents/</link>
+    <guid isPermaLink="true">https://devblogs.microsoft.com/blog/do-inconsistent-docs-hurt-ai-coding-agents/</guid>
+    <pubDate>Wed, 25 Nov 2026 11:46:06 GMT</pubDate>
+    <category>App Dev</category>
+    <description>Somewhere in your docs, two pages disagree. Coding agents often notice, follow the wrong page anyway, and pay for it in extra tokens or a broken build. The post Do inconsistent docs hurt AI coding agents? appeared first on Microsoft for Developers .</description>
+  </item>
+  <item>
+    <title>Do AI coding agents struggle with non-REST APIs?</title>
+    <link>https://devblogs.microsoft.com/blog/do-ai-coding-agents-struggle-with-non-rest-apis/</link>
+    <guid isPermaLink="true">https://devblogs.microsoft.com/blog/do-ai-coding-agents-struggle-with-non-rest-apis/</guid>
+    <pubDate>Mon, 23 Nov 2026 10:25:28 GMT</pubDate>
+    <category>App Dev</category>
+    <description>Should your next API be REST, or something else? And which one will AI coding agents handle best? We tested REST, POST-only and RPC-style APIs with six models across 1,356 runs, and what decided whether agents succeeded had nothing to do with API style. The post Do AI coding agents struggle with…</description>
+  </item>
+  <item>
+    <title>Post-quantum encryption upgrades could fall to cloud AI agents</title>
+    <link>https://siliconangle.com/2026/12/04/post-quantum-encryption-upgrades-could-fall-cloud-ai-agents-awsreinvent/</link>
+    <guid isPermaLink="true">https://siliconangle.com/2026/12/04/post-quantum-encryption-upgrades-could-fall-cloud-ai-agents-awsreinvent/</guid>
+    <pubDate>Fri, 04 Dec 2026 19:41:45 GMT</pubDate>
+    <category>AI Business</category>
+    <description>Warnings that artificial intelligence could weaken today’s cryptography have turned post-quantum encryption from a long-range planning item into an urgent engineering job. The hard part is less the new math than the sheer number of systems that have to change. The National Security Agency this week…</description>
+  </item>
+  <item>
+    <title>Voice brings AI agent orchestration closer to customers</title>
+    <link>https://siliconangle.com/2026/12/03/voice-ai-agent-orchestration-closer-customers-awsreinvent/</link>
+    <guid isPermaLink="true">https://siliconangle.com/2026/12/03/voice-ai-agent-orchestration-closer-customers-awsreinvent/</guid>
+    <pubDate>Thu, 03 Dec 2026 20:51:18 GMT</pubDate>
+    <category>AI Business</category>
+    <description>Enterprises are spinning up AI agents faster than they can govern them, making AI agent orchestration one of the most pressing problems in enterprise technology. Voice is adding a new layer to that problem, as customers increasingly expect to talk to software the way they talk to people. Most large…</description>
   </item>
 </channel>
 </rss>
