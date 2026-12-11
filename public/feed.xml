@@ -5,7 +5,7 @@
   <link>https://wetiu.github.io/ai-pulse/</link>
   <atom:link href="https://wetiu.github.io/ai-pulse/feed.xml" rel="self" type="application/rss+xml" />
   <description>Important AI news for builders - game dev, web dev, app dev, art &amp; creative, and the AI business.</description>
-  <lastBuildDate>Thu, 10 Dec 2026 22:38:25 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 15:02:18 GMT</lastBuildDate>
   <item>
     <title>OpenAI and AWS expand partnership at re:Invent</title>
     <link>https://openai.com/index/openai-aws-reinvent-2026</link>
@@ -15,12 +15,12 @@
     <description>OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.</description>
   </item>
   <item>
-    <title>Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model</title>
-    <link>https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/</link>
-    <guid isPermaLink="true">https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/</guid>
-    <pubDate>Fri, 04 Dec 2026 16:37:31 GMT</pubDate>
-    <category>Models &amp; Labs</category>
-    <description>Mistral AI released Crashtral, a 1.5B-parameter physics foundation model that predicts full-vehicle frontal crash deformation, stress and plastic strain. Fine-tuning needs 6.8x to 27x fewer simulations than training from scratch. Open weights arrive on Hugging Face in January. The post Mistral AI…</description>
+    <title>Anthropic’s Claude Duet AI agent for work leaves research preview and drops its waitlist</title>
+    <link>https://siliconangle.com/2026/12/10/anthropics-claude-duet-ai-agent-for-work-leaves-research-preview-and-drops-its-waitlist/</link>
+    <guid isPermaLink="true">https://siliconangle.com/2026/12/10/anthropics-claude-duet-ai-agent-for-work-leaves-research-preview-and-drops-its-waitlist/</guid>
+    <pubDate>Thu, 10 Dec 2026 22:50:41 GMT</pubDate>
+    <category>AI Business</category>
+    <description>Artificial intelligence model developer Anthropic PBC today announced that its proactive AI agent for work, Claude Duet, has come out of research preview, and the waitlist that has controlled access to the agent since its launch in October has also lifted. Introduced initially to Pro and Max…</description>
   </item>
   <item>
     <title>Introducing mid-conversation instructions in the Gemini API</title>
@@ -53,6 +53,14 @@
     <pubDate>Wed, 09 Dec 2026 21:17:22 GMT</pubDate>
     <category>AI Business</category>
     <description>A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.</description>
+  </item>
+  <item>
+    <title>The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude</title>
+    <link>https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants</link>
+    <guid isPermaLink="true">https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants</guid>
+    <pubDate>Thu, 10 Dec 2026 21:59:56 GMT</pubDate>
+    <category>AI Business</category>
+    <description>Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, Supported…</description>
   </item>
   <item>
     <title>Inco AI raises $45M seed round to automate AI inference optimization at scale</title>
@@ -183,6 +191,22 @@
     <description>Muse Ember 1.1 from Meta , previously available in stealth as stealth/tinsel-alpha , is now available on AI Gateway , free to use through Tuesday, December 15. It is the next release of Meta&#39;s small execution model for high-volume coding and agent workflows, built for the repeated subtasks agents…</description>
   </item>
   <item>
+    <title>Anthropic raises automated AI research risk to uncertain after internal Model 7 crosses warning threshold</title>
+    <link>https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/</link>
+    <guid isPermaLink="true">https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/</guid>
+    <pubDate>Fri, 11 Dec 2026 12:29:30 GMT</pubDate>
+    <category>AI Business</category>
+    <description>Anthropic says observed progress from its internal Model 7 confirms that AI research has crossed the company’s warning threshold. With models already building production-ready improvements on their own and defenses still falling short against well-equipped attackers, Anthropic is delaying…</description>
+  </item>
+  <item>
+    <title>AI’s Latest Releases Target the Cost of Getting Work Done</title>
+    <link>https://www.pymnts.com/news/artificial-intelligence/2026/ais-latest-releases-target-the-cost-of-getting-work-done/</link>
+    <guid isPermaLink="true">https://www.pymnts.com/news/artificial-intelligence/2026/ais-latest-releases-target-the-cost-of-getting-work-done/</guid>
+    <pubDate>Fri, 11 Dec 2026 00:19:50 GMT</pubDate>
+    <category>AI Business</category>
+    <description>The frontier labs held back this week, with no new flagship models from OpenAI, Google or Anthropic, and the action moved to the back office. Microsoft and Cohere released new speech-to-text models, Meta cut the price of its agent workhorse and Amazon updated its forecasting model. Three Chinese…</description>
+  </item>
+  <item>
     <title>As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger</title>
     <link>https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/</link>
     <guid isPermaLink="true">https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/</guid>
@@ -205,22 +229,6 @@
     <pubDate>Thu, 10 Dec 2026 03:42:22 GMT</pubDate>
     <category>AI Business</category>
     <description>Magic AI Inc., the artificial intelligence startup that was once focused on training specialized coding models to compete with the likes of Cursor and Anthropic PBC’s Claude Code, today announced a major pivot after laying off about a third of its staff. Instead of building models, the startup is…</description>
-  </item>
-  <item>
-    <title>Canva unveils &#39;breakthrough&#39; new AI assistant – but can it turn the company around after a &#39;profoundly difficult&#39; year?</title>
-    <link>https://www.creativebloq.com/news/canva-unveils-breakthrough-new-ai-assistant-but-can-it-turn-the-company-around-after-a-profoundly-difficult-year</link>
-    <guid isPermaLink="true">https://www.creativebloq.com/news/canva-unveils-breakthrough-new-ai-assistant-but-can-it-turn-the-company-around-after-a-profoundly-difficult-year</guid>
-    <pubDate>Tue, 08 Dec 2026 18:00:00 GMT</pubDate>
-    <category>Art &amp; Creative</category>
-    <description>Cora is the company&#39;s new next-generation creative partner .</description>
-  </item>
-  <item>
-    <title>No more manual tuning: Hoid raises $7.8M to automate AI model optimization for non-Nvidia chips</title>
-    <link>https://siliconangle.com/2026/12/07/no-more-manual-tuning-hoid-raises-7-8m-to-automate-ai-model-optimization-for-non-nvidia-chips/</link>
-    <guid isPermaLink="true">https://siliconangle.com/2026/12/07/no-more-manual-tuning-hoid-raises-7-8m-to-automate-ai-model-optimization-for-non-nvidia-chips/</guid>
-    <pubDate>Mon, 07 Dec 2026 13:00:24 GMT</pubDate>
-    <category>AI Business</category>
-    <description>Artificial intelligence model optimization startup Hoid Inc. says it’s giving developers much greater choice about what chips they can use to run their AI applications after raising $7.8 million in seed funding today. The round was led by Inovo.vc and saw the participation of Andreessen Horowitz’s…</description>
   </item>
   <item>
     <title>Joint statement from OpenAI and Anthropic on recent advances in cryptography</title>
@@ -335,14 +343,6 @@
     <description>Physical artificial intelligence interpretability startup World Mechanics PBC formally launched today with $30 million in new funding to help make AI that operates in the physical world understandable and safer to deploy. Founded this year, World Mechanics is a frontier AI research lab and public…</description>
   </item>
   <item>
-    <title>ChatGPT is once again Apple’s most downloaded free iPhone app in the US</title>
-    <link>https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/</guid>
-    <pubDate>Wed, 09 Dec 2026 17:47:47 GMT</pubDate>
-    <category>AI Business</category>
-    <description>ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.</description>
-  </item>
-  <item>
     <title>Fast, trusted calibrated on-device decisions with the new ML Kit Decisions API</title>
     <link>https://developer.android.com/blog/posts/fast-calibrated-on-device-decisions-ml-kit-decisions-api</link>
     <guid isPermaLink="true">https://developer.android.com/blog/posts/fast-calibrated-on-device-decisions-ml-kit-decisions-api</guid>
@@ -357,6 +357,14 @@
     <pubDate>Mon, 07 Dec 2026 16:54:29 GMT</pubDate>
     <category>Web Dev</category>
     <description>Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here&#39;s how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. The post Copilot Fusion: #1 among coding agents, at one-third the cost appeared first on The…</description>
+  </item>
+  <item>
+    <title>Zyphra Releases ZAYA1.5-8B-Diffusion: A Self-Speculative MoE Diffusion LLM With 1.3B Active Parameters and Up to 2.1x Faster Decoding</title>
+    <link>https://www.marktechpost.com/2026/12/11/zyphra-zaya1-5-8b-diffusion-release/</link>
+    <guid isPermaLink="true">https://www.marktechpost.com/2026/12/11/zyphra-zaya1-5-8b-diffusion-release/</guid>
+    <pubDate>Fri, 11 Dec 2026 12:02:45 GMT</pubDate>
+    <category>Models &amp; Labs</category>
+    <description>Zyphra released ZAYA1.5-8B-Diffusion, an Apache 2.0 MoE diffusion language model with 8.8B total and 1.3B active parameters. It drafts and verifies tokens in 1 forward pass, decoding up to 2.1x faster. The post Zyphra Releases ZAYA1.5-8B-Diffusion: A Self-Speculative MoE Diffusion LLM With 1.3B…</description>
   </item>
   <item>
     <title>Conduct raises $100M at $1.35B valuation to speed up ERP upgrades</title>
@@ -407,12 +415,12 @@
     <description>IBM Corp. subsidiary Red Hat today announced an update to its enterprise artificial intelligence platform that gives organizations greater control over autonomous AI agents, standardizes access to internally and externally hosted models, and improves the efficiency of distributed inference…</description>
   </item>
   <item>
-    <title>On theCUBE Pod: AWS goes all-in on AI agents as Nvidia faces mounting scrutiny</title>
-    <link>https://siliconangle.com/2026/12/07/amazon-reinvent-ai-security-thecubepod/</link>
-    <guid isPermaLink="true">https://siliconangle.com/2026/12/07/amazon-reinvent-ai-security-thecubepod/</guid>
-    <pubDate>Mon, 07 Dec 2026 17:22:57 GMT</pubDate>
-    <category>AI Business</category>
-    <description>Amazon Web Services Inc. unveiled a plan at AWS re:Invent to reorient its entire cloud services around artificial intelligence agents — with security and governance as central priorities. That last component is absolutely critical after fears over AI attacks contributed to a sharp drop in bitcoin’s…</description>
+    <title>ML Motion Inbetweener is a free AI inbetweener for Maya and Blender</title>
+    <link>https://www.cgchannel.com/2026/12/ml-motion-inbetweener-is-a-free-ai-inbetweener-for-maya-and-blender/</link>
+    <guid isPermaLink="true">https://www.cgchannel.com/2026/12/ml-motion-inbetweener-is-a-free-ai-inbetweener-for-maya-and-blender/</guid>
+    <pubDate>Tue, 08 Dec 2026 04:30:00 GMT</pubDate>
+    <category>Art &amp; Creative</category>
+    <description>Set the key poses for your animation and have Naughty Dog TD Mauro Lopez&#39;s neat tool generate your character&#39;s motion between them.</description>
   </item>
   <item>
     <title>More agents, fewer blind spots: Inside GitHub Copilot code review</title>
@@ -455,14 +463,6 @@
     <description></description>
   </item>
   <item>
-    <title>The Week’s 10 Biggest Funding Rounds: Pair Of $3B AI Megadeals Lead Busy Lineup</title>
-    <link>https://news.crunchbase.com/venture/biggest-startup-rounds-cognition-baseten/</link>
-    <guid isPermaLink="true">https://news.crunchbase.com/venture/biggest-startup-rounds-cognition-baseten/</guid>
-    <pubDate>Fri, 04 Dec 2026 18:40:01 GMT</pubDate>
-    <category>AI Business</category>
-    <description>This week brought a bevy of ultra-large funding rounds, primarily for startups with an AI bent.</description>
-  </item>
-  <item>
     <title>Google unveils new AI game dev tool called Pillowfort</title>
     <link>https://www.gamedeveloper.com/pc/google-unveils-another-experimental-ai-game-dev-tool-called-pillowfort</link>
     <guid isPermaLink="true">https://www.gamedeveloper.com/pc/google-unveils-another-experimental-ai-game-dev-tool-called-pillowfort</guid>
@@ -493,14 +493,6 @@
     <pubDate>Thu, 10 Dec 2026 16:20:16 GMT</pubDate>
     <category>AI Business</category>
     <description>Black Forest Labs Inc., best known for its FLUX open-source artificial intelligence models for image and video generation, today announced it has acquired Mimic Robotics AG, a Zurich-based robotic learning company. The companies did not reveal the value of the acquisition, other than stating it was…</description>
-  </item>
-  <item>
-    <title>Google is rolling out its Gemini AI agent for work</title>
-    <link>https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis</link>
-    <guid isPermaLink="true">https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis</guid>
-    <pubDate>Wed, 09 Dec 2026 14:30:00 GMT</pubDate>
-    <category>AI Business</category>
-    <description>Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it&#39;s also announcing that people will be able to make specialized Minis AI agents for individual or team use. The…</description>
   </item>
   <item>
     <title>Nvidia, Microsoft, OpenAI and Notion form AI data interoperability consortium</title>
@@ -645,6 +637,14 @@
     <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
     <category>AI Business</category>
     <description></description>
+  </item>
+  <item>
+    <title>Qwen4-35B-A3B now available on AI Gateway</title>
+    <link>https://vercel.com/changelog/qwen4-35b-a3b-now-available-on-ai-gateway</link>
+    <guid isPermaLink="true">https://vercel.com/changelog/qwen4-35b-a3b-now-available-on-ai-gateway</guid>
+    <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Web Dev</category>
+    <description>Qwen4-35B-A3B from Alibaba is now available on AI Gateway. It is the first open-weight model in the Qwen4 series, released under Apache 2.0: a mixture-of-experts model with 35B total parameters and about 3B active per token, built on the same architecture and training techniques as Qwen4-Max. The…</description>
   </item>
 </channel>
 </rss>
