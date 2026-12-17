@@ -5,7 +5,7 @@
   <link>https://wetiu.github.io/ai-pulse/</link>
   <atom:link href="https://wetiu.github.io/ai-pulse/feed.xml" rel="self" type="application/rss+xml" />
   <description>Important AI news for builders - game dev, web dev, app dev, art &amp; creative, and the AI business.</description>
-  <lastBuildDate>Wed, 16 Dec 2026 21:02:11 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 05:49:32 GMT</lastBuildDate>
   <item>
     <title>Google releases new Gemini agent, major Gemini Live upgrade</title>
     <link>https://siliconangle.com/2026/12/14/google-releases-new-gemini-agent-major-gemini-live-upgrade/</link>
@@ -37,14 +37,6 @@
     <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
     <category>Models &amp; Labs</category>
     <description>Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.</description>
-  </item>
-  <item>
-    <title>Freebuff raises $15M as it bets ads can pay for free AI tools</title>
-    <link>https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/</guid>
-    <pubDate>Tue, 15 Dec 2026 14:00:00 GMT</pubDate>
-    <category>AI Business</category>
-    <description>The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.</description>
   </item>
   <item>
     <title>Introducing Claude Managed Agents for Amazon Bedrock (preview)</title>
@@ -87,14 +79,6 @@
     <description>Artificial intelligence startup All Purpose Inc. today announced that it has secured $180 million in funding at a valuation exceeding $1 billion. The Wall Street Journal reported that the company raised the capital over three rounds. The most recent Series A raise was led by NEA. The company’s…</description>
   </item>
   <item>
-    <title>Unity and Google Play launch free game developer training in Nigeria, South Africa, and Kenya</title>
-    <link>https://unity.com/blog/google-play-unity-program</link>
-    <guid isPermaLink="true">https://unity.com/blog/google-play-unity-program</guid>
-    <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Game Dev</category>
-    <description>Free Unity Certified Associate training for aspiring game developers in Nigeria, South Africa and Kenya, from Unity and Google Play. Apply by December 13, 2026.</description>
-  </item>
-  <item>
     <title>NextLM launches Savant 4.0, an AI model that helps take guesswork out of business prospecting</title>
     <link>https://siliconangle.com/2026/12/10/nextlm-launches-savant-4-0-an-ai-model-that-helps-take-guesswork-out-of-business-prospecting/</link>
     <guid isPermaLink="true">https://siliconangle.com/2026/12/10/nextlm-launches-savant-4-0-an-ai-model-that-helps-take-guesswork-out-of-business-prospecting/</guid>
@@ -135,6 +119,14 @@
     <description>&lt;img src= https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GoogleFlowAgent_BlogHero_FINAL_.max-600x600.format-webp.webp &gt;Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.</description>
   </item>
   <item>
+    <title>Google Releases Gemini Decision 2, a Multimodal Model Scoring 79 on AA</title>
+    <link>https://www.marktechpost.com/2026/12/16/google-gemini-decision-2-multimodal-decision-model/</link>
+    <guid isPermaLink="true">https://www.marktechpost.com/2026/12/16/google-gemini-decision-2-multimodal-decision-model/</guid>
+    <pubDate>Thu, 17 Dec 2026 01:08:19 GMT</pubDate>
+    <category>Models &amp; Labs</category>
+    <description>Google has released Gemini Decision 2, a multimodal decision model that returns probabilities instead of text. It scores 79 on the Artificial Analysis Decision Index and costs $0.10 per 1M input tokens, with free output. The post Google Releases Gemini Decision 2, a Multimodal Model Scoring 79 on…</description>
+  </item>
+  <item>
     <title>Chrome DevTools&#39; first year in the agentic era: How it all fits together</title>
     <link>https://developer.chrome.com/blog/chrome-devtools-agentic-era-2026?hl=en</link>
     <guid isPermaLink="true">https://developer.chrome.com/blog/chrome-devtools-agentic-era-2026?hl=en</guid>
@@ -167,6 +159,14 @@
     <description>A South Korean who needs a train ticket can now hand the task to an artificial intelligence (AI) agent without paying to access one. SK Telecom’s A.ll books train tickets, makes calls and obtains government certificates for users who authorize the task and verify their identity, Reuters reported.…</description>
   </item>
   <item>
+    <title>Google launches Titanium, its first dedicated frontier cyber model</title>
+    <link>https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/</guid>
+    <pubDate>Wed, 16 Dec 2026 22:01:11 GMT</pubDate>
+    <category>AI Business</category>
+    <description>Google&#39;s first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.</description>
+  </item>
+  <item>
     <title>NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents</title>
     <link>https://www.marktechpost.com/2026/12/16/nvidia-nemotron-3-5-decision-open-8b-model/</link>
     <guid isPermaLink="true">https://www.marktechpost.com/2026/12/16/nvidia-nemotron-3-5-decision-open-8b-model/</guid>
@@ -175,28 +175,20 @@
     <description>NVIDIA has released Nemotron 3.5 Decision, an open 8B decision model for AI agents. It returns a probability for each option in 1 forward pass and scores 66 on the Artificial Analysis Decision Index. The post NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents appeared first on…</description>
   </item>
   <item>
-    <title>Raven 1 now available on AI Gateway for free</title>
-    <link>https://vercel.com/changelog/raven-1-now-available-on-ai-gateway-for-free</link>
-    <guid isPermaLink="true">https://vercel.com/changelog/raven-1-now-available-on-ai-gateway-for-free</guid>
-    <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Web Dev</category>
-    <description>Raven 1 from LangChain is now available on AI Gateway, free through December 31, 2026. It is a trajectory model, a decision model built to evaluate entire agent trajectories: the full record of an agent run, including its messages, tool calls, and tool results. With a 5M-token context window, it…</description>
-  </item>
-  <item>
-    <title>Exa raises $500M more to help AI applications search the web</title>
-    <link>https://siliconangle.com/2026/12/09/exa-raises-500m-more-to-help-ai-applications-search-the-web/</link>
-    <guid isPermaLink="true">https://siliconangle.com/2026/12/09/exa-raises-500m-more-to-help-ai-applications-search-the-web/</guid>
-    <pubDate>Wed, 09 Dec 2026 21:21:12 GMT</pubDate>
-    <category>AI Business</category>
-    <description>Exa Labs Inc., a startup that develops search tools for artificial intelligence applications, has raised $500 million in funding at a $7 billion valuation. Menlo Ventures led the investment. Fortune reported today that TCV, Tiger Global, Evantic Capital and Sapphire Ventures chipped in as well. The…</description>
-  </item>
-  <item>
     <title>Tinsel Alpha is now available in stealth for free on AI Gateway</title>
     <link>https://vercel.com/changelog/tinsel-alpha-is-now-available-in-stealth-for-free-on-ai-gateway</link>
     <guid isPermaLink="true">https://vercel.com/changelog/tinsel-alpha-is-now-available-in-stealth-for-free-on-ai-gateway</guid>
     <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
     <category>Web Dev</category>
     <description>Tinsel Alpha was the free stealth preview of Meta’s Muse Ember 1.1 on AI Gateway . The model focuses on repeated coding subtasks and tool calling in scalable coding and agent workflows. For multi-model workflows, use a larger reasoning model to plan and handle complex work while Tinsel Alpha takes…</description>
+  </item>
+  <item>
+    <title>Agent Plugins 1.1 brings portable hooks to agents</title>
+    <link>https://vercel.com/changelog/agent-plugins-1-1-brings-portable-hooks-to-agents</link>
+    <guid isPermaLink="true">https://vercel.com/changelog/agent-plugins-1-1-brings-portable-hooks-to-agents</guid>
+    <pubDate>Wed, 16 Dec 2026 21:00:00 GMT</pubDate>
+    <category>Web Dev</category>
+    <description>Agent Plugins 1.1 is now available, bringing portable hooks to agents. Plugin authors can package hooks alongside skills and MCP server configurations to run checks, supply context, and automate steps across compatible clients. Version 1.1 launches with support in ChatGPT and Codex , GitHub Copilot…</description>
   </item>
   <item>
     <title>OpenAI launches Skydive, a faster real-time way for ChatGPT to operate a Mac</title>
@@ -311,6 +303,14 @@
     <description>Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here&#39;s how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. The post Copilot Fusion: #1 among coding agents, at one-third the cost appeared first on The…</description>
   </item>
   <item>
+    <title>Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive</title>
+    <link>https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/</guid>
+    <pubDate>Thu, 17 Dec 2026 00:21:58 GMT</pubDate>
+    <category>AI Business</category>
+    <description>Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.</description>
+  </item>
+  <item>
     <title>Adobe Equips Brands to Win Personal AI Agent Shoppers</title>
     <link>https://www.pymnts.com/news/artificial-intelligence/2026/adobe-equips-brands-to-win-personal-ai-agent-shoppers/</link>
     <guid isPermaLink="true">https://www.pymnts.com/news/artificial-intelligence/2026/adobe-equips-brands-to-win-personal-ai-agent-shoppers/</guid>
@@ -333,6 +333,14 @@
     <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
     <category>Web Dev</category>
     <description></description>
+  </item>
+  <item>
+    <title>Anthropic and Arm Want to Help AI Agents Run Physical Devices</title>
+    <link>https://www.pymnts.com/news/artificial-intelligence/2026/anthropic-and-arm-want-to-help-ai-agents-run-physical-devices/</link>
+    <guid isPermaLink="true">https://www.pymnts.com/news/artificial-intelligence/2026/anthropic-and-arm-want-to-help-ai-agents-run-physical-devices/</guid>
+    <pubDate>Wed, 16 Dec 2026 21:16:08 GMT</pubDate>
+    <category>AI Business</category>
+    <description>Anthropic and compute platform company Arm have joined forces on a software standard designed to help AI agents work with physical devices. The artificial intelligence startup announced Wednesday (Dec. 16) that it had been working with Arm and HHMI Janelia Research Campus to bring the Model…</description>
   </item>
   <item>
     <title>Conduct raises $100M at $1.35B valuation to speed up ERP upgrades</title>
@@ -383,14 +391,6 @@
     <description>While much of the world is still pondering the Nvidia CEO&#39;s fall from grace, its employees remain working away, shipping products, including its first decision model.</description>
   </item>
   <item>
-    <title>Nscale pauses Anthropic data centre build, drops $1.65bn acquisition</title>
-    <link>https://sifted.eu/articles/nscale-pauses-anthropic-data-centre-build-drops-1-65bn-acquisition/</link>
-    <guid isPermaLink="true">https://sifted.eu/articles/nscale-pauses-anthropic-data-centre-build-drops-1-65bn-acquisition/</guid>
-    <pubDate>Thu, 10 Dec 2026 10:22:17 GMT</pubDate>
-    <category>AI Business</category>
-    <description></description>
-  </item>
-  <item>
     <title>Google unveils new AI game dev tool called Pillowfort</title>
     <link>https://www.gamedeveloper.com/pc/google-unveils-another-experimental-ai-game-dev-tool-called-pillowfort</link>
     <guid isPermaLink="true">https://www.gamedeveloper.com/pc/google-unveils-another-experimental-ai-game-dev-tool-called-pillowfort</guid>
@@ -421,6 +421,22 @@
     <pubDate>Tue, 15 Dec 2026 09:55:26 GMT</pubDate>
     <category>Models &amp; Labs</category>
     <description></description>
+  </item>
+  <item>
+    <title>Kraft Heinz Uses AI to Recover $3 Million in Lost Sales</title>
+    <link>https://www.pymnts.com/news/artificial-intelligence/2026/kraft-heinz-uses-ai-to-recover-3-million-in-lost-sales/</link>
+    <guid isPermaLink="true">https://www.pymnts.com/news/artificial-intelligence/2026/kraft-heinz-uses-ai-to-recover-3-million-in-lost-sales/</guid>
+    <pubDate>Wed, 16 Dec 2026 22:39:48 GMT</pubDate>
+    <category>AI Business</category>
+    <description>Kraft Heinz is using artificial intelligence agents and daily store-level data to identify inventory shortages before sales are lost. A 13-week retailer pilot helped recover $3 million in sales. Yet 90% of retailers restrict AI agents to retrieving information, according to PYMNTS Intelligence. For…</description>
+  </item>
+  <item>
+    <title>Google Debuts Gemini Model to Counter AI-Powered Cyberattacks</title>
+    <link>https://www.pymnts.com/news/artificial-intelligence/2026/google-debuts-gemini-model-to-counter-ai-powered-cyberattacks/</link>
+    <guid isPermaLink="true">https://www.pymnts.com/news/artificial-intelligence/2026/google-debuts-gemini-model-to-counter-ai-powered-cyberattacks/</guid>
+    <pubDate>Wed, 16 Dec 2026 21:55:20 GMT</pubDate>
+    <category>AI Business</category>
+    <description>Google has introduced Gemini Titanium, an artificial intelligence designed to defend against AI-powered cyberattacks. “As attackers begin using agents to automate cyberattacks, standard defense is no longer enough,” the tech giant wrote in its announcement Wednesday (Dec. 16). “Titanium is built to…</description>
   </item>
   <item>
     <title>AINews GPT-6.3 Astra: OpenAI&#39;s 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode</title>
@@ -543,6 +559,14 @@
     <description></description>
   </item>
   <item>
+    <title>Perplexity AI Releases Guardian 1 Decider, a Decision Model for Security Detection</title>
+    <link>https://www.marktechpost.com/2026/12/16/perplexity-guardian-1-decider-security-detection-model/</link>
+    <guid isPermaLink="true">https://www.marktechpost.com/2026/12/16/perplexity-guardian-1-decider-security-detection-model/</guid>
+    <pubDate>Thu, 17 Dec 2026 05:25:14 GMT</pubDate>
+    <category>Models &amp; Labs</category>
+    <description>Perplexity has released Guardian 1 Decider, a security detection model that scores logs and agent sessions in 1 forward pass. It reports 0.923 AUPRC on SecDetect, its internal benchmark, at $0.02 per 1M input tokens. The post Perplexity AI Releases Guardian 1 Decider, a Decision Model for Security…</description>
+  </item>
+  <item>
     <title>OpenAI thinks AI agents need to get simpler</title>
     <link>https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview</link>
     <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview</guid>
@@ -567,14 +591,6 @@
     <description></description>
   </item>
   <item>
-    <title>Qwen4-35B-A3B now available on AI Gateway</title>
-    <link>https://vercel.com/changelog/qwen4-35b-a3b-now-available-on-ai-gateway</link>
-    <guid isPermaLink="true">https://vercel.com/changelog/qwen4-35b-a3b-now-available-on-ai-gateway</guid>
-    <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Web Dev</category>
-    <description>Qwen4-35B-A3B from Alibaba is now available on AI Gateway. It is the first open-weight model in the Qwen4 series, released under Apache 2.0: a mixture-of-experts model with 35B total parameters and about 3B active per token, built on the same architecture and training techniques as Qwen4-Max. The…</description>
-  </item>
-  <item>
     <title>&lt;p&gt;How we shipped Unreal Engine 5.9 for the web with an agent swarm&lt;/p&gt;</title>
     <link>https://www.unrealengine.com/news/how-we-shipped-unreal-engine-5-9-for-the-web-with-an-agent-swarm</link>
     <guid isPermaLink="true">https://www.unrealengine.com/news/how-we-shipped-unreal-engine-5-9-for-the-web-with-an-agent-swarm</guid>
@@ -589,6 +605,14 @@
     <pubDate>Tue, 08 Dec 2026 17:00:00 GMT</pubDate>
     <category>Art &amp; Creative</category>
     <description>&lt;img src= https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-600x600.format-webp.webp &gt;Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what&#39;s new.</description>
+  </item>
+  <item>
+    <title>‘You couldn’t build this in San Francisco’: How AI agent startup Viktor went from near-collapse to $2bn unicorn</title>
+    <link>https://sifted.eu/articles/ai-agent-viktor-startup-saas-funding-round-interview/</link>
+    <guid isPermaLink="true">https://sifted.eu/articles/ai-agent-viktor-startup-saas-funding-round-interview/</guid>
+    <pubDate>Thu, 17 Dec 2026 05:00:05 GMT</pubDate>
+    <category>AI Business</category>
+    <description></description>
   </item>
   <item>
     <title>AI isn&#39;t killing US jobs yet, Anthropic says</title>
@@ -615,36 +639,12 @@
     <description>Adobe&#39;s new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.</description>
   </item>
   <item>
-    <title>Anthropic rejects UK Parliament&#39;s second request for unredacted AI safety report</title>
-    <link>https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report/</link>
-    <guid isPermaLink="true">https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report/</guid>
-    <pubDate>Tue, 15 Dec 2026 19:56:35 GMT</pubDate>
-    <category>AI Business</category>
-    <description>Anthropic has twice refused to give the UK Parliament an unredacted copy of METR&#39;s safety report. The company declined even to let lawmakers review it in confidence, offering a meeting instead. METR says the redacted passages cover its most important findings about how much progress Anthropic has…</description>
-  </item>
-  <item>
-    <title>NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs</title>
-    <link>https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model</link>
-    <guid isPermaLink="true">https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model</guid>
-    <pubDate>Tue, 15 Dec 2026 18:00:53 GMT</pubDate>
-    <category>Models &amp; Labs</category>
-    <description></description>
-  </item>
-  <item>
-    <title>Nvidia reportedly pauses AI chip shipments to China</title>
-    <link>https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/</guid>
-    <pubDate>Tue, 15 Dec 2026 15:11:14 GMT</pubDate>
-    <category>AI Business</category>
-    <description>Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.</description>
-  </item>
-  <item>
-    <title>UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct</title>
-    <link>https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/</guid>
-    <pubDate>Tue, 15 Dec 2026 12:41:58 GMT</pubDate>
-    <category>AI Business</category>
-    <description>CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.</description>
+    <title>Gemini Live 1 and Gemini Live Duplex 1 now available on AI Gateway</title>
+    <link>https://vercel.com/changelog/gemini-live-1-and-gemini-live-duplex-1-now-available-on-ai-gateway</link>
+    <guid isPermaLink="true">https://vercel.com/changelog/gemini-live-1-and-gemini-live-duplex-1-now-available-on-ai-gateway</guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Web Dev</category>
+    <description>Gemini Live 1 and Gemini Live Duplex 1 from Google are now available on AI Gateway. Both are real-time audio and video conversation models with more than 2,000 expressive voices, live camera and screen understanding, automatic implicit context caching, Google Search grounding, and SynthID audio…</description>
   </item>
 </channel>
 </rss>
