@@ -5,7 +5,15 @@
   <link>https://wetiu.github.io/ai-pulse/</link>
   <atom:link href="https://wetiu.github.io/ai-pulse/feed.xml" rel="self" type="application/rss+xml" />
   <description>Important AI news for builders - game dev, web dev, app dev, art &amp; creative, and the AI business.</description>
-  <lastBuildDate>Thu, 17 Dec 2026 22:02:52 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 05:19:17 GMT</lastBuildDate>
+  <item>
+    <title>Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it</title>
+    <link>https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/</guid>
+    <pubDate>Fri, 18 Dec 2026 01:32:25 GMT</pubDate>
+    <category>AI Business</category>
+    <description>After a bumpy year, Murati&#39;s Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.</description>
+  </item>
   <item>
     <title>Mistral announces Nano and Flash, the first two Mistral 5 AI family models</title>
     <link>https://siliconangle.com/2026/12/17/mistral-announces-nano-and-flash-the-first-two-mistral-5-ai-family-models/</link>
@@ -23,14 +31,6 @@
     <description>Google LLC today started rolling out a major update to its Gemini artificial intelligence app for consumers. The release introduces an AI agent that users can access through a new “Agent” tab. Additionally, Google has upgraded the app’s Gemini Live mode. The latter feature enables consumers to…</description>
   </item>
   <item>
-    <title>Anthropic’s Claude Duet AI agent for work leaves research preview and drops its waitlist</title>
-    <link>https://siliconangle.com/2026/12/10/anthropics-claude-duet-ai-agent-for-work-leaves-research-preview-and-drops-its-waitlist/</link>
-    <guid isPermaLink="true">https://siliconangle.com/2026/12/10/anthropics-claude-duet-ai-agent-for-work-leaves-research-preview-and-drops-its-waitlist/</guid>
-    <pubDate>Thu, 10 Dec 2026 22:50:41 GMT</pubDate>
-    <category>AI Business</category>
-    <description>Artificial intelligence model developer Anthropic PBC today announced that its proactive AI agent for work, Claude Duet, has come out of research preview, and the waitlist that has controlled access to the agent since its launch in October has also lifted. Introduced initially to Pro and Max…</description>
-  </item>
-  <item>
     <title>Ollive AI keeps agents in check with the Decisions API and Codex</title>
     <link>https://openai.com/business/customer-stories/ollive-ai-decisions-api</link>
     <guid isPermaLink="true">https://openai.com/business/customer-stories/ollive-ai-decisions-api</guid>
@@ -45,6 +45,14 @@
     <pubDate>Fri, 11 Dec 2026 16:12:47 GMT</pubDate>
     <category>Models &amp; Labs</category>
     <description>Claude Managed Agents for Amazon Bedrock is now in preview. Anthropic&#39;s managed agent loop runs as an AWS service: model calls run under an IAM role in your account, tools run in an environment you control, and private systems are reached through AgentCore Gateway. We explain how it works and walk…</description>
+  </item>
+  <item>
+    <title>Anthropic launches Claude Conjectures biology catalog with up to $100M in grants</title>
+    <link>https://siliconangle.com/2026/12/17/anthropic-launches-claude-conjectures-biology-catalog-with-up-to-100m-in-grants/</link>
+    <guid isPermaLink="true">https://siliconangle.com/2026/12/17/anthropic-launches-claude-conjectures-biology-catalog-with-up-to-100m-in-grants/</guid>
+    <pubDate>Thu, 17 Dec 2026 22:29:39 GMT</pubDate>
+    <category>AI Business</category>
+    <description>Artificial intelligence model developer Anthropic PBC today launched Claude Conjectures, an open catalog of potential biology discoveries found by Claude AI agents, alongside up to $100 million in grants for scientists to test them. The catalog comes out of two months of work in which Anthropic’s…</description>
   </item>
   <item>
     <title>At CodeRabbit, a designer turns ideas into software with Codex</title>
@@ -77,14 +85,6 @@
     <pubDate>Tue, 15 Dec 2026 21:06:12 GMT</pubDate>
     <category>AI Business</category>
     <description>Artificial intelligence startup All Purpose Inc. today announced that it has secured $180 million in funding at a valuation exceeding $1 billion. The Wall Street Journal reported that the company raised the capital over three rounds. The most recent Series A raise was led by NEA. The company’s…</description>
-  </item>
-  <item>
-    <title>OpenAI launches flagship GPT-6.3 model with efficiency, video processing improvements</title>
-    <link>https://siliconangle.com/2026/12/11/openai-launches-flagship-gpt-6-3-model-with-efficiency-video-processing-improvements/</link>
-    <guid isPermaLink="true">https://siliconangle.com/2026/12/11/openai-launches-flagship-gpt-6-3-model-with-efficiency-video-processing-improvements/</guid>
-    <pubDate>Sat, 12 Dec 2026 01:31:16 GMT</pubDate>
-    <category>AI Business</category>
-    <description>OpenAI Group PBC today started rolling out GPT-6.3 Astra, its new flagship large language model. The company compared the LLM against Anthropic PBC’s Fable 5.2 across nine benchmarks. The tests spanned fields such as programming, data science and legal work. OpenAI says that GPT-6.3 Astra achieved…</description>
   </item>
   <item>
     <title>Introducing GPT‑6.3 Astra</title>
@@ -143,6 +143,22 @@
     <description>OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.</description>
   </item>
   <item>
+    <title>CopilotKit Releases OpenBot: A Free Grok Bot alternative for Enterprises</title>
+    <link>https://www.marktechpost.com/2026/12/17/copilotkit-openbot-open-source-grok-bot-alternative/</link>
+    <guid isPermaLink="true">https://www.marktechpost.com/2026/12/17/copilotkit-openbot-open-source-grok-bot-alternative/</guid>
+    <pubDate>Fri, 18 Dec 2026 02:26:21 GMT</pubDate>
+    <category>Models &amp; Labs</category>
+    <description>CopilotKit released OpenBot, an open-source agent workspace where every Bot gets its own sandboxed computer. Teams can self-host it on Kubernetes, bring their own LangChain, ADK or Mastra agents, and white-label it. The post CopilotKit Releases OpenBot: A Free Grok Bot alternative for Enterprises…</description>
+  </item>
+  <item>
+    <title>Healthcare AI startup Ellipsis Health raises $70M for its Sage care manager</title>
+    <link>https://siliconangle.com/2026/12/17/healthcare-ai-startup-ellipsis-health-raises-70m-for-its-sage-care-manager/</link>
+    <guid isPermaLink="true">https://siliconangle.com/2026/12/17/healthcare-ai-startup-ellipsis-health-raises-70m-for-its-sage-care-manager/</guid>
+    <pubDate>Thu, 17 Dec 2026 23:25:02 GMT</pubDate>
+    <category>AI Business</category>
+    <description>Healthcare artificial intelligence startup Ellipsis Health Inc. today announced that it has raised $70 million in new funding to expand its Sage AI care manager into more areas of patient care. Based in San Francisco, Ellipsis is building what it calls an AI clinical operating system for continuous…</description>
+  </item>
+  <item>
     <title>Google launches Titanium, its first dedicated frontier cyber model</title>
     <link>https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/</link>
     <guid isPermaLink="true">https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/</guid>
@@ -159,14 +175,6 @@
     <description>NVIDIA has released Nemotron 3.5 Decision, an open 8B decision model for AI agents. It returns a probability for each option in 1 forward pass and scores 66 on the Artificial Analysis Decision Index. The post NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents appeared first on…</description>
   </item>
   <item>
-    <title>Tinsel Alpha is now available in stealth for free on AI Gateway</title>
-    <link>https://vercel.com/changelog/tinsel-alpha-is-now-available-in-stealth-for-free-on-ai-gateway</link>
-    <guid isPermaLink="true">https://vercel.com/changelog/tinsel-alpha-is-now-available-in-stealth-for-free-on-ai-gateway</guid>
-    <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Web Dev</category>
-    <description>Tinsel Alpha was the free stealth preview of Meta’s Muse Ember 1.1 on AI Gateway . The model focuses on repeated coding subtasks and tool calling in scalable coding and agent workflows. For multi-model workflows, use a larger reasoning model to plan and handle complex work while Tinsel Alpha takes…</description>
-  </item>
-  <item>
     <title>Infinity announces Ignition: a universal model compiler for any AI chip</title>
     <link>https://siliconangle.com/2026/12/17/infinity-announces-ignition-a-universal-model-compiler-for-any-ai-chip/</link>
     <guid isPermaLink="true">https://siliconangle.com/2026/12/17/infinity-announces-ignition-a-universal-model-compiler-for-any-ai-chip/</guid>
@@ -181,6 +189,14 @@
     <pubDate>Wed, 16 Dec 2026 21:00:00 GMT</pubDate>
     <category>Web Dev</category>
     <description>Agent Plugins 1.1 is now available, bringing portable hooks to agents. Plugin authors can package hooks alongside skills and MCP server configurations to run checks, supply context, and automate steps across compatible clients. Version 1.1 launches with support in ChatGPT and Codex , GitHub Copilot…</description>
+  </item>
+  <item>
+    <title>Perplexity moves into vibe coding with its rival to Claude Code and Cursor</title>
+    <link>https://siliconangle.com/2026/12/17/perplexity-moves-into-vibe-coding-with-its-rival-to-claude-code-and-cursor/</link>
+    <guid isPermaLink="true">https://siliconangle.com/2026/12/17/perplexity-moves-into-vibe-coding-with-its-rival-to-claude-code-and-cursor/</guid>
+    <pubDate>Fri, 18 Dec 2026 02:54:27 GMT</pubDate>
+    <category>AI Business</category>
+    <description>Perplexity AI Inc. is pushing further into artificial intelligence agents and away from its conversational search roots with the launch of Perplexity for Engineering, a new coding agent capable of operating across local development environments, remote machines and the cloud. The company unveiled…</description>
   </item>
   <item>
     <title>What artists taught us about creative tools in 2026</title>
@@ -311,6 +327,14 @@
     <description></description>
   </item>
   <item>
+    <title>Release of OpenAI’s upcoming AI smart speaker reportedly pushed back</title>
+    <link>https://siliconangle.com/2026/12/17/release-of-openais-upcoming-ai-smart-speaker-reportedly-pushed-back/</link>
+    <guid isPermaLink="true">https://siliconangle.com/2026/12/17/release-of-openais-upcoming-ai-smart-speaker-reportedly-pushed-back/</guid>
+    <pubDate>Fri, 18 Dec 2026 00:09:00 GMT</pubDate>
+    <category>AI Business</category>
+    <description>OpenAI Group PBC is reportedly delaying the release of its upcoming ring-like smart speaker device because of supply chain issues. The company has been rumored to be working on such a device for over a year, and earlier reports indicated that it’s going to be shaped like a donut and won’t have a…</description>
+  </item>
+  <item>
     <title>Nano Banana 3 brings precise creative control to your images</title>
     <link>https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/</link>
     <guid isPermaLink="true">https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/</guid>
@@ -335,12 +359,12 @@
     <description>In a new analysis with Microsoft&#39;s AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog .</description>
   </item>
   <item>
-    <title>Cyera, a cybersecurity startup focused on agent safety, raises $1B</title>
-    <link>https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/</guid>
-    <pubDate>Wed, 16 Dec 2026 19:13:34 GMT</pubDate>
-    <category>AI Business</category>
-    <description>Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.</description>
+    <title>AINews Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads</title>
+    <link>https://latent.space/p/ainews-claude-conjectures/</link>
+    <guid isPermaLink="true">https://latent.space/p/ainews-claude-conjectures/</guid>
+    <pubDate>Fri, 18 Dec 2026 03:39:31 GMT</pubDate>
+    <category>Models &amp; Labs</category>
+    <description>December 17, 2026 — Hundreds of research leads, four preliminary experimental results, and a glimpse of Anthropic’s unreleased Model 7.</description>
   </item>
   <item>
     <title>White House Launches AI Workforce Hub to Track How Jobs Are Changing</title>
@@ -455,14 +479,6 @@
     <description>European decentralized artificial intelligence research lab Macrocosmos Ltd. announced today that it collaborated with AI cloud company Verda Cloud Oy on a pilot to train a 30-billion-parameter AI model using only Verda’s idle off-peak capacity. Verda is a neocloud based in Helsinki, Finland,…</description>
   </item>
   <item>
-    <title>Welcome Qwen 4: Cutting-edge intelligence on-device</title>
-    <link>https://huggingface.co/blog/qwen4</link>
-    <guid isPermaLink="true">https://huggingface.co/blog/qwen4</guid>
-    <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-    <category>App Dev</category>
-    <description></description>
-  </item>
-  <item>
     <title>Perplexity AI Releases Guardian 1 Decider, a Decision Model for Security Detection</title>
     <link>https://www.marktechpost.com/2026/12/16/perplexity-guardian-1-decider-security-detection-model/</link>
     <guid isPermaLink="true">https://www.marktechpost.com/2026/12/16/perplexity-guardian-1-decider-security-detection-model/</guid>
@@ -493,6 +509,14 @@
     <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
     <category>AI Business</category>
     <description></description>
+  </item>
+  <item>
+    <title>How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day</title>
+    <link>https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/</link>
+    <guid isPermaLink="true">https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/</guid>
+    <pubDate>Thu, 17 Dec 2026 23:34:10 GMT</pubDate>
+    <category>Web Dev</category>
+    <description>Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day appeared first on The…</description>
   </item>
   <item>
     <title>&lt;p&gt;How we shipped Unreal Engine 5.9 for the web with an agent swarm&lt;/p&gt;</title>
@@ -535,20 +559,20 @@
     <description></description>
   </item>
   <item>
+    <title>Mistral 5 Flash and Nano now available on AI Gateway</title>
+    <link>https://vercel.com/changelog/mistral-5-flash-and-nano-now-available-on-ai-gateway</link>
+    <guid isPermaLink="true">https://vercel.com/changelog/mistral-5-flash-and-nano-now-available-on-ai-gateway</guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Web Dev</category>
+    <description>Mistral 5 Flash and Mistral 5 Nano from Mistral are now available on AI Gateway in preview. Both are mixture-of-experts reasoning models with a 1M-token context window. Flash has 422B total and 24B active parameters, and Nano has 95B total and 7B active parameters. Both models always reason, with…</description>
+  </item>
+  <item>
     <title>Gemini Live 1 and Gemini Live Duplex 1 now available on AI Gateway</title>
     <link>https://vercel.com/changelog/gemini-live-1-and-gemini-live-duplex-1-now-available-on-ai-gateway</link>
     <guid isPermaLink="true">https://vercel.com/changelog/gemini-live-1-and-gemini-live-duplex-1-now-available-on-ai-gateway</guid>
     <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
     <category>Web Dev</category>
     <description>Gemini Live 1 and Gemini Live Duplex 1 from Google are now available on AI Gateway. Both are real-time audio and video conversation models with more than 2,000 expressive voices, live camera and screen understanding, automatic implicit context caching, Google Search grounding, and SynthID audio…</description>
-  </item>
-  <item>
-    <title>NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs</title>
-    <link>https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model</link>
-    <guid isPermaLink="true">https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model</guid>
-    <pubDate>Tue, 15 Dec 2026 18:00:53 GMT</pubDate>
-    <category>Models &amp; Labs</category>
-    <description></description>
   </item>
   <item>
     <title>Gemini Decision 2 now available on AI Gateway</title>
@@ -567,22 +591,6 @@
     <description>On a modern 120 Hz Android phone, your app gets roughly 8.3 milliseconds to produce each frame. Meet that metric every time and everything feels smooth. Miss it, and your users feel the stutter right away.</description>
   </item>
   <item>
-    <title>Deploying AI agents in practice: guardrails, token spend, and proving value</title>
-    <link>https://sifted.eu/articles/deploying-ai-agents-in-practice-brnd/</link>
-    <guid isPermaLink="true">https://sifted.eu/articles/deploying-ai-agents-in-practice-brnd/</guid>
-    <pubDate>Fri, 11 Dec 2026 16:04:09 GMT</pubDate>
-    <category>AI Business</category>
-    <description></description>
-  </item>
-  <item>
-    <title>Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)</title>
-    <link>https://simonwillison.net/2026/Dec/9/running-local-llms/</link>
-    <guid isPermaLink="true">https://simonwillison.net/2026/Dec/9/running-local-llms/</guid>
-    <pubDate>Wed, 09 Dec 2026 23:56:27 GMT</pubDate>
-    <category>Models &amp; Labs</category>
-    <description>&lt;p&gt;&lt;strong&gt;&lt;a href= https://www.youtube.com/watch?v=_cUd4W6HMXI &gt;Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt; &lt;a href= https://github.com/datasette/datasette-llama-server &gt;datasette-llama-server&lt;/a&gt; is a brand new plugin for…</description>
-  </item>
-  <item>
     <title>Gemini Nano Banana 3 now available on AI Gateway</title>
     <link>https://vercel.com/changelog/gemini-nano-banana-3-now-available-on-ai-gateway</link>
     <guid isPermaLink="true">https://vercel.com/changelog/gemini-nano-banana-3-now-available-on-ai-gateway</guid>
@@ -591,12 +599,12 @@
     <description>Gemini Nano Banana 3 from Google is now available on AI Gateway. It generates images from text prompts and edits existing images from an instruction, with output up to 4K, and upscales existing images to 2K or 4K. Use generateText or streamText in AI SDK to receive the generated image as a file.…</description>
   </item>
   <item>
-    <title>AINews Anthropic joins OpenAI and MAI to shows its Pretraining Curve.</title>
-    <link>https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/</link>
-    <guid isPermaLink="true">https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/</guid>
-    <pubDate>Sat, 05 Dec 2026 02:53:58 GMT</pubDate>
-    <category>Models &amp; Labs</category>
-    <description>December 4, 2026 — Is this loss?</description>
+    <title>Anthropic’s Claude gets dictation support with Quick Write</title>
+    <link>https://siliconangle.com/2026/12/17/anthropics-claude-gets-dictation-support-with-quick-write/</link>
+    <guid isPermaLink="true">https://siliconangle.com/2026/12/17/anthropics-claude-gets-dictation-support-with-quick-write/</guid>
+    <pubDate>Fri, 18 Dec 2026 02:18:16 GMT</pubDate>
+    <category>AI Business</category>
+    <description>Anthropic PBC says it’s enhancing its chatbot Claude’s ability to understand spoken commands with the launch of a new Quick Write feature that lets users dictate the prompts they’d normally type. In an update, Anthropic said that Quick Write is not going to be switched on by default. Rather, users…</description>
   </item>
   <item>
     <title>Panzura opens enterprise file systems to AI agents with real-time security</title>
@@ -629,14 +637,6 @@
     <pubDate>Mon, 14 Dec 2026 19:39:29 GMT</pubDate>
     <category>AI Business</category>
     <description>In tech news, everyone loves the shiny new toys, and changes to partner programs rarely make headlines, but they are among the most reliable signals of where a vendor expects its growth to come from. You don’t often see companies change partner programs because rewriting discounts and developing…</description>
-  </item>
-  <item>
-    <title>Anthropic shares AI risk update based on data from internal ‘Model 7’</title>
-    <link>https://siliconangle.com/2026/12/11/anthropic-shares-ai-risk-update-based-on-data-from-internal-model-7/</link>
-    <guid isPermaLink="true">https://siliconangle.com/2026/12/11/anthropic-shares-ai-risk-update-based-on-data-from-internal-model-7/</guid>
-    <pubDate>Fri, 11 Dec 2026 23:39:37 GMT</pubDate>
-    <category>AI Business</category>
-    <description>Anthropic PBC has shared an update about the risks posed by its artificial intelligence models and the steps that it’s taking to address them. The update took the form of two lengthy reports published on Thursday. Anthropic also released a third, 45-page paper about its efforts to predict AI…</description>
   </item>
   <item>
     <title>How Web Time Travel Helps Post-Train Models in Forecasting</title>
