@@ -5,7 +5,15 @@
   <link>https://wetiu.github.io/ai-pulse/</link>
   <atom:link href="https://wetiu.github.io/ai-pulse/feed.xml" rel="self" type="application/rss+xml" />
   <description>Important AI news for builders - game dev, web dev, app dev, art &amp; creative, and the AI business.</description>
-  <lastBuildDate>Fri, 18 Dec 2026 12:42:07 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 21:57:37 GMT</lastBuildDate>
+  <item>
+    <title>Google launches Gemini Helium, a fast new AI model for everyday work and AI agents</title>
+    <link>https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/</link>
+    <guid isPermaLink="true">https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/</guid>
+    <pubDate>Fri, 18 Dec 2026 18:34:29 GMT</pubDate>
+    <category>AI Business</category>
+    <description>Google has launched Gemini Helium, a faster, cheaper AI model for coding, routine workflows, and AI agents that work in parallel. At its highest reasoning setting, Helium matches Claude Opus 5.5 on the Artificial Analysis Intelligence Index at about a third of the cost. The article Google launches…</description>
+  </item>
   <item>
     <title>Mistral announces Nano and Flash, the first two Mistral 5 AI family models</title>
     <link>https://siliconangle.com/2026/12/17/mistral-announces-nano-and-flash-the-first-two-mistral-5-ai-family-models/</link>
@@ -15,20 +23,12 @@
     <description>Paris-based foundation model developer Mistral AI SAS today announced the launch of the Mistral 5 family of models, starting with Nano and Flash, officially dubbed the “NanoChonks.” The company has also said they are, weight for weight, the best open models ever released and brought receipts,…</description>
   </item>
   <item>
-    <title>Google releases new Gemini agent, major Gemini Live upgrade</title>
-    <link>https://siliconangle.com/2026/12/14/google-releases-new-gemini-agent-major-gemini-live-upgrade/</link>
-    <guid isPermaLink="true">https://siliconangle.com/2026/12/14/google-releases-new-gemini-agent-major-gemini-live-upgrade/</guid>
-    <pubDate>Mon, 14 Dec 2026 23:43:02 GMT</pubDate>
-    <category>AI Business</category>
-    <description>Google LLC today started rolling out a major update to its Gemini artificial intelligence app for consumers. The release introduces an AI agent that users can access through a new “Agent” tab. Additionally, Google has upgraded the app’s Gemini Live mode. The latter feature enables consumers to…</description>
-  </item>
-  <item>
     <title>Thinking Machines launches its real-time AI model in limited preview</title>
     <link>https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/</link>
     <guid isPermaLink="true">https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/</guid>
     <pubDate>Fri, 18 Dec 2026 01:32:25 GMT</pubDate>
     <category>AI Business</category>
-    <description>After a bumpy year, Murati&#39;s Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.</description>
+    <description>After a bumpy year, Murati&#39;s Thinking Machines delivered a small but real win — the real-time AI model it said was coming.</description>
   </item>
   <item>
     <title>Ollive AI keeps agents in check with the Decisions API and Codex</title>
@@ -37,14 +37,6 @@
     <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
     <category>Models &amp; Labs</category>
     <description>Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.</description>
-  </item>
-  <item>
-    <title>Introducing Claude Managed Agents for Amazon Bedrock (preview)</title>
-    <link>https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/</link>
-    <guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/</guid>
-    <pubDate>Fri, 11 Dec 2026 16:12:47 GMT</pubDate>
-    <category>Models &amp; Labs</category>
-    <description>Claude Managed Agents for Amazon Bedrock is now in preview. Anthropic&#39;s managed agent loop runs as an AWS service: model calls run under an IAM role in your account, tools run in an environment you control, and private systems are reached through AgentCore Gateway. We explain how it works and walk…</description>
   </item>
   <item>
     <title>Anthropic launches Claude Conjectures biology catalog with up to $100M in grants</title>
@@ -151,6 +143,14 @@
     <description>OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.</description>
   </item>
   <item>
+    <title>Savitar Enterprises raises $45M for its AI operating system for energy and utilities</title>
+    <link>https://siliconangle.com/2026/12/18/savitar-enterprises-raises-45m-for-its-ai-operating-system-for-energy-and-utilities/</link>
+    <guid isPermaLink="true">https://siliconangle.com/2026/12/18/savitar-enterprises-raises-45m-for-its-ai-operating-system-for-energy-and-utilities/</guid>
+    <pubDate>Fri, 18 Dec 2026 14:00:26 GMT</pubDate>
+    <category>AI Business</category>
+    <description>Critical infrastructure management company Savitar Enterprises today announced that it has raised $45 million in new funding to accelerate the international expansion of its artificial intelligence operating system for energy and utilities. Savitar offers what it calls an AI-native operating system…</description>
+  </item>
+  <item>
     <title>CopilotKit Releases OpenBot: A Free Grok Bot alternative for Enterprises</title>
     <link>https://www.marktechpost.com/2026/12/17/copilotkit-openbot-open-source-grok-bot-alternative/</link>
     <guid isPermaLink="true">https://www.marktechpost.com/2026/12/17/copilotkit-openbot-open-source-grok-bot-alternative/</guid>
@@ -159,28 +159,20 @@
     <description>CopilotKit released OpenBot, an open-source agent workspace where every Bot gets its own sandboxed computer. Teams can self-host it on Kubernetes, bring their own LangChain, ADK or Mastra agents, and white-label it. The post CopilotKit Releases OpenBot: A Free Grok Bot alternative for Enterprises…</description>
   </item>
   <item>
+    <title>raven-1 now available on AI Gateway for free</title>
+    <link>https://vercel.com/changelog/raven-1-now-available-on-ai-gateway-for-free</link>
+    <guid isPermaLink="true">https://vercel.com/changelog/raven-1-now-available-on-ai-gateway-for-free</guid>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Web Dev</category>
+    <description>r aven-1 from LangChain is now available on AI Gateway, free through December 31, 2026. It is a trajectory model, a decision model built to evaluate entire agent trajectories: the full record of an agent run, including its messages, tool calls, and tool results. With a 5M-token context window, it…</description>
+  </item>
+  <item>
     <title>Healthcare AI startup Ellipsis Health raises $70M for its Sage care manager</title>
     <link>https://siliconangle.com/2026/12/17/healthcare-ai-startup-ellipsis-health-raises-70m-for-its-sage-care-manager/</link>
     <guid isPermaLink="true">https://siliconangle.com/2026/12/17/healthcare-ai-startup-ellipsis-health-raises-70m-for-its-sage-care-manager/</guid>
     <pubDate>Thu, 17 Dec 2026 23:25:02 GMT</pubDate>
     <category>AI Business</category>
     <description>Healthcare artificial intelligence startup Ellipsis Health Inc. today announced that it has raised $70 million in new funding to expand its Sage AI care manager into more areas of patient care. Based in San Francisco, Ellipsis is building what it calls an AI clinical operating system for continuous…</description>
-  </item>
-  <item>
-    <title>Google launches Titanium, its first dedicated frontier cyber model</title>
-    <link>https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/</guid>
-    <pubDate>Wed, 16 Dec 2026 22:01:11 GMT</pubDate>
-    <category>AI Business</category>
-    <description>Google&#39;s first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.</description>
-  </item>
-  <item>
-    <title>NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents</title>
-    <link>https://www.marktechpost.com/2026/12/16/nvidia-nemotron-3-5-decision-open-8b-model/</link>
-    <guid isPermaLink="true">https://www.marktechpost.com/2026/12/16/nvidia-nemotron-3-5-decision-open-8b-model/</guid>
-    <pubDate>Wed, 16 Dec 2026 11:04:07 GMT</pubDate>
-    <category>Models &amp; Labs</category>
-    <description>NVIDIA has released Nemotron 3.5 Decision, an open 8B decision model for AI agents. It returns a probability for each option in 1 forward pass and scores 66 on the Artificial Analysis Decision Index. The post NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents appeared first on…</description>
   </item>
   <item>
     <title>Infinity announces Ignition: a universal model compiler for any AI chip</title>
@@ -199,6 +191,14 @@
     <description>Agent Plugins 1.1 is now available, bringing portable hooks to agents. Plugin authors can package hooks alongside skills and MCP server configurations to run checks, supply context, and automate steps across compatible clients. Version 1.1 launches with support in ChatGPT and Codex , GitHub Copilot…</description>
   </item>
   <item>
+    <title>Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model</title>
+    <link>https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/</link>
+    <guid isPermaLink="true">https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/</guid>
+    <pubDate>Fri, 18 Dec 2026 14:43:28 GMT</pubDate>
+    <category>Models &amp; Labs</category>
+    <description>Google DeepMind released EmbeddingGemma for Biomedicine, an open 740M-parameter embedding model (440M active) that maps medical images, clinical text and single-cell data into 1 space, beating MedSigLIP on 26 of 27 tasks. The post Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding…</description>
+  </item>
+  <item>
     <title>Perplexity moves into vibe coding with its rival to Claude Code and Cursor</title>
     <link>https://siliconangle.com/2026/12/17/perplexity-moves-into-vibe-coding-with-its-rival-to-claude-code-and-cursor/</link>
     <guid isPermaLink="true">https://siliconangle.com/2026/12/17/perplexity-moves-into-vibe-coding-with-its-rival-to-claude-code-and-cursor/</guid>
@@ -215,14 +215,6 @@
     <description>&lt;img src= https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_thumbnail.max-600x600.format-webp.webp &gt;Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.</description>
   </item>
   <item>
-    <title>OpenAI launches Skydive, a faster real-time way for ChatGPT to operate a Mac</title>
-    <link>https://siliconangle.com/2026/12/14/openai-launches-skydive-a-faster-real-time-way-for-chatgpt-to-operate-a-mac/</link>
-    <guid isPermaLink="true">https://siliconangle.com/2026/12/14/openai-launches-skydive-a-faster-real-time-way-for-chatgpt-to-operate-a-mac/</guid>
-    <pubDate>Mon, 14 Dec 2026 22:27:53 GMT</pubDate>
-    <category>AI Business</category>
-    <description>ChatGPT developer OpenAI Group PBC today launched Skydive, a new interface in its ChatGPT desktop app for macOS designed to operate a user’s computer in real time. Speed is the main selling point. According to OpenAI, Skydive works more than 10 times faster than the computer use capability already…</description>
-  </item>
-  <item>
     <title>How Mozilla used GPT-6 Cyber to find 146 Firefox bugs</title>
     <link>https://openai.com/business/customer-stories/mozilla-firefox-security</link>
     <guid isPermaLink="true">https://openai.com/business/customer-stories/mozilla-firefox-security</guid>
@@ -237,6 +229,14 @@
     <pubDate>Tue, 08 Dec 2026 05:00:00 GMT</pubDate>
     <category>Models &amp; Labs</category>
     <description>Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.</description>
+  </item>
+  <item>
+    <title>Market beyond your means</title>
+    <link>https://openai.com/index/market-beyond-your-means</link>
+    <guid isPermaLink="true">https://openai.com/index/market-beyond-your-means</guid>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    <category>AI Business</category>
+    <description>Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.</description>
   </item>
   <item>
     <title>OpenAI&#39;s Skydive 🪂, Gemini agent 📅, DeepSeek Flash ⚡</title>
@@ -279,6 +279,14 @@
     <description>Startup investors were in high-spending holiday spirits this week, backing an above-average number of rounds in the multiple hundreds of millions, as well as a $10 billion financing for Jeff Bezos’ space venture Blue Origin.</description>
   </item>
   <item>
+    <title>Introducing Gemini Helium</title>
+    <link>https://deepmind.google/blog/introducing-gemini-helium/</link>
+    <guid isPermaLink="true">https://deepmind.google/blog/introducing-gemini-helium/</guid>
+    <pubDate>Tue, 08 Dec 2026 14:20:38 GMT</pubDate>
+    <category>Models &amp; Labs</category>
+    <description></description>
+  </item>
+  <item>
     <title>Perplexity wades into the AI coding wars with model-agnostic agents</title>
     <link>https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/</link>
     <guid isPermaLink="true">https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/</guid>
@@ -309,14 +317,6 @@
     <pubDate>Mon, 07 Dec 2026 16:54:29 GMT</pubDate>
     <category>Web Dev</category>
     <description>Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here&#39;s how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. The post Copilot Fusion: #1 among coding agents, at one-third the cost appeared first on The…</description>
-  </item>
-  <item>
-    <title>Arm and Anthropic want one standard for AI agents in robotics and industry</title>
-    <link>https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/</link>
-    <guid isPermaLink="true">https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/</guid>
-    <pubDate>Thu, 17 Dec 2026 17:41:20 GMT</pubDate>
-    <category>AI Business</category>
-    <description>Arm, Anthropic, and the Janelia Research Campus are expanding the Model Hardware Standard (MHS) to robotics and industrial automation. The model-agnostic standard lets AI agents discover and control devices from different manufacturers on a network. AWS, Infineon, and Universal Robots are already…</description>
   </item>
   <item>
     <title>Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive</title>
@@ -383,14 +383,6 @@
     <description>December 17, 2026 — Hundreds of research leads, four preliminary experimental results, and a glimpse of Anthropic’s unreleased Model 7.</description>
   </item>
   <item>
-    <title>White House Launches AI Workforce Hub to Track How Jobs Are Changing</title>
-    <link>https://www.pymnts.com/news/artificial-intelligence/2026/white-house-launches-ai-workforce-hub-track-how-jobs-are-changing/</link>
-    <guid isPermaLink="true">https://www.pymnts.com/news/artificial-intelligence/2026/white-house-launches-ai-workforce-hub-track-how-jobs-are-changing/</guid>
-    <pubDate>Thu, 17 Dec 2026 17:00:27 GMT</pubDate>
-    <category>AI Business</category>
-    <description>The White House and the Department of Labor launched the SI Workforce Hub Wednesday (Dec. 16) to track how artificial intelligence is reshaping the labor market in the United States, according to a press release. An initial assessment found that employers are using AI primarily to change how people…</description>
-  </item>
-  <item>
     <title>AI startup Aesona raises $6.2M to try to prevent a world where disagreement doesn’t exist</title>
     <link>https://siliconangle.com/2026/12/15/ai-startup-aesona-raises-6-2m-to-try-and-prevent-a-world-where-disagreement-doesnt-exist/</link>
     <guid isPermaLink="true">https://siliconangle.com/2026/12/15/ai-startup-aesona-raises-6-2m-to-try-and-prevent-a-world-where-disagreement-doesnt-exist/</guid>
@@ -407,12 +399,28 @@
     <description></description>
   </item>
   <item>
+    <title>Thinking Machines debuts multimodal Inkling Interaction model</title>
+    <link>https://siliconangle.com/2026/12/18/thinking-machines-debuts-multimodal-inkling-interaction-model/</link>
+    <guid isPermaLink="true">https://siliconangle.com/2026/12/18/thinking-machines-debuts-multimodal-inkling-interaction-model/</guid>
+    <pubDate>Fri, 18 Dec 2026 21:07:35 GMT</pubDate>
+    <category>AI Business</category>
+    <description>Thinking Machines Labs Inc. has opened access to Inkling Interaction, a large language model that uses so-called branched forks to process prompts. The company stated on Thursday that the LLM is designed for lengthy user sessions. A business analyst, for example, could have the model generate a…</description>
+  </item>
+  <item>
     <title>AINews GPT-6.3 Astra: OpenAI&#39;s 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode</title>
     <link>https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/</link>
     <guid isPermaLink="true">https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/</guid>
     <pubDate>Sat, 12 Dec 2026 04:30:34 GMT</pubDate>
     <category>Models &amp; Labs</category>
     <description>December 11, 2026 — When is it worth giving Codex the whole day? OpenAI’s kernel benchmark makes a good case.</description>
+  </item>
+  <item>
+    <title>Staying in the loop: Measuring human oversight of agent-mediated AI research</title>
+    <link>https://openai.com/index/human-oversight-of-ai-research</link>
+    <guid isPermaLink="true">https://openai.com/index/human-oversight-of-ai-research</guid>
+    <pubDate>Fri, 18 Dec 2026 11:30:00 GMT</pubDate>
+    <category>Research</category>
+    <description>OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.</description>
   </item>
   <item>
     <title>Nous Research launches Hermes Mobile for iPhone and Android, but app store subscribers pay about 50 percent more</title>
@@ -423,7 +431,15 @@
     <description>Nous Research has launched an official app for its open-source Hermes agent on iPhone, iPad, and Android. The app supports routines, voice conversations, and group chats with multiple agents. But subscriptions cost about 50 percent more on the App Store than on the web, a markup well above Apple&#39;s…</description>
   </item>
   <item>
-    <title>Mistral takes aim at China’s open AI dominance with two new models</title>
+    <title>Introducing GPT-Live-1.2 with full-duplex video</title>
+    <link>https://openai.com/index/introducing-gpt-live-1-2</link>
+    <guid isPermaLink="true">https://openai.com/index/introducing-gpt-live-1-2</guid>
+    <pubDate>Fri, 18 Dec 2026 08:00:00 GMT</pubDate>
+    <category>Models &amp; Labs</category>
+    <description>GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.</description>
+  </item>
+  <item>
+    <title>Mistral takes aim at China’s open AI dominance with 2 new models</title>
     <link>https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/</link>
     <guid isPermaLink="true">https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/</guid>
     <pubDate>Thu, 17 Dec 2026 18:29:37 GMT</pubDate>
@@ -455,6 +471,14 @@
     <description>Vercel Sandbox now supports managed AI Gateway credentials, allowing your agents to use models through AI Gateway without creating an API key or passing one into your sandbox. The default sandbox image includes fx , Claude Code, Codex, Pi, and OpenCode. When you enable AI Gateway at sandbox…</description>
   </item>
   <item>
+    <title>Personal AI agents stumble on social cues and honesty in Scale Labs&#39; new PSI Bench tests</title>
+    <link>https://the-decoder.com/personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests/</link>
+    <guid isPermaLink="true">https://the-decoder.com/personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests/</guid>
+    <pubDate>Fri, 18 Dec 2026 13:22:46 GMT</pubDate>
+    <category>AI Business</category>
+    <description>Scale Labs uses PSI Bench to test how well AI agents handle real everyday tasks over days and weeks, from calendars to group chats. The result: even the best model, GPT 6.3 Astra, solves only about 52 percent of the 85 tasks. The agents particularly lack social awareness and the discipline to ask…</description>
+  </item>
+  <item>
     <title>DeepSeek V4.1 Flash 1214 now available on AI Gateway</title>
     <link>https://vercel.com/changelog/deepseek-v4-1-flash-1214-now-available-on-ai-gateway</link>
     <guid isPermaLink="true">https://vercel.com/changelog/deepseek-v4-1-flash-1214-now-available-on-ai-gateway</guid>
@@ -471,12 +495,28 @@
     <description>Four AI-agent workflows to automate 3D data preparation with Unity Asset Transformer, Asset Manager, and Pipeline Automation. No specialist required.</description>
   </item>
   <item>
+    <title>Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’</title>
+    <link>https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses</link>
+    <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses</guid>
+    <pubDate>Fri, 18 Dec 2026 13:00:03 GMT</pubDate>
+    <category>AI Business</category>
+    <description>Anthropic says its Claude AI agents have generated tens of thousands of potential discoveries in biology. Now, the company needs human scientists to help test Claude&#39;s conjectures out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post…</description>
+  </item>
+  <item>
     <title>British AI firm Macrocosmos trains 30B-parameter model using only off-peak GPU capacity</title>
     <link>https://siliconangle.com/2026/12/16/british-ai-firm-macrocosmos-trains-30b-parameter-model-using-only-off-peak-gpu-capacity/</link>
     <guid isPermaLink="true">https://siliconangle.com/2026/12/16/british-ai-firm-macrocosmos-trains-30b-parameter-model-using-only-off-peak-gpu-capacity/</guid>
     <pubDate>Wed, 16 Dec 2026 15:00:25 GMT</pubDate>
     <category>AI Business</category>
     <description>European decentralized artificial intelligence research lab Macrocosmos Ltd. announced today that it collaborated with AI cloud company Verda Cloud Oy on a pilot to train a 30-billion-parameter AI model using only Verda’s idle off-peak capacity. Verda is a neocloud based in Helsinki, Finland,…</description>
+  </item>
+  <item>
+    <title>How we built Intelligent UI in ChatGPT</title>
+    <link>https://openai.com/index/how-we-built-intelligent-ui</link>
+    <guid isPermaLink="true">https://openai.com/index/how-we-built-intelligent-ui</guid>
+    <pubDate>Fri, 18 Dec 2026 08:00:00 GMT</pubDate>
+    <category>Models &amp; Labs</category>
+    <description>Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.</description>
   </item>
   <item>
     <title>Perplexity AI Releases Guardian 1 Decider, a Decision Model for Security Detection</title>
@@ -535,6 +575,30 @@
     <description>&lt;img src= https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-600x600.format-webp.webp &gt;Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what&#39;s new.</description>
   </item>
   <item>
+    <title>Anthropic wants to pace AI development. Wall Street is betting on acceleration.</title>
+    <link>https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/</guid>
+    <pubDate>Fri, 18 Dec 2026 20:48:26 GMT</pubDate>
+    <category>AI Business</category>
+    <description>Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.</description>
+  </item>
+  <item>
+    <title>Meta Targets Big Business With 2027 Muse for Enterprise Launch</title>
+    <link>https://www.pymnts.com/news/artificial-intelligence/2026/meta-targets-big-business-with-2027-muse-for-enterprise-launch/</link>
+    <guid isPermaLink="true">https://www.pymnts.com/news/artificial-intelligence/2026/meta-targets-big-business-with-2027-muse-for-enterprise-launch/</guid>
+    <pubDate>Fri, 18 Dec 2026 17:03:27 GMT</pubDate>
+    <category>AI Business</category>
+    <description>Meta is accelerating its efforts to promote its Muse artificial intelligence (AI) assistant to businesses, The Information reported Thursday (Dec. 17), citing an internal company memo. Meta plans to launch Muse for Enterprise, designed for large corporations, in the first half of 2027, and the…</description>
+  </item>
+  <item>
+    <title>OpenAI adds live video chat to ChatGPT</title>
+    <link>https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/</guid>
+    <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
+    <category>AI Business</category>
+    <description>This means users can show ChatGPT what&#39;s around them through their phone camera to get answers based on what they&#39;re seeing.</description>
+  </item>
+  <item>
     <title>Paradox Interactive reportedly makes generative AI a company direction, not a personal choice with new policy mandating its use</title>
     <link>https://www.gamesindustry.biz/paradox-interactive-reportedly-makes-generative-ai-a-company-direction-not-a-personal-choice-with-new-policy-mandating-its-use</link>
     <guid isPermaLink="true">https://www.gamesindustry.biz/paradox-interactive-reportedly-makes-generative-ai-a-company-direction-not-a-personal-choice-with-new-policy-mandating-its-use</guid>
@@ -559,12 +623,12 @@
     <description>Elm Park Labs built Unity editor tools with AI so experts can edit VR training directly, then used the same workflow to speed up AptiveXR on Meta Quest 3.</description>
   </item>
   <item>
-    <title>Anthropic publishes hundreds of AI-generated biology hypotheses</title>
-    <link>https://the-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses/</link>
-    <guid isPermaLink="true">https://the-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses/</guid>
-    <pubDate>Thu, 17 Dec 2026 18:39:41 GMT</pubDate>
-    <category>AI Business</category>
-    <description>Anthropic has published hundreds of hypotheses in biology generated by AI agents as part of its Claude Conjectures program and is offering researchers $120,000 to test them. To come up with the ideas, the agents comb through scientific papers and raw data while analyzing DNA segments up to 64,000…</description>
+    <title>Gemini Helium now available on AI Gateway</title>
+    <link>https://vercel.com/changelog/gemini-helium-now-available-on-ai-gateway</link>
+    <guid isPermaLink="true">https://vercel.com/changelog/gemini-helium-now-available-on-ai-gateway</guid>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Web Dev</category>
+    <description>Gemini Helium from Google ( google/gemini-helium ) is now available on AI Gateway. It is the successor to Gemini Hydrogen, built for high-volume workflows, parallel subagents, and fast everyday coding with lower latency and cost. Coding and parallel subagents: Handles scoped edits, bug fixes,…</description>
   </item>
   <item>
     <title>‘You couldn’t build this in San Francisco’: How AI agent startup Viktor went from near-collapse to $2bn unicorn</title>
@@ -581,70 +645,6 @@
     <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
     <category>Web Dev</category>
     <description>Mistral 5 Flash and Mistral 5 Nano from Mistral are now available on AI Gateway in preview. Both are mixture-of-experts reasoning models with a 1M-token context window. Flash has 422B total and 24B active parameters, and Nano has 95B total and 7B active parameters. Both models always reason, with…</description>
-  </item>
-  <item>
-    <title>Gemini Live 1 and Gemini Live Duplex 1 now available on AI Gateway</title>
-    <link>https://vercel.com/changelog/gemini-live-1-and-gemini-live-duplex-1-now-available-on-ai-gateway</link>
-    <guid isPermaLink="true">https://vercel.com/changelog/gemini-live-1-and-gemini-live-duplex-1-now-available-on-ai-gateway</guid>
-    <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Web Dev</category>
-    <description>Gemini Live 1 and Gemini Live Duplex 1 from Google are now available on AI Gateway. Both are real-time audio and video conversation models with more than 2,000 expressive voices, live camera and screen understanding, automatic implicit context caching, Google Search grounding, and SynthID audio…</description>
-  </item>
-  <item>
-    <title>Gemini Decision 2 now available on AI Gateway</title>
-    <link>https://vercel.com/changelog/gemini-decision-2-now-available-on-ai-gateway</link>
-    <guid isPermaLink="true">https://vercel.com/changelog/gemini-decision-2-now-available-on-ai-gateway</guid>
-    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Web Dev</category>
-    <description>Gemini Decision 2 from Google is now available on AI Gateway. The model returns Boolean probabilities, choices, and scores instead of generated text for classification, routing, clustering, ranking, and rubric-based scoring. Google reports higher accuracy and lower latency than Gemini Decision 1.…</description>
-  </item>
-  <item>
-    <title>Catching Jetpack Compose performance gotchas with your AI coding agent</title>
-    <link>https://developer.android.com/blog/posts/jetpack-compose-performance-skill-ai-agent</link>
-    <guid isPermaLink="true">https://developer.android.com/blog/posts/jetpack-compose-performance-skill-ai-agent</guid>
-    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    <category>App Dev</category>
-    <description>On a modern 120 Hz Android phone, your app gets roughly 8.3 milliseconds to produce each frame. Meet that metric every time and everything feels smooth. Miss it, and your users feel the stutter right away.</description>
-  </item>
-  <item>
-    <title>Gemini Nano Banana 3 now available on AI Gateway</title>
-    <link>https://vercel.com/changelog/gemini-nano-banana-3-now-available-on-ai-gateway</link>
-    <guid isPermaLink="true">https://vercel.com/changelog/gemini-nano-banana-3-now-available-on-ai-gateway</guid>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Web Dev</category>
-    <description>Gemini Nano Banana 3 from Google is now available on AI Gateway. It generates images from text prompts and edits existing images from an instruction, with output up to 4K, and upscales existing images to 2K or 4K. Use generateText or streamText in AI SDK to receive the generated image as a file.…</description>
-  </item>
-  <item>
-    <title>Anthropic’s Claude gets dictation support with Quick Write</title>
-    <link>https://siliconangle.com/2026/12/17/anthropics-claude-gets-dictation-support-with-quick-write/</link>
-    <guid isPermaLink="true">https://siliconangle.com/2026/12/17/anthropics-claude-gets-dictation-support-with-quick-write/</guid>
-    <pubDate>Fri, 18 Dec 2026 02:18:16 GMT</pubDate>
-    <category>AI Business</category>
-    <description>Anthropic PBC says it’s enhancing its chatbot Claude’s ability to understand spoken commands with the launch of a new Quick Write feature that lets users dictate the prompts they’d normally type. In an update, Anthropic said that Quick Write is not going to be switched on by default. Rather, users…</description>
-  </item>
-  <item>
-    <title>Panzura opens enterprise file systems to AI agents with real-time security</title>
-    <link>https://siliconangle.com/2026/12/17/panzura-opens-enterprise-file-systems-to-ai-agents-with-real-time-security/</link>
-    <guid isPermaLink="true">https://siliconangle.com/2026/12/17/panzura-opens-enterprise-file-systems-to-ai-agents-with-real-time-security/</guid>
-    <pubDate>Thu, 17 Dec 2026 16:05:28 GMT</pubDate>
-    <category>AI Business</category>
-    <description>Hybrid cloud file storage provider Panzura LLC today announced a new way for artificial intelligence agents to search corporate file systems that it says addresses a potential security loophole in the way enterprise search engines handle changes to access privileges. The Panzura Nexus Model Context…</description>
-  </item>
-  <item>
-    <title>TypeSafe AI Releases Jev 1.16 Decision Model With 24-Month Support</title>
-    <link>https://www.marktechpost.com/2026/12/17/typesafe-ai-jev-1-16-decision-model-long-term-support/</link>
-    <guid isPermaLink="true">https://www.marktechpost.com/2026/12/17/typesafe-ai-jev-1-16-decision-model-long-term-support/</guid>
-    <pubDate>Thu, 17 Dec 2026 09:25:17 GMT</pubDate>
-    <category>Models &amp; Labs</category>
-    <description>TypeSafe AI has released Jev 1.16, a decision model guaranteed through at least December 16, 2028. It adds workspaces, HIPAA support and a US-only endpoint, at $0.021 per 1M input tokens until December 31. The post TypeSafe AI Releases Jev 1.16 Decision Model With 24-Month Support appeared first on…</description>
-  </item>
-  <item>
-    <title>Monitor, compare, and improve models with generative AI online model monitoring in SageMaker AI optimizer</title>
-    <link>https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer/</link>
-    <guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer/</guid>
-    <pubDate>Tue, 15 Dec 2026 19:22:56 GMT</pubDate>
-    <category>Models &amp; Labs</category>
-    <description>Amazon SageMaker AI online model monitoring scores your model&#39;s live answers against a quality bar every few minutes, with no ground-truth labels. We set it up end to end through SageMaker AI optimizer to catch a retrieval regression, shadow-test a cheaper model, and fine-tune it to match…</description>
   </item>
 </channel>
 </rss>
