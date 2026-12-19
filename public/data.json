@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-19T05:08:37.086Z",
-  "count": 334,
-  "focusCount": 201,
+  "generatedAt": "2026-12-19T12:01:32.480Z",
+  "count": 317,
+  "focusCount": 191,
   "topics": [
     "Game Dev",
     "Web Dev",
@@ -13,20 +13,6 @@
     "Research"
   ],
   "items": [
-    {
-      "title": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents",
-      "url": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/",
-      "summary": "Google has launched Gemini Helium, a faster, cheaper AI model for coding, routine workflows, and AI agents that work in parallel. At its highest reasoning setting, Helium matches Claude Opus 5.5 on the Artificial Analysis Intelligence Index at about a third of the cost. The article Google launches…",
-      "source": "The Decoder",
-      "feedTopic": "AI Business",
-      "weight": 2,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-18T18:34:29.000Z",
-      "topic": "AI Business",
-      "importance": 14.9,
-      "isFocus": true
-    },
     {
       "title": "Mistral announces Nano and Flash, the first two Mistral 5 AI family models",
       "url": "https://siliconangle.com/2026/12/17/mistral-announces-nano-and-flash-the-first-two-mistral-5-ai-family-models/",
@@ -210,20 +196,6 @@
       "isFocus": false
     },
     {
-      "title": "Google Releases Gemini Decision 2, a Multimodal Model Scoring 79 on AA",
-      "url": "https://www.marktechpost.com/2026/12/16/google-gemini-decision-2-multimodal-decision-model/",
-      "summary": "Google has released Gemini Decision 2, a multimodal decision model that returns probabilities instead of text. It scores 79 on the Artificial Analysis Decision Index and costs $0.10 per 1M input tokens, with free output. The post Google Releases Gemini Decision 2, a Multimodal Model Scoring 79 on…",
-      "source": "MarkTechPost",
-      "feedTopic": "Research",
-      "weight": 1.5,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-17T01:08:19.000Z",
-      "topic": "Models & Labs",
-      "importance": 11.5,
-      "isFocus": false
-    },
-    {
       "title": "Chrome DevTools' first year in the agentic era: How it all fits together",
       "url": "https://developer.chrome.com/blog/chrome-devtools-agentic-era-2026?hl=en",
       "summary": "See how Chrome DevTools for agents (MCP and CLI), agent context comments, and rebuilt AI assistance fit together in your workflow.",
@@ -250,20 +222,6 @@
       "topic": "App Dev",
       "importance": 11.4,
       "isFocus": true
-    },
-    {
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
-      "source": "OpenAI",
-      "feedTopic": "Models & Labs",
-      "weight": 3,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-05T09:00:00.000Z",
-      "topic": "Models & Labs",
-      "importance": 11.4,
-      "isFocus": false
     },
     {
       "title": "Savitar Enterprises raises $45M for its AI operating system for energy and utilities",
@@ -532,20 +490,6 @@
       "isFocus": false
     },
     {
-      "title": "Perplexity wades into the AI coding wars with model-agnostic agents",
-      "url": "https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/",
-      "summary": "Perplexity is launching Perplexity for Engineering, a set of coding agents that puts the company up against Claude Code and OpenAI's Codex. The article Perplexity wades into the AI coding wars with model-agnostic agents appeared first on The Decoder .",
-      "source": "The Decoder",
-      "feedTopic": "AI Business",
-      "weight": 2,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-18T10:39:24.000Z",
-      "topic": "AI Business",
-      "importance": 10.7,
-      "isFocus": true
-    },
-    {
       "title": "Google launches Lyria 4, an AI music model that plans a song before producing any audio",
       "url": "https://siliconangle.com/2026/12/15/google-launches-lyria-4-an-ai-music-model-that-plans-a-song-before-producing-any-audio/",
       "summary": "Google LLC today launched Lyria 4, a new version of its artificial intelligence music generation model designed to plan out an entire song before producing any audio. The release is aimed at a shortcoming of earlier AI music models, in which a flaw in one part of a track meant generating the whole…",
@@ -632,7 +576,7 @@
     {
       "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
       "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
-      "summary": "Article URL: https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc Comments URL: https://news.ycombinator.com/item?id=50955160 Points: 110 # Comments: 58",
+      "summary": "Article URL: https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc Comments URL: https://news.ycombinator.com/item?id=50955160 Points: 115 # Comments: 62",
       "source": "HN (AI 100+)",
       "feedTopic": "AI Business",
       "weight": 1.5,
@@ -798,20 +742,6 @@
       "isFocus": false
     },
     {
-      "title": "Nous Research launches Hermes Mobile for iPhone and Android, but app store subscribers pay about 50 percent more",
-      "url": "https://the-decoder.com/nous-research-launches-hermes-mobile-for-iphone-and-android-but-app-store-subscribers-pay-about-50-percent-more/",
-      "summary": "Nous Research has launched an official app for its open-source Hermes agent on iPhone, iPad, and Android. The app supports routines, voice conversations, and group chats with multiple agents. But subscriptions cost about 50 percent more on the App Store than on the web, a markup well above Apple's…",
-      "source": "The Decoder",
-      "feedTopic": "AI Business",
-      "weight": 2,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-18T10:03:32.000Z",
-      "topic": "AI Business",
-      "importance": 10,
-      "isFocus": true
-    },
-    {
       "title": "Introducing GPT-Live-1.2 with full-duplex video",
       "url": "https://openai.com/index/introducing-gpt-live-1-2",
       "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
@@ -879,20 +809,6 @@
       "date": "2026-12-08T00:00:00.000Z",
       "topic": "Web Dev",
       "importance": 9.9,
-      "isFocus": true
-    },
-    {
-      "title": "Personal AI agents stumble on social cues and honesty in Scale Labs' new PSI Bench tests",
-      "url": "https://the-decoder.com/personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests/",
-      "summary": "Scale Labs uses PSI Bench to test how well AI agents handle real everyday tasks over days and weeks, from calendars to group chats. The result: even the best model, GPT 6.3 Astra, solves only about 52 percent of the 85 tasks. The agents particularly lack social awareness and the discipline to ask…",
-      "source": "The Decoder",
-      "feedTopic": "AI Business",
-      "weight": 2,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-18T13:22:46.000Z",
-      "topic": "AI Business",
-      "importance": 9.8,
       "isFocus": true
     },
     {
@@ -1120,20 +1036,6 @@
       "isFocus": true
     },
     {
-      "title": "Google will ban AI agents from accessing its ad platforms starting in January 2027",
-      "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
-      "summary": "Starting in January 2027, Google will prohibit AI agents and autonomous browsers from accessing its ad platforms without permission. Anyone using third-party tools, cloud VMs, or custom scripts to interact with Google Ad Manager's web interface will have to switch to official APIs. Google says the…",
-      "source": "The Decoder",
-      "feedTopic": "AI Business",
-      "weight": 2,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-18T08:55:23.000Z",
-      "topic": "AI Business",
-      "importance": 9.4,
-      "isFocus": true
-    },
-    {
       "title": "How Elm Park Labs used AI to put experts in charge of VR training",
       "url": "https://unity.com/blog/elm-park-labs-vr-training",
       "summary": "Elm Park Labs built Unity editor tools with AI so experts can edit VR training directly, then used the same workflow to speed up AptiveXR on Meta Quest 3.",
@@ -1330,20 +1232,6 @@
       "isFocus": true
     },
     {
-      "title": "Mistral 5 Flash scores 40 on the Intelligence Index, making it the top open model built outside China",
-      "url": "https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/",
-      "summary": "Mistral released two new open-weight models, Mistral 5 Flash and Nano, that outperform its flagship Large 4 despite being much smaller. Flash scored 40 points on the Artificial Analysis Intelligence Index, 14 more than Large 4. According to the analysis, that makes Flash the strongest open model…",
-      "source": "The Decoder",
-      "feedTopic": "AI Business",
-      "weight": 2,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-18T11:49:29.000Z",
-      "topic": "AI Business",
-      "importance": 9.2,
-      "isFocus": true
-    },
-    {
       "title": "OpenAI-6.3 Astra and Gemini Titanium Headline a Big Week for Frontier AI",
       "url": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-astra-gemini-titanium-headline-big-week-frontier-ai/",
       "summary": "Frontier artificial intelligence labs came back in full force this week. OpenAI’s GPT-6.3 Astra arrived with the ability to hear, watch and work through the night. With cyberattacks on every security chief’s mind, Google answered with Gemini Titanium, a cyber model it will hand only to vetted…",
@@ -1369,20 +1257,6 @@
       "date": "2026-12-09T00:00:00.000Z",
       "topic": "Web Dev",
       "importance": 9.2,
-      "isFocus": true
-    },
-    {
-      "title": "GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time",
-      "url": "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/",
-      "summary": "OpenAI has replaced its Advanced Voice Mode with GPT-Live-1.2, a voice model that natively processes live video. ChatGPT can now respond to what it sees on camera or on a shared screen in real time, and it's getting 15 new voices. Developers can now access full-duplex video through the API, too.…",
-      "source": "The Decoder",
-      "feedTopic": "AI Business",
-      "weight": 2,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-18T17:43:37.000Z",
-      "topic": "AI Business",
-      "importance": 9.1,
       "isFocus": true
     },
     {
@@ -1425,6 +1299,20 @@
       "date": "2026-12-17T18:31:34.000Z",
       "topic": "Models & Labs",
       "importance": 9,
+      "isFocus": false
+    },
+    {
+      "title": "AINews Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+      "url": "https://latent.space/p/ainews-gpt-live-1-2/",
+      "summary": "December 18, 2026 — OpenAI, Google and Thinking Machines released three live interaction models in three days.",
+      "source": "Latent Space",
+      "feedTopic": "Models & Labs",
+      "weight": 2,
+      "native": true,
+      "researchOnly": false,
+      "date": "2026-12-19T06:17:33.000Z",
+      "topic": "Models & Labs",
+      "importance": 8.9,
       "isFocus": false
     },
     {
@@ -1988,20 +1876,6 @@
       "isFocus": true
     },
     {
-      "title": "Meta's new voice model keeps talking while a text model does the heavy lifting",
-      "url": "https://the-decoder.com/metas-new-voice-model-keeps-talking-while-a-text-model-does-the-heavy-lifting/",
-      "summary": "Developers can now use Muse Realtime Voice, the voice model behind the speech features in Meta's AI agent Muse. The article Meta's new voice model keeps talking while a text model does the heavy lifting appeared first on The Decoder .",
-      "source": "The Decoder",
-      "feedTopic": "AI Business",
-      "weight": 2,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-18T11:05:32.000Z",
-      "topic": "AI Business",
-      "importance": 8.3,
-      "isFocus": true
-    },
-    {
       "title": "3 things we learned from 60 million AI interactions",
       "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
       "summary": "<img src= https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-atlas-2.0-dark.max-600x600.format-webp.webp >AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
@@ -2040,34 +1914,6 @@
       "researchOnly": false,
       "date": "2026-12-18T20:00:07.000Z",
       "topic": "App Dev",
-      "importance": 8.2,
-      "isFocus": true
-    },
-    {
-      "title": "Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks",
-      "url": "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/",
-      "summary": "Microsoft has moved up its deadline for switching critical products and services to quantum-safe encryption from 2029 to the end of 2027, citing recent findings that AI can find new ways to attack today's encryption. The company is also joining the Post-Quantum Cryptography Alliance. The article…",
-      "source": "The Decoder",
-      "feedTopic": "AI Business",
-      "weight": 2,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-18T19:14:55.000Z",
-      "topic": "AI Business",
-      "importance": 8.2,
-      "isFocus": true
-    },
-    {
-      "title": "UK Parliament isn't letting Anthropic off the hook over that redacted METR report",
-      "url": "https://the-decoder.com/uk-parliament-isnt-letting-anthropic-off-the-hook-over-that-redacted-metr-report/",
-      "summary": "The UK Parliament is stepping up pressure on Anthropic over METR's redacted safety report. Committee chair Liam Byrne wants access to the report in a secure reading room and has called Anthropic's UK chief Pip White back to testify. Anthropic previously refused to hand over the report or let…",
-      "source": "The Decoder",
-      "feedTopic": "AI Business",
-      "weight": 2,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-18T15:10:36.000Z",
-      "topic": "AI Business",
       "importance": 8.2,
       "isFocus": true
     },
@@ -3010,9 +2856,23 @@
       "isFocus": false
     },
     {
+      "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
+      "url": "https://www.wired.com/story/dune-ai-weapons-warfare/",
+      "summary": "Frank Herbert’s Dune novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention.",
+      "source": "WIRED AI",
+      "feedTopic": "AI Business",
+      "weight": 1.5,
+      "native": true,
+      "researchOnly": false,
+      "date": "2026-12-19T11:00:00.000Z",
+      "topic": "AI Business",
+      "importance": 7.2,
+      "isFocus": true
+    },
+    {
       "title": "Expanding our safeguards on AI research",
       "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "summary": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 215 # Comments: 144",
+      "summary": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 552 # Comments: 580",
       "source": "HN (AI 100+)",
       "feedTopic": "AI Business",
       "weight": 1.5,
@@ -3026,7 +2886,7 @@
     {
       "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
       "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
-      "summary": "Article URL: https://twitter.com/NeelNanda5/status/2134011578966216936 Comments URL: https://news.ycombinator.com/item?id=50956920 Points: 136 # Comments: 226",
+      "summary": "Article URL: https://twitter.com/NeelNanda5/status/2134011578966216936 Comments URL: https://news.ycombinator.com/item?id=50956920 Points: 150 # Comments: 235",
       "source": "HN (AI 100+)",
       "feedTopic": "AI Business",
       "weight": 1.5,
@@ -3096,7 +2956,7 @@
     {
       "title": "Lies, damned lies, and AI benchmarks",
       "url": "https://hamel.dev/blog/posts/benchmarks/",
-      "summary": "Article URL: https://hamel.dev/blog/posts/benchmarks/ Comments URL: https://news.ycombinator.com/item?id=50948647 Points: 512 # Comments: 179",
+      "summary": "Article URL: https://hamel.dev/blog/posts/benchmarks/ Comments URL: https://news.ycombinator.com/item?id=50948647 Points: 529 # Comments: 188",
       "source": "HN (AI 100+)",
       "feedTopic": "AI Business",
       "weight": 1.5,
@@ -3138,7 +2998,7 @@
     {
       "title": "AI companies said the quiet part out loud",
       "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
-      "summary": "Article URL: https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud Comments URL: https://news.ycombinator.com/item?id=50943084 Points: 141 # Comments: 212",
+      "summary": "Article URL: https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud Comments URL: https://news.ycombinator.com/item?id=50943084 Points: 142 # Comments: 212",
       "source": "HN (AI 100+)",
       "feedTopic": "AI Business",
       "weight": 1.5,
@@ -3180,7 +3040,7 @@
     {
       "title": "If AI takes all the jobs, what will people do all day?",
       "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
-      "summary": "Article URL: https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day Comments URL: https://news.ycombinator.com/item?id=50935626 Points: 172 # Comments: 491",
+      "summary": "Article URL: https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day Comments URL: https://news.ycombinator.com/item?id=50935626 Points: 172 # Comments: 499",
       "source": "HN (AI 100+)",
       "feedTopic": "AI Business",
       "weight": 1.5,
@@ -3201,20 +3061,6 @@
       "native": true,
       "researchOnly": false,
       "date": "2026-12-17T11:45:00.000Z",
-      "topic": "AI Business",
-      "importance": 7.2,
-      "isFocus": true
-    },
-    {
-      "title": "These Couples Therapists Think AI Can Help Solve Your Relationship Crisis",
-      "url": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/",
-      "summary": "A growing cohort of mental health practitioners believes that with the right guidance, AI can help people work through relationship issues, even as the topic remains contentious.",
-      "source": "WIRED AI",
-      "feedTopic": "AI Business",
-      "weight": 1.5,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-17T10:00:00.000Z",
       "topic": "AI Business",
       "importance": 7.2,
       "isFocus": true
@@ -3278,7 +3124,7 @@
     {
       "title": "Allstate has been attacked almost continuously by AI tools",
       "url": "https://www.allstate.com/serviceupdate",
-      "summary": "Article URL: https://www.allstate.com/serviceupdate Comments URL: https://news.ycombinator.com/item?id=50921788 Points: 555 # Comments: 408",
+      "summary": "Article URL: https://www.allstate.com/serviceupdate Comments URL: https://news.ycombinator.com/item?id=50921788 Points: 556 # Comments: 408",
       "source": "HN (AI 100+)",
       "feedTopic": "AI Business",
       "weight": 1.5,
@@ -3348,7 +3194,7 @@
     {
       "title": "AI attack tools are making margin calls on tech debt",
       "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "summary": "Article URL: https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/ Comments URL: https://news.ycombinator.com/item?id=50914441 Points: 523 # Comments: 298",
+      "summary": "Article URL: https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/ Comments URL: https://news.ycombinator.com/item?id=50914441 Points: 524 # Comments: 298",
       "source": "HN (AI 100+)",
       "feedTopic": "AI Business",
       "weight": 1.5,
@@ -3390,7 +3236,7 @@
     {
       "title": "AI was cheap until we couldn't work without it",
       "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
-      "summary": "Article URL: https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/ Comments URL: https://news.ycombinator.com/item?id=50911359 Points: 410 # Comments: 462",
+      "summary": "Article URL: https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/ Comments URL: https://news.ycombinator.com/item?id=50911359 Points: 410 # Comments: 463",
       "source": "HN (AI 100+)",
       "feedTopic": "AI Business",
       "weight": 1.5,
@@ -3568,6 +3414,20 @@
       "topic": "AI Business",
       "importance": 6.9,
       "isFocus": true
+    },
+    {
+      "title": "Investing in San Francisco",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+      "source": "OpenAI",
+      "feedTopic": "Models & Labs",
+      "weight": 3,
+      "native": true,
+      "researchOnly": false,
+      "date": "2026-12-10T15:00:00.000Z",
+      "topic": "Models & Labs",
+      "importance": 6.9,
+      "isFocus": false
     },
     {
       "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
@@ -3832,6 +3692,20 @@
       "researchOnly": false,
       "date": "2026-12-10T09:18:08.000Z",
       "topic": "Open Source",
+      "importance": 6.4,
+      "isFocus": false
+    },
+    {
+      "title": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
+      "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
+      "summary": "Who decides about the moon?",
+      "source": "Import AI",
+      "feedTopic": "Research",
+      "weight": 2,
+      "native": true,
+      "researchOnly": true,
+      "date": "2026-12-07T14:02:45.000Z",
+      "topic": "Research",
       "importance": 6.4,
       "isFocus": false
     },
@@ -4127,6 +4001,20 @@
       "date": "2026-12-07T23:05:46.000Z",
       "topic": "Models & Labs",
       "importance": 5.7,
+      "isFocus": false
+    },
+    {
+      "title": "Liquid AI’s ParaTTT Trains 7.3× Faster Than TTT-MLP With Stronger Recall",
+      "url": "https://www.marktechpost.com/2026/12/19/liquid-ai-parattt-parallel-test-time-training/",
+      "summary": "Liquid AI released ParaTTT, a method that parallelizes test-time training layers with deep MLP memories. Its 340M model trains 7.3× faster than TTT-MLP and beats Gated DeltaNet and Mamba-2 on SWDE and FDA document extraction. The post Liquid AI’s ParaTTT Trains 7.3× Faster Than TTT-MLP With…",
+      "source": "MarkTechPost",
+      "feedTopic": "Research",
+      "weight": 1.5,
+      "native": true,
+      "researchOnly": false,
+      "date": "2026-12-19T09:26:59.000Z",
+      "topic": "Research",
+      "importance": 5.6,
       "isFocus": false
     },
     {
@@ -4560,132 +4448,6 @@
       "researchOnly": false,
       "date": "2026-12-18T15:33:37.000Z",
       "topic": "Open Source",
-      "importance": 4.5,
-      "isFocus": false
-    },
-    {
-      "title": "UK mountains in the Grand Canyon",
-      "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
-      "summary": "<p><strong>Tool:</strong> <a href= https://tools.simonwillison.net/fits-in-grand-canyon >UK mountains in the Grand Canyon</a></p> <p>When I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the <a href=…",
-      "source": "Simon Willison",
-      "feedTopic": "Open Source",
-      "weight": 2,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-17T22:32:19.000Z",
-      "topic": "Open Source",
-      "importance": 4.5,
-      "isFocus": false
-    },
-    {
-      "title": "datasette-enrichments-re2 0.2a0",
-      "url": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
-      "summary": "<p><strong>Release:</strong> <a href= https://github.com/datasette/datasette-enrichments-re2/releases/tag/0.2a0 >datasette-enrichments-re2 0.2a0</a></p> <p>Enrichment plugin for running regular expression transformations against data stored in SQLite, using Google's <a href= >re2</a> library.</p>…",
-      "source": "Simon Willison",
-      "feedTopic": "Open Source",
-      "weight": 2,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-17T01:02:01.000Z",
-      "topic": "Open Source",
-      "importance": 4.5,
-      "isFocus": false
-    },
-    {
-      "title": "re2-pyodide v1.1.20261208",
-      "url": "https://simonwillison.net/2026/Dec/17/re2-pyodide/",
-      "summary": "<p><strong>Release:</strong> <a href= https://github.com/simonw/re2-pyodide/releases/tag/v1.1.20261208 >re2-pyodide v1.1.20261208</a></p> <p>Google's <a href= https://github.com/google/re2 >re2</a> library provides a fast and safe regular expression implementation, designed to handle regular…",
-      "source": "Simon Willison",
-      "feedTopic": "Open Source",
-      "weight": 2,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-17T00:42:42.000Z",
-      "topic": "Open Source",
-      "importance": 4.5,
-      "isFocus": false
-    },
-    {
-      "title": "datasette-agent-sandbox 0.1a0",
-      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
-      "summary": "<p><strong>Release:</strong> <a href= https://github.com/datasette/datasette-agent-sandbox/releases/tag/0.1a0 >datasette-agent-sandbox 0.1a0</a></p> <p>An underlying abstraction that currently powers just <a href= https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/…",
-      "source": "Simon Willison",
-      "feedTopic": "Open Source",
-      "weight": 2,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-15T22:50:58.000Z",
-      "topic": "Open Source",
-      "importance": 4.5,
-      "isFocus": false
-    },
-    {
-      "title": "Refactoring tables in Datasette with extract columns (Datasette Advent Day 14)",
-      "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
-      "summary": "<p><strong><a href= https://datasette.io/videos/day-14-extract-columns >Refactoring tables in Datasette with &quot;extract columns&quot; (Datasette Advent Day 14)</a></strong></p> Today's demo is a feature that I just landed but have not yet released in an alpha - extract columns (<a href=…",
-      "source": "Simon Willison",
-      "feedTopic": "Open Source",
-      "weight": 2,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-14T23:52:55.000Z",
-      "topic": "Open Source",
-      "importance": 4.5,
-      "isFocus": false
-    },
-    {
-      "title": "sqlite-utils 4.4",
-      "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
-      "summary": "<p><strong>Release:</strong> <a href= https://github.com/simonw/sqlite-utils/releases/tag/4.4 >sqlite-utils 4.4</a></p> <blockquote> <p><code>table.transform()</code> and <code>table.extract()</code> now accept a <code>before_swap=</code> callback. You can use this to <a href=…",
-      "source": "Simon Willison",
-      "feedTopic": "Open Source",
-      "weight": 2,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-14T22:41:58.000Z",
-      "topic": "Open Source",
-      "importance": 4.5,
-      "isFocus": false
-    },
-    {
-      "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
-      "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
-      "summary": "<p><strong><a href= https://www.youtube.com/watch?v=f6HoRQdFVXw >Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)</a></strong></p> This video introduces the brand new <a href= https://github.com/datasette/datasette-auth-atproto…",
-      "source": "Simon Willison",
-      "feedTopic": "Open Source",
-      "weight": 2,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-12T23:54:53.000Z",
-      "topic": "Open Source",
-      "importance": 4.5,
-      "isFocus": false
-    },
-    {
-      "title": "datasette-auth-atproto 0.1",
-      "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
-      "summary": "<p><strong>Release:</strong> <a href= https://github.com/datasette/datasette-auth-atproto/releases/tag/0.1 >datasette-auth-atproto 0.1</a></p> <p>A new authentication plugin for Datasette, and the subject of <a href= https://github.com/datasette/datasette-auth-atproto >today's advent video</a>. It…",
-      "source": "Simon Willison",
-      "feedTopic": "Open Source",
-      "weight": 2,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-12T23:35:39.000Z",
-      "topic": "Open Source",
-      "importance": 4.5,
-      "isFocus": false
-    },
-    {
-      "title": "AINews Nano Banana 3: Editability is All You Need",
-      "url": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/",
-      "summary": "December 8, 2026 — Google's SOTA Image gen model gets its annual refresh and creeps ever closer to replacing Photoshop",
-      "source": "Latent Space",
-      "feedTopic": "Models & Labs",
-      "weight": 2,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-09T12:07:44.000Z",
-      "topic": "Models & Labs",
       "importance": 4.5,
       "isFocus": false
     }
