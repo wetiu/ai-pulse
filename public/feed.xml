@@ -5,7 +5,7 @@
   <link>https://wetiu.github.io/ai-pulse/</link>
   <atom:link href="https://wetiu.github.io/ai-pulse/feed.xml" rel="self" type="application/rss+xml" />
   <description>Important AI news for builders - game dev, web dev, app dev, art &amp; creative, and the AI business.</description>
-  <lastBuildDate>Sun, 20 Dec 2026 12:11:58 GMT</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 17:19:28 GMT</lastBuildDate>
   <item>
     <title>Mistral announces Nano and Flash, the first two Mistral 5 AI family models</title>
     <link>https://siliconangle.com/2026/12/17/mistral-announces-nano-and-flash-the-first-two-mistral-5-ai-family-models/</link>
@@ -87,20 +87,20 @@
     <description>Artificial intelligence startup All Purpose Inc. today announced that it has secured $180 million in funding at a valuation exceeding $1 billion. The Wall Street Journal reported that the company raised the capital over three rounds. The most recent Series A raise was led by NEA. The company’s…</description>
   </item>
   <item>
+    <title>Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra</title>
+    <link>https://www.marktechpost.com/2026/12/20/best-ai-agent-frameworks/</link>
+    <guid isPermaLink="true">https://www.marktechpost.com/2026/12/20/best-ai-agent-frameworks/</guid>
+    <pubDate>Sun, 20 Dec 2026 15:20:41 GMT</pubDate>
+    <category>App Dev</category>
+    <description>Key Takeaways LangGraph (1.3.5, MIT) is the most mature option for durable, checkpointed, human-in-the-loop graphs. OpenAI Agents SDK (0.28.0, MIT) is the leanest multi-agent loop, now with sandbox agents in Python and TypeScript. Pydantic AI (2.83.0, MIT) gives end-to-end type safety and plugs…</description>
+  </item>
+  <item>
     <title>Foundation Friday: Google, OpenAI and Meta release new AI models</title>
     <link>https://siliconangle.com/2026/12/18/foundation-friday-google-openai-and-meta-release-new-ai-models/</link>
     <guid isPermaLink="true">https://siliconangle.com/2026/12/18/foundation-friday-google-openai-and-meta-release-new-ai-models/</guid>
     <pubDate>Sat, 19 Dec 2026 00:17:40 GMT</pubDate>
     <category>AI Business</category>
     <description>Three of the artificial intelligence market’s leading players today released new models that set performance records in their respective categories. Gemini Helium is a midrange, general-purpose AI from Google LLC. OpenAI Group PBC, in turn, introduced a model called GPT‑Live‑1.2 that can ingest…</description>
-  </item>
-  <item>
-    <title>OpenAI launches Skydive to let ChatGPT control computers via live video</title>
-    <link>https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/</link>
-    <guid isPermaLink="true">https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/</guid>
-    <pubDate>Sat, 19 Dec 2026 14:30:32 GMT</pubDate>
-    <category>AI Business</category>
-    <description>With Skydive, OpenAI is bringing much faster computer control to the ChatGPT macOS and Windows apps. Instead of working from individual screenshots, the AI now processes a live video feed of the screen. Pro users in Europe, however, are locked out at launch. The article OpenAI launches Skydive to…</description>
   </item>
   <item>
     <title>Introducing GPT‑6.3 Astra</title>
@@ -135,14 +135,6 @@
     <description>&lt;img src= https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GoogleFlowAgent_BlogHero_FINAL_.max-600x600.format-webp.webp &gt;Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.</description>
   </item>
   <item>
-    <title>Former researchers accuse OpenAI and Anthropic of bending safety standards to keep up in the AI race</title>
-    <link>https://the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race/</link>
-    <guid isPermaLink="true">https://the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race/</guid>
-    <pubDate>Sat, 19 Dec 2026 12:31:48 GMT</pubDate>
-    <category>AI Business</category>
-    <description>Former researchers from OpenAI and Anthropic allege in sworn declarations that both companies weakened safety standards under competitive pressure. Anthropic reportedly adjusted its threat model shortly before the Claude Opus 4 launch, and OpenAI staffers say they were pressured to downplay…</description>
-  </item>
-  <item>
     <title>Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models</title>
     <link>https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/</link>
     <guid isPermaLink="true">https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/</guid>
@@ -157,6 +149,14 @@
     <pubDate>Fri, 11 Dec 2026 08:00:00 GMT</pubDate>
     <category>Web Dev</category>
     <description>See how Chrome DevTools for agents (MCP and CLI), agent context comments, and rebuilt AI assistance fit together in your workflow.</description>
+  </item>
+  <item>
+    <title>OpenAI shows the AI self-optimization potential Anthropic warned about</title>
+    <link>https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/</link>
+    <guid isPermaLink="true">https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/</guid>
+    <pubDate>Sun, 20 Dec 2026 13:58:05 GMT</pubDate>
+    <category>AI Business</category>
+    <description>In 28 hours, OpenAI&#39;s models wrote inference code for Etched chips whose architecture wasn&#39;t in their training data. For a single operation, the code reached 97 percent of the estimated performance ceiling. With Deepseek-V3.1, output generation sped up by as much as 116 percent. The results…</description>
   </item>
   <item>
     <title>Try the new Google Finance app on iOS for real-time market data and instant insights.</title>
@@ -213,14 +213,6 @@
     <pubDate>Wed, 16 Dec 2026 21:00:00 GMT</pubDate>
     <category>Web Dev</category>
     <description>Agent Plugins 1.1 is now available, bringing portable hooks to agents. Plugin authors can package hooks alongside skills and MCP server configurations to run checks, supply context, and automate steps across compatible clients. Version 1.1 launches with support in ChatGPT and Codex , GitHub Copilot…</description>
-  </item>
-  <item>
-    <title>OpenAI&#39;s AI agents took on more research decisions while humans lost track</title>
-    <link>https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/</link>
-    <guid isPermaLink="true">https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/</guid>
-    <pubDate>Sat, 19 Dec 2026 18:46:58 GMT</pubDate>
-    <category>AI Business</category>
-    <description>OpenAI&#39;s AI system Codex made 16 times as many research design decisions in November as it did in April. It disclosed just under half of the more consequential decisions. In tests involving 94 researchers, participants answered just 51 percent of the questions they attempted about the most…</description>
   </item>
   <item>
     <title>Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model</title>
@@ -380,7 +372,7 @@
     <guid isPermaLink="true">https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc</guid>
     <pubDate>Fri, 18 Dec 2026 18:16:57 GMT</pubDate>
     <category>AI Business</category>
-    <description>Article URL: https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc Comments URL: https://news.ycombinator.com/item?id=50955160 Points: 121 # Comments: 64</description>
+    <description>Article URL: https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc Comments URL: https://news.ycombinator.com/item?id=50955160 Points: 122 # Comments: 64</description>
   </item>
   <item>
     <title>Release of OpenAI’s upcoming AI smart speaker reportedly pushed back</title>
@@ -421,6 +413,14 @@
     <pubDate>Tue, 15 Dec 2026 16:00:00 GMT</pubDate>
     <category>Web Dev</category>
     <description>In a new analysis with Microsoft&#39;s AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog .</description>
+  </item>
+  <item>
+    <title>Maybe your AI setup doesn&#39;t need a whole team of agents after all</title>
+    <link>https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all/</link>
+    <guid isPermaLink="true">https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all/</guid>
+    <pubDate>Sun, 20 Dec 2026 13:15:42 GMT</pubDate>
+    <category>AI Business</category>
+    <description>Researchers at the University of Cambridge and Google Cloud AI Research put multi-agent systems to the test. On Claude Sonnet 5 and Gemini 3.8 Flash, optimized single agents matched or beat every team the researchers tested. They also typically cost less, sometimes as little as a third as much, and…</description>
   </item>
   <item>
     <title>Simple AI agents outperform complex analysis tools at detecting software logic bugs</title>
@@ -477,14 +477,6 @@
     <pubDate>Fri, 18 Dec 2026 11:30:00 GMT</pubDate>
     <category>Research</category>
     <description>OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.</description>
-  </item>
-  <item>
-    <title>Multi-agent AI systems fall prey to bureaucracy and herd mentality, study shows</title>
-    <link>https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows/</link>
-    <guid isPermaLink="true">https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows/</guid>
-    <pubDate>Sat, 19 Dec 2026 12:48:12 GMT</pubDate>
-    <category>AI Business</category>
-    <description>Groups of AI agents can fall prey to familiar human coordination problems, from overusing shared resources to letting bureaucracy spiral out of control and following the herd. At Anthropic, thousands of Claude agents exhausted a shared GitHub API quota for 31 percent of one day. Clear rules helped,…</description>
   </item>
   <item>
     <title>Introducing GPT-Live-1.2 with full-duplex video</title>
@@ -645,6 +637,14 @@
     <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
     <category>AI Business</category>
     <description>This means users can show ChatGPT what&#39;s around them through their phone camera to get answers based on what they&#39;re seeing.</description>
+  </item>
+  <item>
+    <title>Paradox Interactive reportedly makes generative AI a company direction, not a personal choice with new policy mandating its use</title>
+    <link>https://www.gamesindustry.biz/paradox-interactive-reportedly-makes-generative-ai-a-company-direction-not-a-personal-choice-with-new-policy-mandating-its-use</link>
+    <guid isPermaLink="true">https://www.gamesindustry.biz/paradox-interactive-reportedly-makes-generative-ai-a-company-direction-not-a-personal-choice-with-new-policy-mandating-its-use</guid>
+    <pubDate>Fri, 18 Dec 2026 11:22:30 GMT</pubDate>
+    <category>Game Dev</category>
+    <description>Paradox Interactive has reportedly made generative AI a company direction, not a personal choice with a new policy mandating its use among employees. Read more</description>
   </item>
 </channel>
 </rss>
