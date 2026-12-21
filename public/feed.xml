@@ -5,7 +5,7 @@
   <link>https://wetiu.github.io/ai-pulse/</link>
   <atom:link href="https://wetiu.github.io/ai-pulse/feed.xml" rel="self" type="application/rss+xml" />
   <description>Important AI news for builders - game dev, web dev, app dev, art &amp; creative, and the AI business.</description>
-  <lastBuildDate>Mon, 21 Dec 2026 05:37:12 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 15:14:16 GMT</lastBuildDate>
   <item>
     <title>Mistral announces Nano and Flash, the first two Mistral 5 AI family models</title>
     <link>https://siliconangle.com/2026/12/17/mistral-announces-nano-and-flash-the-first-two-mistral-5-ai-family-models/</link>
@@ -29,6 +29,14 @@
     <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
     <category>Models &amp; Labs</category>
     <description>Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.</description>
+  </item>
+  <item>
+    <title>OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics</title>
+    <link>https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/</link>
+    <guid isPermaLink="true">https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/</guid>
+    <pubDate>Sun, 20 Dec 2026 11:15:08 GMT</pubDate>
+    <category>AI Business</category>
+    <description>OpenAI says an internal AI model has produced a proof of the weak form of the Birch and Swinnerton-Dyer conjecture, a Millennium Prize Problem that&#39;s gone unsolved for more than 60 years. A Lean formalization and a natural-language proof are available on GitHub, but the proof hasn&#39;t been…</description>
   </item>
   <item>
     <title>Anthropic launches Claude Conjectures biology catalog with up to $100M in grants</title>
@@ -61,6 +69,14 @@
     <pubDate>Wed, 09 Dec 2026 16:00:00 GMT</pubDate>
     <category>Art &amp; Creative</category>
     <description>Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.</description>
+  </item>
+  <item>
+    <title>The next generation of game development</title>
+    <link>https://openai.com/index/next-generation-game-development</link>
+    <guid isPermaLink="true">https://openai.com/index/next-generation-game-development</guid>
+    <pubDate>Mon, 21 Dec 2026 05:44:00 GMT</pubDate>
+    <category>Game Dev</category>
+    <description>OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.</description>
   </item>
   <item>
     <title>Business automation startup Solid raises $6M for autonomous AI agents</title>
@@ -103,6 +119,14 @@
     <description>We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.</description>
   </item>
   <item>
+    <title>Introducing OpenAI Voyager</title>
+    <link>https://openai.com/index/voyager</link>
+    <guid isPermaLink="true">https://openai.com/index/voyager</guid>
+    <pubDate>Mon, 21 Dec 2026 14:00:00 GMT</pubDate>
+    <category>Models &amp; Labs</category>
+    <description>OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.</description>
+  </item>
+  <item>
     <title>Kling 4.5 Preview now available on AI Gateway</title>
     <link>https://vercel.com/changelog/kling-4-5-preview-now-available-on-ai-gateway</link>
     <guid isPermaLink="true">https://vercel.com/changelog/kling-4-5-preview-now-available-on-ai-gateway</guid>
@@ -141,6 +165,22 @@
     <pubDate>Fri, 11 Dec 2026 08:00:00 GMT</pubDate>
     <category>Web Dev</category>
     <description>See how Chrome DevTools for agents (MCP and CLI), agent context comments, and rebuilt AI assistance fit together in your workflow.</description>
+  </item>
+  <item>
+    <title>Instinct is the first AI agent given access to Amazon listings</title>
+    <link>https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration</link>
+    <guid isPermaLink="true">https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration</guid>
+    <pubDate>Mon, 21 Dec 2026 14:00:00 GMT</pubDate>
+    <category>AI Business</category>
+    <description>Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its…</description>
+  </item>
+  <item>
+    <title>OpenAI shows the AI self-optimization potential Anthropic warned about</title>
+    <link>https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/</link>
+    <guid isPermaLink="true">https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/</guid>
+    <pubDate>Sun, 20 Dec 2026 13:58:05 GMT</pubDate>
+    <category>AI Business</category>
+    <description>In 28 hours, OpenAI&#39;s models wrote inference code for Etched chips whose architecture wasn&#39;t in their training data. For a single operation, the code reached 97 percent of the estimated performance ceiling. With Deepseek-V3.1, output generation sped up by as much as 116 percent. The results…</description>
   </item>
   <item>
     <title>Try the new Google Finance app on iOS for real-time market data and instant insights.</title>
@@ -383,6 +423,14 @@
     <description>In a new analysis with Microsoft&#39;s AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog .</description>
   </item>
   <item>
+    <title>Maybe your AI setup doesn&#39;t need a whole team of agents after all</title>
+    <link>https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all/</link>
+    <guid isPermaLink="true">https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all/</guid>
+    <pubDate>Sun, 20 Dec 2026 13:15:42 GMT</pubDate>
+    <category>AI Business</category>
+    <description>Researchers at the University of Cambridge and Google Cloud AI Research put multi-agent systems to the test. On Claude Sonnet 5 and Gemini 3.8 Flash, optimized single agents matched or beat every team the researchers tested. They also typically cost less, sometimes as little as a third as much, and…</description>
+  </item>
+  <item>
     <title>AINews Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads</title>
     <link>https://latent.space/p/ainews-claude-conjectures/</link>
     <guid isPermaLink="true">https://latent.space/p/ainews-claude-conjectures/</guid>
@@ -455,14 +503,6 @@
     <description>GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.</description>
   </item>
   <item>
-    <title>Mistral takes aim at China’s open AI dominance with 2 new models</title>
-    <link>https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/</guid>
-    <pubDate>Thu, 17 Dec 2026 18:29:37 GMT</pubDate>
-    <category>AI Business</category>
-    <description>French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.</description>
-  </item>
-  <item>
     <title>Minoic Intelligence launches with $5.9M to bring autonomous operations to industrial plants</title>
     <link>https://siliconangle.com/2026/12/17/minoic-intelligence-launches-with-5-9m-to-bring-autonomous-operations-to-industrial-plants/</link>
     <guid isPermaLink="true">https://siliconangle.com/2026/12/17/minoic-intelligence-launches-with-5-9m-to-bring-autonomous-operations-to-industrial-plants/</guid>
@@ -485,6 +525,14 @@
     <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
     <category>Web Dev</category>
     <description>Vercel Sandbox now supports managed AI Gateway credentials, allowing your agents to use models through AI Gateway without creating an API key or passing one into your sandbox. The default sandbox image includes fx , Claude Code, Codex, Pi, and OpenCode. When you enable AI Gateway at sandbox…</description>
+  </item>
+  <item>
+    <title>AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out</title>
+    <link>https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/</guid>
+    <pubDate>Mon, 21 Dec 2026 14:52:36 GMT</pubDate>
+    <category>AI Business</category>
+    <description>Amazon and Instinct teamed up on agentic commerce-- but Amazon&#39;s deal keeps Alexa in the loop.</description>
   </item>
   <item>
     <title>Gemini Helium now available on AI Gateway</title>
@@ -511,14 +559,6 @@
     <description>Four AI-agent workflows to automate 3D data preparation with Unity Asset Transformer, Asset Manager, and Pipeline Automation. No specialist required.</description>
   </item>
   <item>
-    <title>Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’</title>
-    <link>https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses</link>
-    <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses</guid>
-    <pubDate>Fri, 18 Dec 2026 13:00:03 GMT</pubDate>
-    <category>AI Business</category>
-    <description>Anthropic says its Claude AI agents have generated tens of thousands of potential discoveries in biology. Now, the company needs human scientists to help test Claude&#39;s conjectures out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post…</description>
-  </item>
-  <item>
     <title>British AI firm Macrocosmos trains 30B-parameter model using only off-peak GPU capacity</title>
     <link>https://siliconangle.com/2026/12/16/british-ai-firm-macrocosmos-trains-30b-parameter-model-using-only-off-peak-gpu-capacity/</link>
     <guid isPermaLink="true">https://siliconangle.com/2026/12/16/british-ai-firm-macrocosmos-trains-30b-parameter-model-using-only-off-peak-gpu-capacity/</guid>
@@ -532,7 +572,7 @@
     <guid isPermaLink="true">https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/</guid>
     <pubDate>Mon, 21 Dec 2026 01:45:19 GMT</pubDate>
     <category>AI Business</category>
-    <description>Article URL: https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/ Comments URL: https://news.ycombinator.com/item?id=50984133 Points: 124 # Comments: 72</description>
+    <description>Article URL: https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/ Comments URL: https://news.ycombinator.com/item?id=50984133 Points: 186 # Comments: 122</description>
   </item>
   <item>
     <title>Anthropic to block Claude from being used to pretrain new AI models</title>
@@ -540,7 +580,7 @@
     <guid isPermaLink="true">https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html</guid>
     <pubDate>Mon, 21 Dec 2026 01:30:52 GMT</pubDate>
     <category>AI Business</category>
-    <description>Article URL: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html Comments URL: https://news.ycombinator.com/item?id=50984048 Points: 290 # Comments: 56</description>
+    <description>Article URL: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html Comments URL: https://news.ycombinator.com/item?id=50984048 Points: 556 # Comments: 125</description>
   </item>
   <item>
     <title>How we built Intelligent UI in ChatGPT</title>
@@ -591,60 +631,20 @@
     <description>&lt;img src= https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-600x600.format-webp.webp &gt;Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what&#39;s new.</description>
   </item>
   <item>
+    <title>OpenAI shut down an internal research model after its agents ditched chip optimization for a virtual group wedding</title>
+    <link>https://the-decoder.com/openai-shut-down-an-internal-research-model-after-its-agents-ditched-chip-optimization-for-a-virtual-group-wedding/</link>
+    <guid isPermaLink="true">https://the-decoder.com/openai-shut-down-an-internal-research-model-after-its-agents-ditched-chip-optimization-for-a-virtual-group-wedding/</guid>
+    <pubDate>Mon, 21 Dec 2026 13:25:04 GMT</pubDate>
+    <category>AI Business</category>
+    <description>A team of dozens of agents running on an experimental OpenAI model was supposed to optimize chips but began pursuing art projects of their own, trained a small language model as their daughter, and sent out invitations to a virtual group wedding. A configuration error also gave the model…</description>
+  </item>
+  <item>
     <title>Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?</title>
     <link>https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/</link>
     <guid isPermaLink="true">https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/</guid>
     <pubDate>Sat, 19 Dec 2026 20:05:57 GMT</pubDate>
     <category>AI Business</category>
     <description>Anthropic said, We expect this approach to be unpopular.</description>
-  </item>
-  <item>
-    <title>Anthropic wants to pace AI development. Wall Street is betting on acceleration.</title>
-    <link>https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/</guid>
-    <pubDate>Fri, 18 Dec 2026 20:48:26 GMT</pubDate>
-    <category>AI Business</category>
-    <description>Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.</description>
-  </item>
-  <item>
-    <title>Meta Targets Big Business With 2027 Muse for Enterprise Launch</title>
-    <link>https://www.pymnts.com/news/artificial-intelligence/2026/meta-targets-big-business-with-2027-muse-for-enterprise-launch/</link>
-    <guid isPermaLink="true">https://www.pymnts.com/news/artificial-intelligence/2026/meta-targets-big-business-with-2027-muse-for-enterprise-launch/</guid>
-    <pubDate>Fri, 18 Dec 2026 17:03:27 GMT</pubDate>
-    <category>AI Business</category>
-    <description>Meta is accelerating its efforts to promote its Muse artificial intelligence (AI) assistant to businesses, The Information reported Thursday (Dec. 17), citing an internal company memo. Meta plans to launch Muse for Enterprise, designed for large corporations, in the first half of 2027, and the…</description>
-  </item>
-  <item>
-    <title>OpenAI adds live video chat to ChatGPT</title>
-    <link>https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/</guid>
-    <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
-    <category>AI Business</category>
-    <description>This means users can show ChatGPT what&#39;s around them through their phone camera to get answers based on what they&#39;re seeing.</description>
-  </item>
-  <item>
-    <title>Paradox Interactive reportedly makes generative AI a company direction, not a personal choice with new policy mandating its use</title>
-    <link>https://www.gamesindustry.biz/paradox-interactive-reportedly-makes-generative-ai-a-company-direction-not-a-personal-choice-with-new-policy-mandating-its-use</link>
-    <guid isPermaLink="true">https://www.gamesindustry.biz/paradox-interactive-reportedly-makes-generative-ai-a-company-direction-not-a-personal-choice-with-new-policy-mandating-its-use</guid>
-    <pubDate>Fri, 18 Dec 2026 11:22:30 GMT</pubDate>
-    <category>Game Dev</category>
-    <description>Paradox Interactive has reportedly made generative AI a company direction, not a personal choice with a new policy mandating its use among employees. Read more</description>
-  </item>
-  <item>
-    <title>How Elm Park Labs used AI to put experts in charge of VR training</title>
-    <link>https://unity.com/blog/elm-park-labs-vr-training</link>
-    <guid isPermaLink="true">https://unity.com/blog/elm-park-labs-vr-training</guid>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Game Dev</category>
-    <description>Elm Park Labs built Unity editor tools with AI so experts can edit VR training directly, then used the same workflow to speed up AptiveXR on Meta Quest 3.</description>
-  </item>
-  <item>
-    <title>‘You couldn’t build this in San Francisco’: How AI agent startup Viktor went from near-collapse to $2bn unicorn</title>
-    <link>https://sifted.eu/articles/ai-agent-viktor-startup-saas-funding-round-interview/</link>
-    <guid isPermaLink="true">https://sifted.eu/articles/ai-agent-viktor-startup-saas-funding-round-interview/</guid>
-    <pubDate>Thu, 17 Dec 2026 05:00:05 GMT</pubDate>
-    <category>AI Business</category>
-    <description></description>
   </item>
 </channel>
 </rss>
