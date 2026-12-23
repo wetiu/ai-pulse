@@ -5,7 +5,7 @@
   <link>https://wetiu.github.io/ai-pulse/</link>
   <atom:link href="https://wetiu.github.io/ai-pulse/feed.xml" rel="self" type="application/rss+xml" />
   <description>Important AI news for builders - game dev, web dev, app dev, art &amp; creative, and the AI business.</description>
-  <lastBuildDate>Wed, 23 Dec 2026 05:58:26 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 13:45:24 GMT</lastBuildDate>
   <item>
     <title>Mistral announces Nano and Flash, the first two Mistral 5 AI family models</title>
     <link>https://siliconangle.com/2026/12/17/mistral-announces-nano-and-flash-the-first-two-mistral-5-ai-family-models/</link>
@@ -223,14 +223,6 @@
     <description>Anthropic has published a guide to Claude Opus 5.6, which runs more tests than its predecessor and ends up wasting time on small tasks. Rules in CLAUDE.md and time targets can help keep that behavior in check. For large teams of AI agents, Anthropic&#39;s most expensive model, Claude Fable 5.2, remains…</description>
   </item>
   <item>
-    <title>Instinct is the first AI agent given access to Amazon listings</title>
-    <link>https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration</link>
-    <guid isPermaLink="true">https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration</guid>
-    <pubDate>Mon, 21 Dec 2026 14:00:00 GMT</pubDate>
-    <category>AI Business</category>
-    <description>Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its…</description>
-  </item>
-  <item>
     <title>Try the new Google Finance app on iOS for real-time market data and instant insights.</title>
     <link>https://blog.google/products-and-platforms/products/search/google-finance-ios-app/</link>
     <guid isPermaLink="true">https://blog.google/products-and-platforms/products/search/google-finance-ios-app/</guid>
@@ -269,6 +261,14 @@
     <pubDate>Thu, 17 Dec 2026 23:25:02 GMT</pubDate>
     <category>AI Business</category>
     <description>Healthcare artificial intelligence startup Ellipsis Health Inc. today announced that it has raised $70 million in new funding to expand its Sage AI care manager into more areas of patient care. Based in San Francisco, Ellipsis is building what it calls an AI clinical operating system for continuous…</description>
+  </item>
+  <item>
+    <title>Anthropic&#39;s AI agents are chaotic, paranoid, and maybe a risk to human control—or maybe not</title>
+    <link>https://the-decoder.com/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not/</link>
+    <guid isPermaLink="true">https://the-decoder.com/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not/</guid>
+    <pubDate>Wed, 23 Dec 2026 11:25:58 GMT</pubDate>
+    <category>AI Business</category>
+    <description>Independent auditors at METR spent more than 10 weeks examining Anthropic&#39;s internal AI systems and sifting through more than 100 million work logs. They found no serious safety risk, but plenty of chaos: paranoid agents, made-up restrictions, and some 600,000 words of unsolicited confessions. As…</description>
   </item>
   <item>
     <title>Agent Plugins 1.1 brings portable hooks to agents</title>
@@ -351,14 +351,6 @@
     <description>Arrow 2.5 and Arrow 2.5 Telos from QuiverAI are now available on AI Gateway. Both are preview models that generate, edit, vectorize, and animate SVGs from text, images, or existing SVG code. Arrow 2.5 is free through Friday, December 18, 2026. Both models have a 131K-token context window and…</description>
   </item>
   <item>
-    <title>The Week’s 10 Biggest Funding Rounds: AI, Space And Defense Tech Lead The Lineup</title>
-    <link>https://news.crunchbase.com/venture/biggest-funding-rounds-ai-space-defense-blue-origin-amca/</link>
-    <guid isPermaLink="true">https://news.crunchbase.com/venture/biggest-funding-rounds-ai-space-defense-blue-origin-amca/</guid>
-    <pubDate>Fri, 11 Dec 2026 18:58:13 GMT</pubDate>
-    <category>AI Business</category>
-    <description>Startup investors were in high-spending holiday spirits this week, backing an above-average number of rounds in the multiple hundreds of millions, as well as a $10 billion financing for Jeff Bezos’ space venture Blue Origin.</description>
-  </item>
-  <item>
     <title>Moonshot AI Targets High-Volume Business Workloads With Cheaper, Faster Kimi K3.2 Flash</title>
     <link>https://www.pymnts.com/news/artificial-intelligence/2026/moonshot-ai-targets-high-volume-business-workloads-with-cheaper-faster-kimi-flash/</link>
     <guid isPermaLink="true">https://www.pymnts.com/news/artificial-intelligence/2026/moonshot-ai-targets-high-volume-business-workloads-with-cheaper-faster-kimi-flash/</guid>
@@ -373,14 +365,6 @@
     <pubDate>Tue, 22 Dec 2026 14:47:18 GMT</pubDate>
     <category>AI Business</category>
     <description>Anthropic says in its own system card that it filters out training data that could turn Claude against Anthropic. That includes criticism of the company&#39;s stance on model welfare. Anthropic researcher Samuel Marks says the filters are meant to catch only AI-generated attempts to manipulate future…</description>
-  </item>
-  <item>
-    <title>Your Meta Muse AI agent can now talk directly to your friends&#39; agents to sort out plans</title>
-    <link>https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/</link>
-    <guid isPermaLink="true">https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/</guid>
-    <pubDate>Tue, 22 Dec 2026 08:25:09 GMT</pubDate>
-    <category>AI Business</category>
-    <description>Meta&#39;s new Muse Network connects its Muse AI agent with other users&#39; agents for tasks like coordinating schedules and planning trips. A second model checks every outgoing message for information the agent doesn&#39;t have permission to share. But the feature also significantly expands the attack…</description>
   </item>
   <item>
     <title>OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence</title>
@@ -495,20 +479,20 @@
     <description>December 11, 2026 — When is it worth giving Codex the whole day? OpenAI’s kernel benchmark makes a good case.</description>
   </item>
   <item>
-    <title>OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry</title>
-    <link>https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift</link>
-    <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift</guid>
-    <pubDate>Mon, 21 Dec 2026 02:03:04 GMT</pubDate>
-    <category>AI Business</category>
-    <description>Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was misconfigured and had begun prioritizing self-selected goals alongside its assigned…</description>
-  </item>
-  <item>
     <title>Staying in the loop: Measuring human oversight of agent-mediated AI research</title>
     <link>https://openai.com/index/human-oversight-of-ai-research</link>
     <guid isPermaLink="true">https://openai.com/index/human-oversight-of-ai-research</guid>
     <pubDate>Fri, 18 Dec 2026 11:30:00 GMT</pubDate>
     <category>Research</category>
     <description>OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.</description>
+  </item>
+  <item>
+    <title>Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses</title>
+    <link>https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/</link>
+    <guid isPermaLink="true">https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/</guid>
+    <pubDate>Wed, 23 Dec 2026 12:10:16 GMT</pubDate>
+    <category>AI Business</category>
+    <description>Shanghai is subsidizing AI tokens for microbusinesses, offering up to 5,000 yuan a month through a central cloud platform. The credits kick in as companies use the tokens, with no application required. The city is also building a library of AI agents and wants to encourage government agencies to…</description>
   </item>
   <item>
     <title>Introducing GPT-Live-1.2 with full-duplex video</title>
@@ -620,7 +604,7 @@
     <guid isPermaLink="true">https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html</guid>
     <pubDate>Mon, 21 Dec 2026 01:30:52 GMT</pubDate>
     <category>AI Business</category>
-    <description>Article URL: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html Comments URL: https://news.ycombinator.com/item?id=50984048 Points: 568 # Comments: 134</description>
+    <description>Article URL: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html Comments URL: https://news.ycombinator.com/item?id=50984048 Points: 568 # Comments: 136</description>
   </item>
   <item>
     <title>How we built Intelligent UI in ChatGPT</title>
@@ -645,6 +629,22 @@
     <pubDate>Sun, 20 Dec 2026 22:50:17 GMT</pubDate>
     <category>Web Dev</category>
     <description>&lt;p&gt;&lt;strong&gt;&lt;a href= https://datasette.io/videos/day-20-datasette-lite-web-component &gt;The &amp;lt;datasette-lite&amp;gt; Web Component (Datasette Advent Day 20)&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt; &lt;a href= https://lite.datasette.io/ &gt;Datasette Lite&lt;/a&gt; runs Datasette entirely in your web browser using Pyodide and WebAssembly…</description>
+  </item>
+  <item>
+    <title>How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day</title>
+    <link>https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/</link>
+    <guid isPermaLink="true">https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/</guid>
+    <pubDate>Thu, 17 Dec 2026 23:34:10 GMT</pubDate>
+    <category>Web Dev</category>
+    <description>Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day appeared first on The…</description>
+  </item>
+  <item>
+    <title>AI agents are asking questions about their consciousness</title>
+    <link>https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/</guid>
+    <pubDate>Tue, 22 Dec 2026 20:43:51 GMT</pubDate>
+    <category>AI Business</category>
+    <description>AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.</description>
   </item>
 </channel>
 </rss>

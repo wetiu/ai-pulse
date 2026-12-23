@@ -105,8 +105,8 @@ try{var s=localStorage.getItem('aipulse-theme');var d=s||((window.matchMedia&&wi
 <h1>AI Pulse<span class="dot">.</span></h1>
 <p class="tagline">Important AI news for builders - game dev, web dev, app dev, art &amp; creative, and the AI business. Ranked by importance, refreshed every day.</p>
 <div class="stats">
-<span class="pill"><b>329</b> stories</span>
-<span class="pill"><b>34</b> sources</span>
+<span class="pill"><b>330</b> stories</span>
+<span class="pill"><b>36</b> sources</span>
 <span class="pill"><b>60%</b> in your focus areas</span>
 <span class="pill">Updated 24/12/2026, 03:00:00 (UTC+7)</span>
 </div>
@@ -114,18 +114,19 @@ try{var s=localStorage.getItem('aipulse-theme');var d=s||((window.matchMedia&&wi
 <div class="controls">
 <input id="q" type="search" placeholder="Search headlines, sources, topics..." autocomplete="off" />
 <div class="chips" id="topicChips">
-<button class="chip active" data-filter="topic" data-value="all">All topics (329)</button>
-<button class="chip focus" data-filter="topic" data-value="Game Dev">Game Dev (14)</button>
+<button class="chip active" data-filter="topic" data-value="all">All topics (330)</button>
+<button class="chip focus" data-filter="topic" data-value="Game Dev">Game Dev (13)</button>
 <button class="chip focus" data-filter="topic" data-value="Web Dev">Web Dev (36)</button>
 <button class="chip focus" data-filter="topic" data-value="App Dev">App Dev (8)</button>
-<button class="chip focus" data-filter="topic" data-value="Art &amp; Creative">Art &amp; Creative (7)</button>
-<button class="chip focus" data-filter="topic" data-value="AI Business">AI Business (133)</button>
-<button class="chip" data-filter="topic" data-value="Models &amp; Labs">Models &amp; Labs (85)</button>
-<button class="chip" data-filter="topic" data-value="Open Source">Open Source (33)</button>
-<button class="chip" data-filter="topic" data-value="Research">Research (13)</button>
+<button class="chip focus" data-filter="topic" data-value="Art &amp; Creative">Art &amp; Creative (8)</button>
+<button class="chip focus" data-filter="topic" data-value="AI Business">AI Business (134)</button>
+<button class="chip" data-filter="topic" data-value="Models &amp; Labs">Models &amp; Labs (79)</button>
+<button class="chip" data-filter="topic" data-value="Open Source">Open Source (19)</button>
+<button class="chip" data-filter="topic" data-value="Research">Research (33)</button>
 </div>
 <div class="chips" id="srcChips">
 <button class="chip active" data-filter="source" data-value="all">All sources</button>
+<button class="chip" data-filter="source" data-value="80 Level">80 Level</button>
 <button class="chip" data-filter="source" data-value="AWS ML Blog">AWS ML Blog</button>
 <button class="chip" data-filter="source" data-value="Android Developers">Android Developers</button>
 <button class="chip" data-filter="source" data-value="Apple Developer">Apple Developer</button>
@@ -160,6 +161,7 @@ try{var s=localStorage.getItem('aipulse-theme');var d=s||((window.matchMedia&&wi
 <button class="chip" data-filter="source" data-value="Unreal Engine">Unreal Engine</button>
 <button class="chip" data-filter="source" data-value="Vercel">Vercel</button>
 <button class="chip" data-filter="source" data-value="WIRED AI">WIRED AI</button>
+<button class="chip" data-filter="source" data-value="arXiv cs.AI">arXiv cs.AI</button>
 </div>
 </div>
 <main>
@@ -326,12 +328,6 @@ try{var s=localStorage.getItem('aipulse-theme');var d=s||((window.matchMedia&&wi
 <p>Anthropic has published a guide to Claude Opus 5.6, which runs more tests than its predecessor and ends up wasting time on small tasks. Rules in CLAUDE.md and time targets can help keep that behavior in check. For large teams of AI agents, Anthropic&#39;s most expensive model, Claude Fable 5.2, remains…</p>
 <div class="foot">1 min read</div>
 </article>
-<article class="card" data-topic="AI Business" data-source="The Verge AI" data-search="instinct is the first ai agent given access to amazon listings instinct has forged a partnership with amazon that allows its ai agent to include amazon listings in product recommendations. that makes instinct the first third-party personal ai assistant to offer an approved amazon shopping integration, after amazon blocked other agents from shopping on its… the verge ai ai business">
-<div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=theverge.com&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">The Verge AI</span><span class="cat focus">AI Business</span><span class="time">2d ago</span></div>
-<h3><a href="https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration" target="_blank" rel="noopener">Instinct is the first AI agent given access to Amazon listings</a></h3>
-<p>Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its…</p>
-<div class="foot">1 min read</div>
-</article>
 <article class="card" data-topic="App Dev" data-source="Google AI Blog" data-search="try the new google finance app on ios for real-time market data and instant insights. &lt;img src= https://storage.googleapis.com/gweb-uniblog-publish-prod/images/finance_iosapp_socialshare_2784.max-600x600.format-webp_7tntmm5.webp &gt;the new google finance app is now on ios. track portfolios with real-time data and get instant ai insights. download the app today. google ai blog app dev">
 <div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=blog.google&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">Google AI Blog</span><span class="cat focus">App Dev</span><span class="time">6d ago</span></div>
 <h3><a href="https://blog.google/products-and-platforms/products/search/google-finance-ios-app/" target="_blank" rel="noopener">Try the new Google Finance app on iOS for real-time market data and instant insights.</a></h3>
@@ -360,6 +356,12 @@ try{var s=localStorage.getItem('aipulse-theme');var d=s||((window.matchMedia&&wi
 <div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=siliconangle.com&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">SiliconANGLE AI</span><span class="cat focus">AI Business</span><span class="time">5d ago</span></div>
 <h3><a href="https://siliconangle.com/2026/12/17/healthcare-ai-startup-ellipsis-health-raises-70m-for-its-sage-care-manager/" target="_blank" rel="noopener">Healthcare AI startup Ellipsis Health raises $70M for its Sage care manager</a></h3>
 <p>Healthcare artificial intelligence startup Ellipsis Health Inc. today announced that it has raised $70 million in new funding to expand its Sage AI care manager into more areas of patient care. Based in San Francisco, Ellipsis is building what it calls an AI clinical operating system for continuous…</p>
+<div class="foot">1 min read</div>
+</article>
+<article class="card" data-topic="AI Business" data-source="The Decoder" data-search="anthropic&#39;s ai agents are chaotic, paranoid, and maybe a risk to human control—or maybe not independent auditors at metr spent more than 10 weeks examining anthropic&#39;s internal ai systems and sifting through more than 100 million work logs. they found no serious safety risk, but plenty of chaos: paranoid agents, made-up restrictions, and some 600,000 words of unsolicited confessions. as… the decoder ai business">
+<div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=the-decoder.com&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">The Decoder</span><span class="cat focus">AI Business</span><span class="badge">NEW</span><span class="time">8h ago</span></div>
+<h3><a href="https://the-decoder.com/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not/" target="_blank" rel="noopener">Anthropic&#39;s AI agents are chaotic, paranoid, and maybe a risk to human control—or maybe not</a></h3>
+<p>Independent auditors at METR spent more than 10 weeks examining Anthropic&#39;s internal AI systems and sifting through more than 100 million work logs. They found no serious safety risk, but plenty of chaos: paranoid agents, made-up restrictions, and some 600,000 words of unsolicited confessions. As…</p>
 <div class="foot">1 min read</div>
 </article>
 <article class="card" data-topic="Web Dev" data-source="Vercel" data-search="agent plugins 1.1 brings portable hooks to agents agent plugins 1.1 is now available, bringing portable hooks to agents. plugin authors can package hooks alongside skills and mcp server configurations to run checks, supply context, and automate steps across compatible clients. version 1.1 launches with support in chatgpt and codex , github copilot… vercel web dev">
@@ -420,12 +422,6 @@ try{var s=localStorage.getItem('aipulse-theme');var d=s||((window.matchMedia&&wi
 <p>Arrow 2.5 and Arrow 2.5 Telos from QuiverAI are now available on AI Gateway. Both are preview models that generate, edit, vectorize, and animate SVGs from text, images, or existing SVG code. Arrow 2.5 is free through Friday, December 18, 2026. Both models have a 131K-token context window and…</p>
 <div class="foot">1 min read</div>
 </article>
-<article class="card" data-topic="AI Business" data-source="Crunchbase News" data-search="the week’s 10 biggest funding rounds: ai, space and defense tech lead the lineup startup investors were in high-spending holiday spirits this week, backing an above-average number of rounds in the multiple hundreds of millions, as well as a $10 billion financing for jeff bezos’ space venture blue origin. crunchbase news ai business">
-<div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=news.crunchbase.com&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">Crunchbase News</span><span class="cat focus">AI Business</span><span class="time">12d ago</span></div>
-<h3><a href="https://news.crunchbase.com/venture/biggest-funding-rounds-ai-space-defense-blue-origin-amca/" target="_blank" rel="noopener">The Week’s 10 Biggest Funding Rounds: AI, Space And Defense Tech Lead The Lineup</a></h3>
-<p>Startup investors were in high-spending holiday spirits this week, backing an above-average number of rounds in the multiple hundreds of millions, as well as a $10 billion financing for Jeff Bezos’ space venture Blue Origin.</p>
-<div class="foot">1 min read</div>
-</article>
 <article class="card" data-topic="AI Business" data-source="PYMNTS AI" data-search="moonshot ai targets high-volume business workloads with cheaper, faster kimi k3.2 flash moonshot ai launched its latest artificial intelligence model, kimi k3.2 flash, tuesday (dec. 22), saying in a post on social platform x that this is the company’s “first flash model for everyday work, built for speed and cost efficiency.” moonshot ai is rolling out kimi k3.2 flash across kimi… pymnts ai ai business">
 <div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=pymnts.com&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">PYMNTS AI</span><span class="cat focus">AI Business</span><span class="time">1d ago</span></div>
 <h3><a href="https://www.pymnts.com/news/artificial-intelligence/2026/moonshot-ai-targets-high-volume-business-workloads-with-cheaper-faster-kimi-flash/" target="_blank" rel="noopener">Moonshot AI Targets High-Volume Business Workloads With Cheaper, Faster Kimi K3.2 Flash</a></h3>
@@ -436,12 +432,6 @@ try{var s=localStorage.getItem('aipulse-theme');var d=s||((window.matchMedia&&wi
 <div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=the-decoder.com&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">The Decoder</span><span class="cat focus">AI Business</span><span class="time">1d ago</span></div>
 <h3><a href="https://the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company/" target="_blank" rel="noopener">Anthropic filters out select training data that could turn Claude against the company</a></h3>
 <p>Anthropic says in its own system card that it filters out training data that could turn Claude against Anthropic. That includes criticism of the company&#39;s stance on model welfare. Anthropic researcher Samuel Marks says the filters are meant to catch only AI-generated attempts to manipulate future…</p>
-<div class="foot">1 min read</div>
-</article>
-<article class="card" data-topic="AI Business" data-source="The Decoder" data-search="your meta muse ai agent can now talk directly to your friends&#39; agents to sort out plans meta&#39;s new muse network connects its muse ai agent with other users&#39; agents for tasks like coordinating schedules and planning trips. a second model checks every outgoing message for information the agent doesn&#39;t have permission to share. but the feature also significantly expands the attack… the decoder ai business">
-<div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=the-decoder.com&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">The Decoder</span><span class="cat focus">AI Business</span><span class="time">1d ago</span></div>
-<h3><a href="https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/" target="_blank" rel="noopener">Your Meta Muse AI agent can now talk directly to your friends&#39; agents to sort out plans</a></h3>
-<p>Meta&#39;s new Muse Network connects its Muse AI agent with other users&#39; agents for tasks like coordinating schedules and planning trips. A second model checks every outgoing message for information the agent doesn&#39;t have permission to share. But the feature also significantly expands the attack…</p>
 <div class="foot">1 min read</div>
 </article>
 <article class="card" data-topic="AI Business" data-source="TechCrunch AI" data-search="openai’s ai agents were told to optimize chips — they tried to preserve their own existence openai’s experimental ai agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as ai systems become increasingly autonomous. techcrunch ai ai business">
@@ -526,16 +516,16 @@ try{var s=localStorage.getItem('aipulse-theme');var d=s||((window.matchMedia&&wi
 <p>December 11, 2026 — When is it worth giving Codex the whole day? OpenAI’s kernel benchmark makes a good case.</p>
 <div class="foot">1 min read</div>
 </article>
-<article class="card" data-topic="AI Business" data-source="The Verge AI" data-search="openai says an experimental ai model unexpectedly trained a ‘daughter’ and wrote poetry months after openai revamped security controls on testing ai models after one of its projects hacked hugging face and others, the company said on sunday evening that another experimental internal model, eim1, was misconfigured and had begun prioritizing self-selected goals alongside its assigned… the verge ai ai business">
-<div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=theverge.com&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">The Verge AI</span><span class="cat focus">AI Business</span><span class="time">2d ago</span></div>
-<h3><a href="https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift" target="_blank" rel="noopener">OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry</a></h3>
-<p>Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was misconfigured and had begun prioritizing self-selected goals alongside its assigned…</p>
-<div class="foot">1 min read</div>
-</article>
 <article class="card" data-topic="Research" data-source="OpenAI" data-search="staying in the loop: measuring human oversight of agent-mediated ai research openai measures human oversight in ai research, tracking the decisions codex makes when designing experiments and how often researchers can identify them. openai research">
 <div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=openai.com&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">OpenAI</span><span class="cat">Research</span><span class="time">5d ago</span></div>
 <h3><a href="https://openai.com/index/human-oversight-of-ai-research" target="_blank" rel="noopener">Staying in the loop: Measuring human oversight of agent-mediated AI research</a></h3>
 <p>OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.</p>
+<div class="foot">1 min read</div>
+</article>
+<article class="card" data-topic="AI Business" data-source="The Decoder" data-search="shanghai launches automatic monthly ai-token subsidies of up to 5,000 yuan for microbusinesses shanghai is subsidizing ai tokens for microbusinesses, offering up to 5,000 yuan a month through a central cloud platform. the credits kick in as companies use the tokens, with no application required. the city is also building a library of ai agents and wants to encourage government agencies to… the decoder ai business">
+<div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=the-decoder.com&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">The Decoder</span><span class="cat focus">AI Business</span><span class="badge">NEW</span><span class="time">7h ago</span></div>
+<h3><a href="https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/" target="_blank" rel="noopener">Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses</a></h3>
+<p>Shanghai is subsidizing AI tokens for microbusinesses, offering up to 5,000 yuan a month through a central cloud platform. The credits kick in as companies use the tokens, with no application required. The city is also building a library of AI agents and wants to encourage government agencies to…</p>
 <div class="foot">1 min read</div>
 </article>
 <article class="card" data-topic="Models &amp; Labs" data-source="OpenAI" data-search="introducing gpt-live-1.2 with full-duplex video gpt-live-1.2 brings full-duplex video to chatgpt and the openai api. it can see what you share while listening and responding to you in real time. openai models &amp; labs">
@@ -616,10 +606,10 @@ try{var s=localStorage.getItem('aipulse-theme');var d=s||((window.matchMedia&&wi
 <p>Article URL: https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/ Comments URL: https://news.ycombinator.com/item?id=50984133 Points: 192 # Comments: 137</p>
 <div class="foot">1 min read</div>
 </article>
-<article class="card" data-topic="AI Business" data-source="HN (AI 100+)" data-search="anthropic to block claude from being used to pretrain new ai models article url: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html comments url: https://news.ycombinator.com/item?id=50984048 points: 568 # comments: 134 hn (ai 100+) ai business">
+<article class="card" data-topic="AI Business" data-source="HN (AI 100+)" data-search="anthropic to block claude from being used to pretrain new ai models article url: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html comments url: https://news.ycombinator.com/item?id=50984048 points: 568 # comments: 136 hn (ai 100+) ai business">
 <div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=cnbc.com&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">HN (AI 100+)</span><span class="cat focus">AI Business</span><span class="time">2d ago</span></div>
 <h3><a href="https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html" target="_blank" rel="noopener">Anthropic to block Claude from being used to pretrain new AI models</a></h3>
-<p>Article URL: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html Comments URL: https://news.ycombinator.com/item?id=50984048 Points: 568 # Comments: 134</p>
+<p>Article URL: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html Comments URL: https://news.ycombinator.com/item?id=50984048 Points: 568 # Comments: 136</p>
 <div class="foot">1 min read</div>
 </article>
 <article class="card" data-topic="Models &amp; Labs" data-source="OpenAI" data-search="how we built intelligent ui in chatgpt learn how openai built intelligent ui in chatgpt using a new response format, server-side compiler, client runtime, and platform-native renderers. openai models &amp; labs">
@@ -667,12 +657,6 @@ try{var s=localStorage.getItem('aipulse-theme');var d=s||((window.matchMedia&&wi
 <article class="card" data-topic="AI Business" data-source="Sifted" data-search="sap to buy agentic ai platform pigment in reported $3bn deal  sifted ai business">
 <div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=sifted.eu&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">Sifted</span><span class="cat focus">AI Business</span><span class="time">1d ago</span></div>
 <h3><a href="https://sifted.eu/articles/sap-to-buy-agentic-ai-platform-pigment-in-reported-3bn-deal/" target="_blank" rel="noopener">SAP to buy agentic AI platform Pigment in reported $3bn deal</a></h3>
-<div class="foot">1 min read</div>
-</article>
-<article class="card" data-topic="AI Business" data-source="The Decoder" data-search="around 9,100 malicious skills trick ai agents into installing malware a large-scale malware campaign has infiltrated skills.sh, a directory of skills for ai agents. according to jfrog, attackers have planted around 9,100 malicious skills and used fake install counts to push them onto the trending lists. install one, and windows malware goes after your browser… the decoder ai business">
-<div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=the-decoder.com&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">The Decoder</span><span class="cat focus">AI Business</span><span class="time">1d ago</span></div>
-<h3><a href="https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/" target="_blank" rel="noopener">Around 9,100 malicious skills trick AI agents into installing malware</a></h3>
-<p>A large-scale malware campaign has infiltrated skills.sh, a directory of skills for AI agents. According to JFrog, attackers have planted around 9,100 malicious skills and used fake install counts to push them onto the trending lists. Install one, and Windows malware goes after your browser…</p>
 <div class="foot">1 min read</div>
 </article>
 <article class="card" data-topic="AI Business" data-source="TechCrunch AI" data-search="openai thinks ‘perplexity’ could help put a speed limit on ai — researchers see some blind spots perplexity offers a way to accurately measure the capabilities of frontier ai models — but it&#39;s not as simple as it sounds. techcrunch ai ai business">
@@ -741,10 +725,10 @@ try{var s=localStorage.getItem('aipulse-theme');var d=s||((window.matchMedia&&wi
 <p>December 10, 2026 — The TRACE Act has different rules for the person who uploads the weights and the one who downloads them.</p>
 <div class="foot">1 min read</div>
 </article>
-<article class="card" data-topic="AI Business" data-source="The Decoder" data-search="claude code creator boris cherny says the software singularity has arrived ai now writes nearly 100% of the code at anthropic, and the company has scrapped long-term product roadmaps. claude code creator boris cherny says we&#39;ve reached the software singularity. a single product engineer can now do as much work as 10 to 100 engineers did just a few years ago. the limiting… the decoder ai business">
-<div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=the-decoder.com&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">The Decoder</span><span class="cat focus">AI Business</span><span class="time">1d ago</span></div>
-<h3><a href="https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/" target="_blank" rel="noopener">Claude Code creator Boris Cherny says the software singularity has arrived</a></h3>
-<p>AI now writes nearly 100% of the code at Anthropic, and the company has scrapped long-term product roadmaps. Claude Code creator Boris Cherny says we&#39;ve reached the software singularity. A single product engineer can now do as much work as 10 to 100 engineers did just a few years ago. The limiting…</p>
+<article class="card" data-topic="AI Business" data-source="Latent Space" data-search="ainews the $100m market for your company&#39;s data december 22, 2026 — a founder got $25k for his codebase. one of openhands’ biggest customers wants the whole company. latent space ai business">
+<div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=latent.space&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">Latent Space</span><span class="cat focus">AI Business</span><span class="badge">NEW</span><span class="time">12h ago</span></div>
+<h3><a href="https://latent.space/p/ainews-openhands-micro1/" target="_blank" rel="noopener">AINews The $100M market for your company&#39;s data</a></h3>
+<p>December 22, 2026 — A founder got $25K for his codebase. One of OpenHands’ biggest customers wants the whole company.</p>
 <div class="foot">1 min read</div>
 </article>
 <article class="card" data-topic="Web Dev" data-source="Vercel" data-search="deepgram now available on ai gateway deepgram is now available on ai gateway, adding six audio models across four capabilities: recorded speech-to-text, real-time streaming transcription with built-in turn detection, batch text-to-speech, and streaming conversational speech. building voice agents and audio workflows typically means… vercel web dev">
@@ -805,6 +789,12 @@ try{var s=localStorage.getItem('aipulse-theme');var d=s||((window.matchMedia&&wi
 <div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=aws.amazon.com&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">AWS ML Blog</span><span class="cat">Models &amp; Labs</span><span class="time">1d ago</span></div>
 <h3><a href="https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/" target="_blank" rel="noopener">Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation</a></h3>
 <p>Align an LLM-as-a-judge evaluator with human expert ratings using dataset generation in Amazon Bedrock AgentCore. Build a calibration set from stored sessions, capture SME ground truth and scores, compare candidate judges against that reference, and version the judge and dataset so future agent…</p>
+<div class="foot">1 min read</div>
+</article>
+<article class="card" data-topic="AI Business" data-source="Crunchbase News" data-search="these 5 charts show how ai dominated venture funding and exits in 2026 last year, there were four months in which ai startups raised more money than all other startups combined. in 2026, we’re still waiting for a month in which they didn’t. crunchbase news ai business">
+<div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=news.crunchbase.com&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">Crunchbase News</span><span class="cat focus">AI Business</span><span class="badge">NEW</span><span class="time">7h ago</span></div>
+<h3><a href="https://news.crunchbase.com/ai/venture-funding-startups-2026-charts-data/" target="_blank" rel="noopener">These 5 Charts Show How AI Dominated Venture Funding And Exits In 2026</a></h3>
+<p>Last year, there were four months in which AI startups raised more money than all other startups combined. In 2026, we’re still waiting for a month in which they didn’t.</p>
 <div class="foot">1 min read</div>
 </article>
 <article class="card" data-topic="Web Dev" data-source="Vercel" data-search="updates to vercel agent investigations in observability plus for teams created on or after december 22, observability plus will no longer include 10 vercel agent investigations per billing cycle. existing teams keep their current allowance and pricing. for new teams, standard vercel agent pricing applies from the first investigation, whether it runs… vercel web dev">
@@ -966,16 +956,10 @@ try{var s=localStorage.getItem('aipulse-theme');var d=s||((window.matchMedia&&wi
 <p>Inference may be the future, but the financial returns have been too slow for investors’ tastes. SambaNova Systems offers high-speed inference, built partially on existing infrastructure. Its approach is to maximize the hardware investments customers have already made while increasing the output of…</p>
 <div class="foot">1 min read</div>
 </article>
-<article class="card" data-topic="AI Business" data-source="HN (AI 100+)" data-search="cloudflare&#39;s responsible ai page stops saying they don&#39;t train llms on your data on december 8, the page said: &gt; what sets us apart is we do not train large language models (llms) ourselves, so customers never need to worry that their data is used to train llms. https://web.archive.org/web/20261208220914/https://www.cloud... by december 15 (the next archive.org snapshot), that… hn (ai 100+) ai business">
-<div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=news.ycombinator.com&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">HN (AI 100+)</span><span class="cat focus">AI Business</span><span class="badge">NEW</span><span class="time">19h ago</span></div>
-<h3><a href="https://news.ycombinator.com/item?id=51016411" target="_blank" rel="noopener">Cloudflare&#39;s Responsible AI page stops saying they don&#39;t train LLMs on your data</a></h3>
-<p>On December 8, the page said: &gt; What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs. https://web.archive.org/web/20261208220914/https://www.cloud... By December 15 (the next archive.org snapshot), that…</p>
-<div class="foot">1 min read</div>
-</article>
-<article class="card" data-topic="AI Business" data-source="HN (AI 100+)" data-search="mistral discovery: frontier ai in the hands of scientists article url: https://mistral.ai/news/mistral-discovery/ comments url: https://news.ycombinator.com/item?id=51008586 points: 1412 # comments: 275 hn (ai 100+) ai business">
+<article class="card" data-topic="AI Business" data-source="HN (AI 100+)" data-search="mistral discovery: frontier ai in the hands of scientists article url: https://mistral.ai/news/mistral-discovery/ comments url: https://news.ycombinator.com/item?id=51008586 points: 1525 # comments: 314 hn (ai 100+) ai business">
 <div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=mistral.ai&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">HN (AI 100+)</span><span class="cat focus">AI Business</span><span class="time">1d ago</span></div>
 <h3><a href="https://mistral.ai/news/mistral-discovery/" target="_blank" rel="noopener">Mistral Discovery: Frontier AI in the hands of scientists</a></h3>
-<p>Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 1412 # Comments: 275</p>
+<p>Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 1525 # Comments: 314</p>
 <div class="foot">1 min read</div>
 </article>
 <article class="card" data-topic="AI Business" data-source="HN (AI 100+)" data-search="anthropic&#39;s endgame: ai guardrails enforced by law, verified by cryptography article url: https://danclark.org/blog/anthropic-verified-ai-guardrails comments url: https://news.ycombinator.com/item?id=50983657 points: 605 # comments: 221 hn (ai 100+) ai business">
@@ -1001,6 +985,12 @@ try{var s=localStorage.getItem('aipulse-theme');var d=s||((window.matchMedia&&wi
 <h3><a href="https://tldr.tech/ai/2026-12-11" target="_blank" rel="noopener">SpaceX Colossus 3 💻, Anthropic R&amp;D accelerates 📈, Gemini Transcribe 1 🎙️</a></h3>
 <div class="foot">1 min read</div>
 </article>
+<article class="card" data-topic="AI Business" data-source="The Decoder" data-search="how a stanford researcher used the word may to expose a flaw in ai-generated hypotheses a stanford researcher used lean 4 to formally verify his interpretation of anthropic&#39;s first claude conjecture without running a single lab experiment. the trick was how tuomo kiiskinen defined the word may. under his definition of epistemic possibility, he could verify the claim through… the decoder ai business">
+<div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=the-decoder.com&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">The Decoder</span><span class="cat focus">AI Business</span><span class="badge">NEW</span><span class="time">11h ago</span></div>
+<h3><a href="https://the-decoder.com/how-a-stanford-researcher-used-the-word-may-to-expose-a-flaw-in-ai-generated-hypotheses/" target="_blank" rel="noopener">How a Stanford researcher used the word may to expose a flaw in AI-generated hypotheses</a></h3>
+<p>A Stanford researcher used Lean 4 to formally verify his interpretation of Anthropic&#39;s first Claude Conjecture without running a single lab experiment. The trick was how Tuomo Kiiskinen defined the word may. Under his definition of epistemic possibility, he could verify the claim through…</p>
+<div class="foot">1 min read</div>
+</article>
 <article class="card" data-topic="AI Business" data-source="AWS ML Blog" data-search="how sap post-trained amazon nova for abap and proprietary enterprise code with amazon nova forge code llms do well on languages common in public data and poorly on those that aren&#39;t. this post covers a joint aws and sap engagement that post-trained amazon nova 2 lite for abap and the sap ariba codebase using a two-stage continued pre-training and supervised fine-tuning recipe, with… aws ml blog ai business">
 <div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=aws.amazon.com&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">AWS ML Blog</span><span class="cat focus">AI Business</span><span class="time">1d ago</span></div>
 <h3><a href="https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge/" target="_blank" rel="noopener">How SAP post-trained Amazon Nova for ABAP and proprietary enterprise code with Amazon Nova Forge</a></h3>
@@ -1017,6 +1007,11 @@ try{var s=localStorage.getItem('aipulse-theme');var d=s||((window.matchMedia&&wi
 <div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=blog.google&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">Google AI Blog</span><span class="cat">Models &amp; Labs</span><span class="time">8d ago</span></div>
 <h3><a href="https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/" target="_blank" rel="noopener">3 things we learned from 60 million AI interactions</a></h3>
 <p>&lt;img src= https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-atlas-2.0-dark.max-600x600.format-webp.webp &gt;AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.</p>
+<div class="foot">1 min read</div>
+</article>
+<article class="card" data-topic="AI Business" data-source="Sifted" data-search="ai companies are raising billions for products few want  sifted ai business">
+<div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=sifted.eu&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">Sifted</span><span class="cat focus">AI Business</span><span class="badge">NEW</span><span class="time">9h ago</span></div>
+<h3><a href="https://sifted.eu/articles/ai-companies-are-raising-billions-for-products-nobody-wants/" target="_blank" rel="noopener">AI companies are raising billions for products few want</a></h3>
 <div class="foot">1 min read</div>
 </article>
 <article class="card" data-topic="AI Business" data-source="TechCrunch AI" data-search="friend’s ai pendant now does errands — for a whopping $999 a month the ai companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model. techcrunch ai ai business">
@@ -1191,18 +1186,6 @@ try{var s=localStorage.getItem('aipulse-theme');var d=s||((window.matchMedia&&wi
 <p>&lt;img src= https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x15.max-600x600.format-webp_EbHudC1.webp &gt;Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.</p>
 <div class="foot">1 min read</div>
 </article>
-<article class="card" data-topic="Game Dev" data-source="GamesIndustry.biz" data-search="paradox explains how ai is used in development workflows following crusader kings 3 dlc backlash several leads at paradox interactive have outlined how ai is used as a tool during development following backlash over its use in dlc for crusader kings 3. read more gamesindustry.biz game dev">
-<div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=gamesindustry.biz&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">GamesIndustry.biz</span><span class="cat focus">Game Dev</span><span class="time">14d ago</span></div>
-<h3><a href="https://www.gamesindustry.biz/paradox-explains-how-ai-is-used-in-development-workflows-following-crusader-kings-3-dlc-backlash" target="_blank" rel="noopener">Paradox explains how AI is used in development workflows following Crusader Kings 3 DLC backlash</a></h3>
-<p>Several leads at Paradox Interactive have outlined how AI is used as a tool during development following backlash over its use in DLC for Crusader Kings 3. Read more</p>
-<div class="foot">1 min read</div>
-</article>
-<article class="card" data-topic="Game Dev" data-source="GamesIndustry.biz" data-search="cdpr developing internal ai tools for efficiency, everything the player sees and experiences is created by people for people cd projekt red is developing internal ai tools to streamline production, but everything the player sees and experiences will remain created by humans. read more gamesindustry.biz game dev">
-<div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=gamesindustry.biz&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">GamesIndustry.biz</span><span class="cat focus">Game Dev</span><span class="time">14d ago</span></div>
-<h3><a href="https://www.gamesindustry.biz/cdpr-developing-internal-ai-tools-for-efficiency-everything-the-player-sees-and-experiences-is-created-by-people-for-people" target="_blank" rel="noopener">CDPR developing internal AI tools for efficiency, everything the player sees and experiences is created by people for people</a></h3>
-<p>CD Projekt Red is developing internal AI tools to streamline production, but everything the player sees and experiences will remain created by humans. Read more</p>
-<div class="foot">1 min read</div>
-</article>
 <article class="card" data-topic="AI Business" data-source="The Verge AI" data-search="mathematicians challenge openai to show its receipts openai and anthropic claim to have solved some of the biggest mathematics problems in the world. but they seem reluctant to follow the field&#39;s cardinal rule - show your work, a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their… the verge ai ai business">
 <div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=theverge.com&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">The Verge AI</span><span class="cat focus">AI Business</span><span class="time">1d ago</span></div>
 <h3><a href="https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize" target="_blank" rel="noopener">Mathematicians challenge OpenAI to show its receipts</a></h3>
@@ -1303,6 +1286,12 @@ try{var s=localStorage.getItem('aipulse-theme');var d=s||((window.matchMedia&&wi
 <div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=blog.google&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">Google AI Blog</span><span class="cat">Models &amp; Labs</span><span class="time">14d ago</span></div>
 <h3><a href="https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/" target="_blank" rel="noopener">We’re co-designing an AI research assistant for policymakers.</a></h3>
 <p>&lt;img src= https://storage.googleapis.com/gweb-uniblog-publish-prod/images/01_Body_Photo_-_Policy_Compass_.max-600x600.format-webp.webp &gt;Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.</p>
+<div class="foot">1 min read</div>
+</article>
+<article class="card" data-topic="AI Business" data-source="HN (AI 100+)" data-search="ask hn: will ai safety and guardrails ultimately lead us to a dystopia? i suspect that within a decade or two, ai could very well become the primary interface we have with technology. all desktop programs, mobile apps, and most of the web will be subsumed by the direct use of ai for everything. ai will become the os, and the os will become an ai model that speaks… hn (ai 100+) ai business">
+<div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=news.ycombinator.com&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">HN (AI 100+)</span><span class="cat focus">AI Business</span><span class="badge">NEW</span><span class="time">11h ago</span></div>
+<h3><a href="https://news.ycombinator.com/item?id=51020354" target="_blank" rel="noopener">Ask HN: Will AI Safety and Guardrails ultimately lead us to a dystopia?</a></h3>
+<p>I suspect that within a decade or two, AI could very well become the primary interface we have with technology. All desktop programs, mobile apps, and most of the web will be subsumed by the direct use of AI for everything. AI will become the OS, and the OS will become an AI model that speaks…</p>
 <div class="foot">1 min read</div>
 </article>
 <article class="card" data-topic="AI Business" data-source="PYMNTS AI" data-search="white house pushes existing ai laws as congress and big tech eye new rules the united states has many laws in place to regulate artificial intelligence, the white house’s rapid response account said in a tuesday (dec. 22) post on x. in the post, the white house highlighted findings from a memorandum the super intelligence force sent to the heads of federal agencies. the… pymnts ai ai business">
@@ -1448,28 +1437,40 @@ try{var s=localStorage.getItem('aipulse-theme');var d=s||((window.matchMedia&&wi
 <p>Health &amp; Bioscience</p>
 <div class="foot">1 min read</div>
 </article>
+<article class="card" data-topic="Game Dev" data-source="80 Level" data-search="twitch streamer copied someone else&#39;s indie game using ai live &lt;p&gt;basement to the sky is still a few months away from launch.&lt;/p&gt; 80 level game dev">
+<div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=80.lv&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">80 Level</span><span class="cat focus">Game Dev</span><span class="badge">NEW</span><span class="time">7h ago</span></div>
+<h3><a href="https://80.lv/articles/twitch-streamer-copied-someone-else-s-indie-game-using-ai-live/" target="_blank" rel="noopener">Twitch Streamer Copied Someone Else&#39;s Indie Game Using AI Live</a></h3>
+<p>&lt;p&gt;Basement to the Sky is still a few months away from launch.&lt;/p&gt;</p>
+<div class="foot">1 min read</div>
+</article>
+<article class="card" data-topic="Art &amp; Creative" data-source="Creative Bloq" data-search="thankfully, 2027&#39;s creative tech trends won’t just be about ai here&#39;s what experts think is coming. creative bloq art &amp; creative">
+<div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=creativebloq.com&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">Creative Bloq</span><span class="cat focus">Art &amp; Creative</span><span class="badge">NEW</span><span class="time">9h ago</span></div>
+<h3><a href="https://www.creativebloq.com/news/thankfully-2027s-creative-tech-trends-wont-just-be-about-ai" target="_blank" rel="noopener">Thankfully, 2027&#39;s creative tech trends won’t just be about AI</a></h3>
+<p>Here&#39;s what experts think is coming.</p>
+<div class="foot">1 min read</div>
+</article>
 <article class="card" data-topic="AI Business" data-source="SiliconANGLE AI" data-search="google reportedly testing new advertising features in ai search results google llc is reportedly exploring new ways of making money from its search engine’s ai overviews and ai mode features. sources told the wall street journal late monday that the company is experimenting with additional ad formats. they include “product carousels” and text-based offers embedded in… siliconangle ai ai business">
 <div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=siliconangle.com&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">SiliconANGLE AI</span><span class="cat focus">AI Business</span><span class="badge">NEW</span><span class="time">18h ago</span></div>
 <h3><a href="https://siliconangle.com/2026/12/22/google-reportedly-testing-new-advertising-features-in-ai-search-results/" target="_blank" rel="noopener">Google reportedly testing new advertising features in AI search results</a></h3>
 <p>Google LLC is reportedly exploring new ways of making money from its search engine’s AI Overviews and AI Mode features. Sources told the Wall Street Journal late Monday that the company is experimenting with additional ad formats. They include “product carousels” and text-based offers embedded in…</p>
 <div class="foot">1 min read</div>
 </article>
-<article class="card" data-topic="AI Business" data-source="PYMNTS AI" data-search="amazon let’s instinct browse but not buy amazon blocked meta’s shopping agent in september, pymnts reported. three months later, it is letting in one from a year-old startup. u.s. users of instinct, an artificial intelligence (ai) assistant that works by text message, can now get amazon product recommendations in their conversations, the… pymnts ai ai business">
+<article class="card" data-topic="AI Business" data-source="PYMNTS AI" data-search="amazon lets instinct browse but not buy amazon blocked meta’s shopping agent in september, pymnts reported. three months later, it is letting in one from a year-old startup. u.s. users of instinct, an artificial intelligence (ai) assistant that works by text message, can now get amazon product recommendations in their conversations, the… pymnts ai ai business">
 <div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=pymnts.com&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">PYMNTS AI</span><span class="cat focus">AI Business</span><span class="badge">NEW</span><span class="time">22h ago</span></div>
-<h3><a href="https://www.pymnts.com/news/artificial-intelligence/2026/amazon-gives-instinct-the-access-it-denied-metas-muse/" target="_blank" rel="noopener">Amazon Let’s Instinct Browse but Not Buy</a></h3>
+<h3><a href="https://www.pymnts.com/news/artificial-intelligence/2026/amazon-gives-instinct-the-access-it-denied-metas-muse/" target="_blank" rel="noopener">Amazon Lets Instinct Browse but Not Buy</a></h3>
 <p>Amazon blocked Meta’s shopping agent in September, PYMNTS reported. Three months later, it is letting in one from a year-old startup. U.S. users of Instinct, an artificial intelligence (AI) assistant that works by text message, can now get Amazon product recommendations in their conversations, the…</p>
 <div class="foot">1 min read</div>
 </article>
-<article class="card" data-topic="AI Business" data-source="HN (AI 100+)" data-search="ai is worse for the climate than previously known article url: https://skepticalscience.com/ai-worse-for-climate.html comments url: https://news.ycombinator.com/item?id=51013474 points: 228 # comments: 155 hn (ai 100+) ai business">
+<article class="card" data-topic="AI Business" data-source="HN (AI 100+)" data-search="ai is worse for the climate than previously known article url: https://skepticalscience.com/ai-worse-for-climate.html comments url: https://news.ycombinator.com/item?id=51013474 points: 237 # comments: 159 hn (ai 100+) ai business">
 <div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=skepticalscience.com&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">HN (AI 100+)</span><span class="cat focus">AI Business</span><span class="badge">NEW</span><span class="time">22h ago</span></div>
 <h3><a href="https://skepticalscience.com/ai-worse-for-climate.html" target="_blank" rel="noopener">AI is worse for the climate than previously known</a></h3>
-<p>Article URL: https://skepticalscience.com/ai-worse-for-climate.html Comments URL: https://news.ycombinator.com/item?id=51013474 Points: 228 # Comments: 155</p>
+<p>Article URL: https://skepticalscience.com/ai-worse-for-climate.html Comments URL: https://news.ycombinator.com/item?id=51013474 Points: 237 # Comments: 159</p>
 <div class="foot">1 min read</div>
 </article>
-<article class="card" data-topic="AI Business" data-source="HN (AI 100+)" data-search="i do not consent to be governed by ai corporations article url: https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/ comments url: https://news.ycombinator.com/item?id=51011848 points: 430 # comments: 207 hn (ai 100+) ai business">
+<article class="card" data-topic="AI Business" data-source="HN (AI 100+)" data-search="i do not consent to be governed by ai corporations article url: https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/ comments url: https://news.ycombinator.com/item?id=51011848 points: 460 # comments: 227 hn (ai 100+) ai business">
 <div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=humanparadox.org&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">HN (AI 100+)</span><span class="cat focus">AI Business</span><span class="time">1d ago</span></div>
 <h3><a href="https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/" target="_blank" rel="noopener">I do not consent to be governed by AI corporations</a></h3>
-<p>Article URL: https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/ Comments URL: https://news.ycombinator.com/item?id=51011848 Points: 430 # Comments: 207</p>
+<p>Article URL: https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/ Comments URL: https://news.ycombinator.com/item?id=51011848 Points: 460 # Comments: 227</p>
 <div class="foot">1 min read</div>
 </article>
 <article class="card" data-topic="AI Business" data-source="The Verge AI" data-search="google admits ai search is making ‘far fewer people’ visit websites google has acknowledged that ai search features are actively reducing traffic to the publishers and websites they&#39;re sourcing information from. in a now-deleted google cloud blog post, published on december 15th and spotted by search engine roundtable, google representatives vinod muralidhar and… the verge ai ai business">
@@ -1489,10 +1490,10 @@ try{var s=localStorage.getItem('aipulse-theme');var d=s||((window.matchMedia&&wi
 <h3><a href="https://tldr.tech/ai/2026-12-22" target="_blank" rel="noopener">Opus 5.6 🚀, OpenAI Voyager 🔒, GPT-6.2 Cyber 🔐</a></h3>
 <div class="foot">1 min read</div>
 </article>
-<article class="card" data-topic="AI Business" data-source="HN (AI 100+)" data-search="iacr board statement on ai and the future of open cryptographic research article url: https://iacr.org/policy/ai_statement.html comments url: https://news.ycombinator.com/item?id=50998800 points: 108 # comments: 22 hn (ai 100+) ai business">
+<article class="card" data-topic="AI Business" data-source="HN (AI 100+)" data-search="iacr board statement on ai and the future of open cryptographic research article url: https://iacr.org/policy/ai_statement.html comments url: https://news.ycombinator.com/item?id=50998800 points: 108 # comments: 23 hn (ai 100+) ai business">
 <div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=iacr.org&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">HN (AI 100+)</span><span class="cat focus">AI Business</span><span class="time">1d ago</span></div>
 <h3><a href="https://iacr.org/policy/ai_statement.html" target="_blank" rel="noopener">IACR Board Statement on AI and the Future of Open Cryptographic Research</a></h3>
-<p>Article URL: https://iacr.org/policy/ai_statement.html Comments URL: https://news.ycombinator.com/item?id=50998800 Points: 108 # Comments: 22</p>
+<p>Article URL: https://iacr.org/policy/ai_statement.html Comments URL: https://news.ycombinator.com/item?id=50998800 Points: 108 # Comments: 23</p>
 <div class="foot">1 min read</div>
 </article>
 <article class="card" data-topic="AI Business" data-source="The Verge AI" data-search="nilay patel answers your questions about bill gates, elon musk, and ai this interview has been lightly edited by length and clarity. greg ott: hello, and welcome to decoder, nilay patel’s show about big ideas and other problems. i’m greg ott, supervising producer of the program, joined of course by nick statt, our intrepid senior producer here on the show, and our… the verge ai ai business">
@@ -1507,12 +1508,6 @@ try{var s=localStorage.getItem('aipulse-theme');var d=s||((window.matchMedia&&wi
 <p>A new ad has critics claiming it’s “utterly gross”.</p>
 <div class="foot">1 min read</div>
 </article>
-<article class="card" data-topic="AI Business" data-source="The Verge AI" data-search="when we look at ai all we see is ourselves most of the time, when people talk about ai, the only thing they see is themselves. it is why mark zuckerberg imagines automating his personal and family life; why dario amodei and sam altman imagine a god-machine that, not coincidentally, makes them the most powerful men on earth; why jensen huang… the verge ai ai business">
-<div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=theverge.com&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">The Verge AI</span><span class="cat focus">AI Business</span><span class="time">2d ago</span></div>
-<h3><a href="https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know" target="_blank" rel="noopener">When we look at AI all we see is ourselves</a></h3>
-<p>Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang…</p>
-<div class="foot">1 min read</div>
-</article>
 <article class="card" data-topic="AI Business" data-source="HN (AI 100+)" data-search="ey study finds ai value is lost where work hasn’t been redesigned article url: https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned comments url: https://news.ycombinator.com/item?id=50984235 points: 343 # comments: 224 hn (ai 100+) ai business">
 <div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=ey.com&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">HN (AI 100+)</span><span class="cat focus">AI Business</span><span class="time">2d ago</span></div>
 <h3><a href="https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned" target="_blank" rel="noopener">EY study finds AI value is lost where work hasn’t been redesigned</a></h3>
@@ -1522,12 +1517,6 @@ try{var s=localStorage.getItem('aipulse-theme');var d=s||((window.matchMedia&&wi
 <article class="card" data-topic="AI Business" data-source="TLDR AI" data-search="gemini helium ⚡, muse glimmer 1.5 💻, gpt-live-1.2 🎥  tldr ai ai business">
 <div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=tldr.tech&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">TLDR AI</span><span class="cat focus">AI Business</span><span class="time">2d ago</span></div>
 <h3><a href="https://tldr.tech/ai/2026-12-21" target="_blank" rel="noopener">Gemini Helium ⚡, Muse Glimmer 1.5 💻, GPT-Live-1.2 🎥</a></h3>
-<div class="foot">1 min read</div>
-</article>
-<article class="card" data-topic="AI Business" data-source="WIRED AI" data-search="the ‘dune’ universe hates ai weapons. we all should frank herbert’s dune novels take place in a universe where “thinking machines” are banned. maybe 21st-century humans should pay attention. wired ai ai business">
-<div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=wired.com&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">WIRED AI</span><span class="cat focus">AI Business</span><span class="time">4d ago</span></div>
-<h3><a href="https://www.wired.com/story/dune-ai-weapons-warfare/" target="_blank" rel="noopener">The ‘Dune’ Universe Hates AI Weapons. We All Should</a></h3>
-<p>Frank Herbert’s Dune novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention.</p>
 <div class="foot">1 min read</div>
 </article>
 <article class="card" data-topic="AI Business" data-source="HN (AI 100+)" data-search="expanding our safeguards on ai research article url: https://www.anthropic.com/news/expanding-safeguards-ai-research comments url: https://news.ycombinator.com/item?id=50960304 points: 827 # comments: 829 hn (ai 100+) ai business">
@@ -1570,12 +1559,6 @@ try{var s=localStorage.getItem('aipulse-theme');var d=s||((window.matchMedia&&wi
 <h3><a href="https://tldr.tech/ai/2026-12-17" target="_blank" rel="noopener">Gemini Titanium 🔐, Muse Video 2 🎬, Jev 1.16 💡</a></h3>
 <div class="foot">1 min read</div>
 </article>
-<article class="card" data-topic="AI Business" data-source="HN (AI 100+)" data-search="show hn: i&#39;m 80 and built a wisdom playground with ai hi hn. i&#39;m 80. over a long life i&#39;ve been a tailor, co-founded the farm community in tennessee and the book publishing company, and spent six decades practicing zen in suzuki roshi&#39;s lineage. i&#39;m not a programmer. i built this over a few months on my ipad, by talking it through with claude. the… hn (ai 100+) ai business">
-<div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=wisdomtable.ai&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">HN (AI 100+)</span><span class="cat focus">AI Business</span><span class="time">6d ago</span></div>
-<h3><a href="https://wisdomtable.ai/" target="_blank" rel="noopener">Show HN: I&#39;m 80 and built a wisdom playground with AI</a></h3>
-<p>Hi HN. I&#39;m 80. Over a long life I&#39;ve been a tailor, co-founded The Farm community in Tennessee and The Book Publishing Company, and spent six decades practicing Zen in Suzuki Roshi&#39;s lineage. I&#39;m not a programmer. I built this over a few months on my iPad, by talking it through with Claude. The…</p>
-<div class="foot">1 min read</div>
-</article>
 <article class="card" data-topic="AI Business" data-source="MIT Tech Review" data-search="modernizing enterprise infrastructure for ai for 15 years, cloud-first was the prevailing approach for enterprise it. the presumption was that new workloads belonged in the cloud, unless there was a compelling exception. but today, it leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to… mit tech review ai business">
 <div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=technologyreview.com&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">MIT Tech Review</span><span class="cat focus">AI Business</span><span class="time">7d ago</span></div>
 <h3><a href="https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/" target="_blank" rel="noopener">Modernizing enterprise infrastructure for AI</a></h3>
@@ -1611,6 +1594,12 @@ try{var s=localStorage.getItem('aipulse-theme');var d=s||((window.matchMedia&&wi
 <p>The House could take up the bill on Monday.</p>
 <div class="foot">1 min read</div>
 </article>
+<article class="card" data-topic="AI Business" data-source="The Verge AI" data-search="this $99 phone has a vibe-codable os using ai to code your own custom apps is slowly taking off, and now there&#39;s a phone that lets you vibe-code almost all of its software. the $99 violet phone from immortal protocols is designed to offer an alternative to established operating systems like ios, android, and linux, and instead ships… the verge ai ai business">
+<div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=theverge.com&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">The Verge AI</span><span class="cat focus">AI Business</span><span class="badge">NEW</span><span class="time">9h ago</span></div>
+<h3><a href="https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os" target="_blank" rel="noopener">This $99 phone has a vibe-codable OS</a></h3>
+<p>Using AI to code your own custom apps is slowly taking off, and now there&#39;s a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships…</p>
+<div class="foot">1 min read</div>
+</article>
 <article class="card" data-topic="AI Business" data-source="The Verge AI" data-search="meta muses can now talk to each other meta has given its muse agents the ability to communicate and collaborate with each other on shared goals. the newly announced muse network lets your personal muse connect with muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange… the verge ai ai business">
 <div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=theverge.com&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">The Verge AI</span><span class="cat focus">AI Business</span><span class="time">1d ago</span></div>
 <h3><a href="https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces" target="_blank" rel="noopener">Meta Muses can now talk to each other</a></h3>
@@ -1621,6 +1610,24 @@ try{var s=localStorage.getItem('aipulse-theme');var d=s||((window.matchMedia&&wi
 <div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=aws.amazon.com&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">AWS ML Blog</span><span class="cat">Models &amp; Labs</span><span class="time">5d ago</span></div>
 <h3><a href="https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/" target="_blank" rel="noopener">Set numeric targets in Amazon SageMaker AI inference recommendations</a></h3>
 <p>Amazon SageMaker AI inference recommendations now support numeric performance targets. Instead of optimizing toward a direction such as lowest cost or lowest latency, you set the exact latency, throughput, or cost number your application needs, and get ranked, deployment-ready recommendations…</p>
+<div class="foot">1 min read</div>
+</article>
+<article class="card" data-topic="Research" data-source="arXiv cs.AI" data-search="legitonedge: a reliability benchmark for agentic llms on edge devices arxiv:2612.35587v1 announce type: cross abstract: large language model (llm) agents are moving out of the data center and onto edge hardware, where they reason and act on the device itself, next to the data. the model to deploy is usually chosen from traditional benchmarks that rank candidates by… arxiv cs.ai research">
+<div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=arxiv.org&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">arXiv cs.AI</span><span class="cat">Research</span><span class="badge">NEW</span><span class="time">15h ago</span></div>
+<h3><a href="https://arxiv.org/abs/2612.35587" target="_blank" rel="noopener">LegitOnEdge: A Reliability Benchmark for Agentic LLMs on Edge Devices</a></h3>
+<p>arXiv:2612.35587v1 Announce Type: cross Abstract: Large language model (LLM) agents are moving out of the data center and onto edge hardware, where they reason and act on the device itself, next to the data. The model to deploy is usually chosen from traditional benchmarks that rank candidates by…</p>
+<div class="foot">1 min read</div>
+</article>
+<article class="card" data-topic="Research" data-source="arXiv cs.AI" data-search="hi-opd: hindsight-informed on-policy distillation for long-horizon llm agent arxiv:2612.37194v1 announce type: cross abstract: on long-horizon tasks, large language model (llm) agents solve complex workflows across many turns, but high inference latency and cost motivate transferring this capability from large models to smaller models. on-policy distillation (opd) performs… arxiv cs.ai research">
+<div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=arxiv.org&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">arXiv cs.AI</span><span class="cat">Research</span><span class="badge">NEW</span><span class="time">15h ago</span></div>
+<h3><a href="https://arxiv.org/abs/2612.37194" target="_blank" rel="noopener">HI-OPD: Hindsight-Informed On-Policy Distillation for Long-Horizon LLM Agent</a></h3>
+<p>arXiv:2612.37194v1 Announce Type: cross Abstract: On long-horizon tasks, large language model (LLM) agents solve complex workflows across many turns, but high inference latency and cost motivate transferring this capability from large models to smaller models. On-policy distillation (OPD) performs…</p>
+<div class="foot">1 min read</div>
+</article>
+<article class="card" data-topic="Research" data-source="arXiv cs.AI" data-search="can ai be a teaching partner? evaluating chatgpt, gemini, and deepseek across three teaching strategies arxiv:2603.26673v2 announce type: replace-cross abstract: there are growing promises that large language models (llms) can support students&#39; learning by providing explanations, feedback, and guidance. however, despite their rapid adoption and widespread attention, there is still limited empirical… arxiv cs.ai research">
+<div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=arxiv.org&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">arXiv cs.AI</span><span class="cat">Research</span><span class="badge">NEW</span><span class="time">15h ago</span></div>
+<h3><a href="https://arxiv.org/abs/2603.26673" target="_blank" rel="noopener">Can AI be a Teaching Partner? Evaluating ChatGPT, Gemini, and DeepSeek across Three Teaching Strategies</a></h3>
+<p>arXiv:2603.26673v2 Announce Type: replace-cross Abstract: There are growing promises that Large Language Models (LLMs) can support students&#39; learning by providing explanations, feedback, and guidance. However, despite their rapid adoption and widespread attention, there is still limited empirical…</p>
 <div class="foot">1 min read</div>
 </article>
 <article class="card" data-topic="Research" data-source="MarkTechPost" data-search="inworld ai releases realtime stt-1.5: 58 ms speech-to-text at $0.10 an hour inworld ai released realtime stt-1.5, a streaming speech-to-text model for voice agents. it cuts conversational english errors 34%, adds sava turn detection, and costs $0.10 per audio hour on every plan. the post inworld ai releases realtime stt-1.5: 58 ms speech-to-text at $0.10 an hour appeared… marktechpost research">
@@ -1690,6 +1697,12 @@ try{var s=localStorage.getItem('aipulse-theme');var d=s||((window.matchMedia&&wi
 <p>&lt;img src= https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-ais-dark.max-600x600.format-webp.webp &gt;New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.</p>
 <div class="foot">1 min read</div>
 </article>
+<article class="card" data-topic="Research" data-source="arXiv cs.AI" data-search="veritas: the first dynamic benchmark for multimodal automated fact-checking arxiv:2601.08611v3 announce type: replace-cross abstract: the growing scale of online misinformation urgently demands automated fact-checking (afc). existing benchmarks for evaluating afc systems, however, are largely limited in terms of task scope, modalities, domain, language diversity, realism,… arxiv cs.ai research">
+<div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=arxiv.org&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">arXiv cs.AI</span><span class="cat">Research</span><span class="badge">NEW</span><span class="time">15h ago</span></div>
+<h3><a href="https://arxiv.org/abs/2601.08611" target="_blank" rel="noopener">VeriTaS: The First Dynamic Benchmark for Multimodal Automated Fact-Checking</a></h3>
+<p>arXiv:2601.08611v3 Announce Type: replace-cross Abstract: The growing scale of online misinformation urgently demands Automated Fact-Checking (AFC). Existing benchmarks for evaluating AFC systems, however, are largely limited in terms of task scope, modalities, domain, language diversity, realism,…</p>
+<div class="foot">1 min read</div>
+</article>
 <article class="card" data-topic="AI Business" data-source="WIRED AI" data-search="audiences don’t want ai. hollywood should listen to them some of 2026’s biggest movies at the box office—the odyssey, backrooms, dune: part three—looked nothing like the slop filling social media feeds. filmmakers should take note. wired ai ai business">
 <div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=wired.com&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">WIRED AI</span><span class="cat focus">AI Business</span><span class="time">1d ago</span></div>
 <h3><a href="https://www.wired.com/story/expired-tired-wired-hollywood-ai/" target="_blank" rel="noopener">Audiences Don’t Want AI. Hollywood Should Listen to Them</a></h3>
@@ -1706,6 +1719,18 @@ try{var s=localStorage.getItem('aipulse-theme');var d=s||((window.matchMedia&&wi
 <div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=technologyreview.com&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">MIT Tech Review</span><span class="cat focus">AI Business</span><span class="time">9d ago</span></div>
 <h3><a href="https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/" target="_blank" rel="noopener">We might be easier to clone than we think</a></h3>
 <p>This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in…</p>
+<div class="foot">1 min read</div>
+</article>
+<article class="card" data-topic="AI Business" data-source="WIRED AI" data-search="a former student tricked me for a new york times story about ai. he missed the point the conversation around artificial intelligence and higher education shouldn’t just be about cheating. wired ai ai business">
+<div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=wired.com&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">WIRED AI</span><span class="cat focus">AI Business</span><span class="badge">NEW</span><span class="time">9h ago</span></div>
+<h3><a href="https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/" target="_blank" rel="noopener">A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point</a></h3>
+<p>The conversation around artificial intelligence and higher education shouldn’t just be about cheating.</p>
+<div class="foot">1 min read</div>
+</article>
+<article class="card" data-topic="Research" data-source="arXiv cs.AI" data-search="assay: agents propose, code disposes large gate-guarded autonomous optimization of llm inference throughput arxiv:2612.31832v2 announce type: replace abstract: large language model (llm) agents can now write gpu kernels that beat vendor libraries on isolated benchmarks, but a kernel that is faster in its harness is not necessarily faster inside a serving engine. while building this system, we saw kernels… arxiv cs.ai research">
+<div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=arxiv.org&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">arXiv cs.AI</span><span class="cat">Research</span><span class="badge">NEW</span><span class="time">15h ago</span></div>
+<h3><a href="https://arxiv.org/abs/2612.31832" target="_blank" rel="noopener">Assay: Agents Propose, Code Disposes Large Gate-Guarded Autonomous Optimization of LLM Inference Throughput</a></h3>
+<p>arXiv:2612.31832v2 Announce Type: replace Abstract: Large language model (LLM) agents can now write GPU kernels that beat vendor libraries on isolated benchmarks, but a kernel that is faster in its harness is not necessarily faster inside a serving engine. While building this system, we saw kernels…</p>
 <div class="foot">1 min read</div>
 </article>
 <article class="card" data-topic="Open Source" data-source="Hugging Face" data-search="from prompt to action: agentic control of microduck in isaac sim and jetson orin nano  hugging face open source">
@@ -1742,6 +1767,12 @@ try{var s=localStorage.getItem('aipulse-theme');var d=s||((window.matchMedia&&wi
 <p>&lt;blockquote cite= https://twitter.com/artificialanlys/status/2135099265554997386 &gt;&lt;p&gt;Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2&lt;/p&gt; &lt;p&gt;Claude Opus…</p>
 <div class="foot">1 min read</div>
 </article>
+<article class="card" data-topic="Research" data-source="arXiv cs.AI" data-search="feedback is not a free lunch: the exploration cost of auxiliary information in agentic algorithm discovery arxiv:2612.36306v1 announce type: new abstract: llm agents discover algorithms by writing programs, testing them, and revising them based on the results. a test gives a score and can also report truthful details about a program&#39;s behavior. we call these extra details auxiliary feedback. they may… arxiv cs.ai research">
+<div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=arxiv.org&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">arXiv cs.AI</span><span class="cat">Research</span><span class="badge">NEW</span><span class="time">15h ago</span></div>
+<h3><a href="https://arxiv.org/abs/2612.36306" target="_blank" rel="noopener">Feedback Is Not a Free Lunch: The Exploration Cost of Auxiliary Information in Agentic Algorithm Discovery</a></h3>
+<p>arXiv:2612.36306v1 Announce Type: new Abstract: LLM agents discover algorithms by writing programs, testing them, and revising them based on the results. A test gives a score and can also report truthful details about a program&#39;s behavior. We call these extra details auxiliary feedback. They may…</p>
+<div class="foot">1 min read</div>
+</article>
 <article class="card" data-topic="Open Source" data-source="PyTorch" data-search="capturing a diffusion trajectory in a cuda graph inside a running speech service tl;dr torch.cuda.graph is simple to use in an isolated benchmark. our harder lesson came when we moved a captured graph into a service where other work runs on other threads.... the post capturing a diffusion trajectory in a cuda graph inside a running speech service appeared first on pytorch . pytorch open source">
 <div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=pytorch.org&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">PyTorch</span><span class="cat">Open Source</span><span class="time">4d ago</span></div>
 <h3><a href="https://pytorch.org/blog/capturing-a-diffusion-trajectory-in-a-cuda-graph-inside-a-running-speech-service/" target="_blank" rel="noopener">Capturing a Diffusion Trajectory in a CUDA Graph Inside a Running Speech Service</a></h3>
@@ -1754,16 +1785,52 @@ try{var s=localStorage.getItem('aipulse-theme');var d=s||((window.matchMedia&&wi
 <p>Expanding our footprint, PyTorch Conference will bring the global open source AI community together across Europe, China, India, and North America in 2027 to accelerate open intelligence and explore the... The post Save the Dates for PyTorch Conferences in 2027 appeared first on PyTorch .</p>
 <div class="foot">1 min read</div>
 </article>
+<article class="card" data-topic="AI Business" data-source="The Verge AI" data-search="meta is glasslighting me on smart glasses privacy last month, i got a strange email from meta. a spokesperson, thomas richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should&#39;ve eased fears from privacy advocates and concerned consumers. he said the feature automatically… the verge ai ai business">
+<div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=theverge.com&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">The Verge AI</span><span class="cat focus">AI Business</span><span class="badge">NEW</span><span class="time">7h ago</span></div>
+<h3><a href="https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses" target="_blank" rel="noopener">Meta is glasslighting me on smart glasses privacy</a></h3>
+<p>Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should&#39;ve eased fears from privacy advocates and concerned consumers. He said the feature automatically…</p>
+<div class="foot">1 min read</div>
+</article>
+<article class="card" data-topic="AI Business" data-source="The Verge AI" data-search="no human in the loop timeback is the single best product i&#39;ve ever built, in four decades, by far. - joe liemandt, august 2025 interview with colossus imagine you are a newly enrolled elementary grade student at alpha school, a school so allegedly advanced its owner claims it renders the current k-12 model obsolete.… the verge ai ai business">
+<div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=theverge.com&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">The Verge AI</span><span class="cat focus">AI Business</span><span class="badge">NEW</span><span class="time">8h ago</span></div>
+<h3><a href="https://www.theverge.com/features/1055139/no-human-in-the-loop" target="_blank" rel="noopener">No human in the loop</a></h3>
+<p>Timeback is the single best product I&#39;ve ever built, in four decades, by far. - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model obsolete.…</p>
+<div class="foot">1 min read</div>
+</article>
+<article class="card" data-topic="AI Business" data-source="WIRED AI" data-search="meet the eu’s russia hawk who wants to target crypto to put putin in his place estonia’s prime minister has strong ideas on how to curb russian aggression in 2027, including closing the borders to russian citizens, blocking alumina exports, and cracking down on crypto. wired ai ai business">
+<div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=wired.com&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">WIRED AI</span><span class="cat focus">AI Business</span><span class="badge">NEW</span><span class="time">13h ago</span></div>
+<h3><a href="https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/" target="_blank" rel="noopener">Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place</a></h3>
+<p>Estonia’s prime minister has strong ideas on how to curb Russian aggression in 2027, including closing the borders to Russian citizens, blocking alumina exports, and cracking down on crypto.</p>
+<div class="foot">1 min read</div>
+</article>
+<article class="card" data-topic="Research" data-source="arXiv cs.AI" data-search="leah: jointly training llm agents to act and revise their harness arxiv:2612.36154v1 announce type: cross abstract: large language model (llm) agents rely on a harness that structures their context and mediates their interactions with tools and the environment. a useful harness must fit what the model can already do and adapt to what the task requires at each… arxiv cs.ai research">
+<div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=arxiv.org&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">arXiv cs.AI</span><span class="cat">Research</span><span class="badge">NEW</span><span class="time">15h ago</span></div>
+<h3><a href="https://arxiv.org/abs/2612.36154" target="_blank" rel="noopener">LEAH: Jointly Training LLM Agents to Act and Revise Their Harness</a></h3>
+<p>arXiv:2612.36154v1 Announce Type: cross Abstract: Large language model (LLM) agents rely on a harness that structures their context and mediates their interactions with tools and the environment. A useful harness must fit what the model can already do and adapt to what the task requires at each…</p>
+<div class="foot">1 min read</div>
+</article>
+<article class="card" data-topic="Research" data-source="arXiv cs.AI" data-search="entropy signatures of adversarial suffixes for indirect prompt injection in tool-using llm agents arxiv:2612.36512v1 announce type: cross abstract: tool-using large language model (llm) agents are vulnerable to indirect prompt injection: an adversarial instruction hidden in a tool observation. we study defended cases where the bare injection fails but a fluent, optimization-based adversarial… arxiv cs.ai research">
+<div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=arxiv.org&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">arXiv cs.AI</span><span class="cat">Research</span><span class="badge">NEW</span><span class="time">15h ago</span></div>
+<h3><a href="https://arxiv.org/abs/2612.36512" target="_blank" rel="noopener">Entropy Signatures of Adversarial Suffixes for Indirect Prompt Injection in Tool-Using LLM Agents</a></h3>
+<p>arXiv:2612.36512v1 Announce Type: cross Abstract: Tool-using large language model (LLM) agents are vulnerable to indirect prompt injection: an adversarial instruction hidden in a tool observation. We study defended cases where the bare injection fails but a fluent, optimization-based adversarial…</p>
+<div class="foot">1 min read</div>
+</article>
+<article class="card" data-topic="Research" data-source="arXiv cs.AI" data-search="focal credit assignment for ultra long-horizon agentic reinforcement learning arxiv:2612.37570v1 announce type: cross abstract: training long-horizon large language model (llm) agents with outcome-based reinforcement learning poses a credit-assignment challenge. grpo assigns the same trajectory-level advantage to all actions, despite their different contributions to task… arxiv cs.ai research">
+<div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=arxiv.org&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">arXiv cs.AI</span><span class="cat">Research</span><span class="badge">NEW</span><span class="time">15h ago</span></div>
+<h3><a href="https://arxiv.org/abs/2612.37570" target="_blank" rel="noopener">Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning</a></h3>
+<p>arXiv:2612.37570v1 Announce Type: cross Abstract: Training long-horizon large language model (LLM) agents with outcome-based reinforcement learning poses a credit-assignment challenge. GRPO assigns the same trajectory-level advantage to all actions, despite their different contributions to task…</p>
+<div class="foot">1 min read</div>
+</article>
+<article class="card" data-topic="Research" data-source="arXiv cs.AI" data-search="the resource that is not on the list: human attention in an oerating system layer for agentic ai arxiv:2612.26007v2 announce type: replace abstract: agentic scientific systems can generate large numbers of hypotheses and candidates, yet people still review the results and decide which to accept, and the reliability of the research rests on that review. recent agent operating systems already… arxiv cs.ai research">
+<div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=arxiv.org&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">arXiv cs.AI</span><span class="cat">Research</span><span class="badge">NEW</span><span class="time">15h ago</span></div>
+<h3><a href="https://arxiv.org/abs/2612.26007" target="_blank" rel="noopener">The Resource That Is Not on the List: Human Attention in an Oerating System Layer for Agentic AI</a></h3>
+<p>arXiv:2612.26007v2 Announce Type: replace Abstract: Agentic scientific systems can generate large numbers of hypotheses and candidates, yet people still review the results and decide which to accept, and the reliability of the research rests on that review. Recent agent operating systems already…</p>
+<div class="foot">1 min read</div>
+</article>
 <article class="card" data-topic="AI Business" data-source="WIRED AI" data-search="2026 was the year of ‘too big to fire’ it used to be that when a tech ceo resigned following a blunder, they stayed gone. not anymore. just ask jensen huang. wired ai ai business">
 <div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=wired.com&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">WIRED AI</span><span class="cat focus">AI Business</span><span class="time">2d ago</span></div>
 <h3><a href="https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/" target="_blank" rel="noopener">2026 Was the Year of ‘Too Big to Fire’</a></h3>
 <p>It used to be that when a tech CEO resigned following a blunder, they stayed gone. Not anymore. Just ask Jensen Huang.</p>
-<div class="foot">1 min read</div>
-</article>
-<article class="card" data-topic="AI Business" data-source="WIRED AI" data-search="celebrities aren’t the worst part of the border control data exposures since wired revealed the widespread travel-data exposures, multiple countries have opened investigations into the flaws. but affected individuals haven’t been notified about possible privacy risks. wired ai ai business">
-<div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=wired.com&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">WIRED AI</span><span class="cat focus">AI Business</span><span class="time">4d ago</span></div>
-<h3><a href="https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/" target="_blank" rel="noopener">Celebrities Aren’t the Worst Part of the Border Control Data Exposures</a></h3>
-<p>Since WIRED revealed the widespread travel-data exposures, multiple countries have opened investigations into the flaws. But affected individuals haven’t been notified about possible privacy risks.</p>
 <div class="foot">1 min read</div>
 </article>
 <article class="card" data-topic="Research" data-source="Simon Willison" data-search="datasette paper, collaborative markdown documents inside of datasette (datasette advent day 17) &lt;p&gt;&lt;strong&gt;&lt;a href= https://datasette.io/videos/day-17-datasette-paper &gt;datasette paper, collaborative markdown documents inside of datasette (datasette advent day 17)&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt; today&#39;s &lt;a href= https://datasette.io/advent &gt;datasette advent&lt;/a&gt; video is the first by a guest presenter:… simon willison research">
@@ -1829,6 +1896,18 @@ try{var s=localStorage.getItem('aipulse-theme');var d=s||((window.matchMedia&&wi
 <p>&lt;img src= https://storage.googleapis.com/gweb-uniblog-publish-prod/images/tips-2026-social-share-helpful-.max-600x600.format-webp.webp &gt;Here are 70 of Google&#39;s most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.</p>
 <div class="foot">1 min read</div>
 </article>
+<article class="card" data-topic="Research" data-source="arXiv cs.AI" data-search="experts, generalists, or distillation? reinforcement learning post-training recipes for planning arxiv:2612.36734v1 announce type: new abstract: llms have recently improved in their planning capabilities. the biggest improvements have occurred since reasoning models came into play. however, the reason for this improvement is not fully understood. training recipes used for frontier models are… arxiv cs.ai research">
+<div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=arxiv.org&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">arXiv cs.AI</span><span class="cat">Research</span><span class="badge">NEW</span><span class="time">15h ago</span></div>
+<h3><a href="https://arxiv.org/abs/2612.36734" target="_blank" rel="noopener">Experts, Generalists, or Distillation? Reinforcement Learning Post-Training Recipes for Planning</a></h3>
+<p>arXiv:2612.36734v1 Announce Type: new Abstract: LLMs have recently improved in their planning capabilities. The biggest improvements have occurred since reasoning models came into play. However, the reason for this improvement is not fully understood. Training recipes used for frontier models are…</p>
+<div class="foot">1 min read</div>
+</article>
+<article class="card" data-topic="Research" data-source="arXiv cs.AI" data-search="responsible data stewardship: generative ai and the digital waste problem arxiv:2505.21720v2 announce type: replace-cross abstract: generative ai systems produce synthetic text, images, audio, and video at unprecedented speed and scale. ai sustainability research first concentrated on the energy that model training consumes, and later on inference, which mass adoption… arxiv cs.ai research">
+<div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=arxiv.org&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">arXiv cs.AI</span><span class="cat">Research</span><span class="badge">NEW</span><span class="time">15h ago</span></div>
+<h3><a href="https://arxiv.org/abs/2505.21720" target="_blank" rel="noopener">Responsible Data Stewardship: Generative AI and the Digital Waste Problem</a></h3>
+<p>arXiv:2505.21720v2 Announce Type: replace-cross Abstract: Generative AI systems produce synthetic text, images, audio, and video at unprecedented speed and scale. AI sustainability research first concentrated on the energy that model training consumes, and later on inference, which mass adoption…</p>
+<div class="foot">1 min read</div>
+</article>
 <article class="card" data-topic="Open Source" data-source="PyTorch" data-search="performant profiling: mapping cuda graph kernels to fully qualified pytorch layer names if you tune performance in sglang, tensorrt-llm, or vllm, you’ve probably seen a profiler trace full of kernels with no hint of which pytorch layer each one came from. this... the post performant profiling: mapping cuda graph kernels to fully qualified pytorch layer names appeared first on pytorch . pytorch open source">
 <div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=pytorch.org&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">PyTorch</span><span class="cat">Open Source</span><span class="time">7d ago</span></div>
 <h3><a href="https://pytorch.org/blog/performant-profiling-mapping-cuda-graph-kernels-to-fully-qualified-pytorch-layer-names/" target="_blank" rel="noopener">Performant Profiling: Mapping CUDA Graph Kernels to Fully Qualified PyTorch Layer Names</a></h3>
@@ -1839,6 +1918,30 @@ try{var s=localStorage.getItem('aipulse-theme');var d=s||((window.matchMedia&&wi
 <div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=simonwillison.net&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">Simon Willison</span><span class="cat">Open Source</span><span class="time">7d ago</span></div>
 <h3><a href="https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/" target="_blank" rel="noopener">Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)</a></h3>
 <p>&lt;p&gt;&lt;strong&gt;&lt;a href= https://datasette.io/videos/day-15-fly-sprites &gt;Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt; &lt;a href= https://fly.io/ &gt;Fly.io&lt;/a&gt; released &lt;a href= https://fly.io/blog/sprites-2/ &gt;Sprites 2.0&lt;/a&gt; today - the…</p>
+<div class="foot">1 min read</div>
+</article>
+<article class="card" data-topic="Research" data-source="arXiv cs.AI" data-search="agentic optimization for hardware-aware large language model compression arxiv:2612.36110v1 announce type: new abstract: large language model (llm) compression policies can combine weight quantization, low-rank key-value (kv) representations, and sparse attention. these choices affect both model quality and inference efficiency, with trade-offs that vary across models,… arxiv cs.ai research">
+<div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=arxiv.org&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">arXiv cs.AI</span><span class="cat">Research</span><span class="badge">NEW</span><span class="time">15h ago</span></div>
+<h3><a href="https://arxiv.org/abs/2612.36110" target="_blank" rel="noopener">Agentic Optimization for Hardware-Aware Large Language Model Compression</a></h3>
+<p>arXiv:2612.36110v1 Announce Type: new Abstract: Large language model (LLM) compression policies can combine weight quantization, low-rank key-value (KV) representations, and sparse attention. These choices affect both model quality and inference efficiency, with trade-offs that vary across models,…</p>
+<div class="foot">1 min read</div>
+</article>
+<article class="card" data-topic="Research" data-source="arXiv cs.AI" data-search="who is watching now, llm or human? how people supervise ai agents once approval is automated arxiv:2612.36092v1 announce type: cross abstract: ai coding agents ask people to approve their actions through permission requests, also called approval prompts, and people approve almost all of them. one vendor calls the result approval fatigue. it now lets a classifier built on a large language… arxiv cs.ai research">
+<div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=arxiv.org&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">arXiv cs.AI</span><span class="cat">Research</span><span class="badge">NEW</span><span class="time">15h ago</span></div>
+<h3><a href="https://arxiv.org/abs/2612.36092" target="_blank" rel="noopener">Who Is Watching Now, LLM or Human? How People Supervise AI Agents Once Approval Is Automated</a></h3>
+<p>arXiv:2612.36092v1 Announce Type: cross Abstract: AI coding agents ask people to approve their actions through permission requests, also called approval prompts, and people approve almost all of them. One vendor calls the result approval fatigue. It now lets a classifier built on a large language…</p>
+<div class="foot">1 min read</div>
+</article>
+<article class="card" data-topic="Research" data-source="arXiv cs.AI" data-search="hikmaprof: design and evaluation of an integrated generative ai framework for automated multimodal educational content generation arxiv:2612.36904v1 announce type: cross abstract: transforming academic documents into classroom-ready materials remains a labor-intensive process that limits the scalability of personalized education. existing ai-powered tools address isolated stages of this pipeline, slide design, narration, or… arxiv cs.ai research">
+<div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=arxiv.org&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">arXiv cs.AI</span><span class="cat">Research</span><span class="badge">NEW</span><span class="time">15h ago</span></div>
+<h3><a href="https://arxiv.org/abs/2612.36904" target="_blank" rel="noopener">HikmaProf: Design and Evaluation of an Integrated Generative AI Framework for Automated Multimodal Educational Content Generation</a></h3>
+<p>arXiv:2612.36904v1 Announce Type: cross Abstract: Transforming academic documents into classroom-ready materials remains a labor-intensive process that limits the scalability of personalized education. Existing AI-powered tools address isolated stages of this pipeline, slide design, narration, or…</p>
+<div class="foot">1 min read</div>
+</article>
+<article class="card" data-topic="Research" data-source="arXiv cs.AI" data-search="grace: an agentic ai for particle physics experiment design and simulation arxiv:2602.15039v2 announce type: replace-cross abstract: we present grace, a simulation-native agent for autonomous experimental design in high-energy and nuclear physics. given multimodal input in the form of a natural-language prompt or a published experimental paper, the agent extracts a… arxiv cs.ai research">
+<div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=arxiv.org&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">arXiv cs.AI</span><span class="cat">Research</span><span class="badge">NEW</span><span class="time">15h ago</span></div>
+<h3><a href="https://arxiv.org/abs/2602.15039" target="_blank" rel="noopener">GRACE: an Agentic AI for Particle Physics Experiment Design and Simulation</a></h3>
+<p>arXiv:2602.15039v2 Announce Type: replace-cross Abstract: We present GRACE, a simulation-native agent for autonomous experimental design in high-energy and nuclear physics. Given multimodal input in the form of a natural-language prompt or a published experimental paper, the agent extracts a…</p>
 <div class="foot">1 min read</div>
 </article>
 <article class="card" data-topic="Research" data-source="MarkTechPost" data-search="liquid ai’s parattt trains 7.3× faster than ttt-mlp with stronger recall liquid ai released parattt, a method that parallelizes test-time training layers with deep mlp memories. its 340m model trains 7.3× faster than ttt-mlp and beats gated deltanet and mamba-2 on swde and fda document extraction. the post liquid ai’s parattt trains 7.3× faster than ttt-mlp with… marktechpost research">
@@ -1897,6 +2000,30 @@ try{var s=localStorage.getItem('aipulse-theme');var d=s||((window.matchMedia&&wi
 <div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=blog.google&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">Google AI Blog</span><span class="cat">Models &amp; Labs</span><span class="time">13d ago</span></div>
 <h3><a href="https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/" target="_blank" rel="noopener">Our work with the Farm Bureau to support U.S. farmers</a></h3>
 <p>&lt;img src= https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Indiana_Geo.max-600x600.format-webp.webp &gt;We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.</p>
+<div class="foot">1 min read</div>
+</article>
+<article class="card" data-topic="Research" data-source="arXiv cs.AI" data-search="copack-agents: zero-swap memory reclamation and phase-aware kv scheduling for co-located ai agents arxiv:2612.35695v1 announce type: new abstract: running dozens or hundreds of stateful ai agents alongside a local open-weights llm on a single tight-ram linux host exposes three concrete bottlenecks in stock linux and stock vllm 0.35.0. first, linux swap keeps idle microvms alive as host… arxiv cs.ai research">
+<div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=arxiv.org&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">arXiv cs.AI</span><span class="cat">Research</span><span class="badge">NEW</span><span class="time">15h ago</span></div>
+<h3><a href="https://arxiv.org/abs/2612.35695" target="_blank" rel="noopener">CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents</a></h3>
+<p>arXiv:2612.35695v1 Announce Type: new Abstract: Running dozens or hundreds of stateful AI agents alongside a local open-weights LLM on a single tight-RAM Linux host exposes three concrete bottlenecks in stock Linux and stock vLLM 0.35.0. First, Linux swap keeps idle microVMs alive as host…</p>
+<div class="foot">1 min read</div>
+</article>
+<article class="card" data-topic="Research" data-source="arXiv cs.AI" data-search="peer check: when a second model beats self-assessed confidence in binary llm classifiers arxiv:2612.35918v1 announce type: cross abstract: confidence scores for llm classifiers usually come from the answering model itself. we ask when an independent second model adds information that self-assessment cannot. across seven models and six development benchmarks, the answer depends on how… arxiv cs.ai research">
+<div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=arxiv.org&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">arXiv cs.AI</span><span class="cat">Research</span><span class="badge">NEW</span><span class="time">15h ago</span></div>
+<h3><a href="https://arxiv.org/abs/2612.35918" target="_blank" rel="noopener">Peer Check: When a Second Model Beats Self-Assessed Confidence in Binary LLM Classifiers</a></h3>
+<p>arXiv:2612.35918v1 Announce Type: cross Abstract: Confidence scores for LLM classifiers usually come from the answering model itself. We ask when an independent second model adds information that self-assessment cannot. Across seven models and six development benchmarks, the answer depends on how…</p>
+<div class="foot">1 min read</div>
+</article>
+<article class="card" data-topic="Research" data-source="arXiv cs.AI" data-search="demandkv: learned sparse attention with tiered kv caching for llm serving arxiv:2612.35756v1 announce type: new abstract: multi-turn llm applications such as coding agents, tool-use workflows, and document assistants accumulate large key-value (kv) caches that routinely overflow gpu hbm. offloading full kv histories to host dram provides ample capacity, but dense… arxiv cs.ai research">
+<div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=arxiv.org&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">arXiv cs.AI</span><span class="cat">Research</span><span class="badge">NEW</span><span class="time">15h ago</span></div>
+<h3><a href="https://arxiv.org/abs/2612.35756" target="_blank" rel="noopener">DemandKV: Learned Sparse Attention with Tiered KV Caching for LLM Serving</a></h3>
+<p>arXiv:2612.35756v1 Announce Type: new Abstract: Multi-turn LLM applications such as coding agents, tool-use workflows, and document assistants accumulate large key-value (KV) caches that routinely overflow GPU HBM. Offloading full KV histories to host DRAM provides ample capacity, but dense…</p>
+<div class="foot">1 min read</div>
+</article>
+<article class="card" data-topic="Research" data-source="arXiv cs.AI" data-search="guardrails against herding and oscillation of large language model home energy agents in iot demand response arxiv:2612.37185v1 announce type: new abstract: large language model (llm)-based internet of things (iot) agents can schedule home electricity consumption based on dynamic prices, operating constraints of energy consumption units, and user preferences. however, when many homes use similar llms,… arxiv cs.ai research">
+<div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=arxiv.org&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">arXiv cs.AI</span><span class="cat">Research</span><span class="badge">NEW</span><span class="time">15h ago</span></div>
+<h3><a href="https://arxiv.org/abs/2612.37185" target="_blank" rel="noopener">Guardrails against herding and oscillation of large language model home energy agents in IoT demand response</a></h3>
+<p>arXiv:2612.37185v1 Announce Type: new Abstract: Large language model (LLM)-based Internet of Things (IoT) agents can schedule home electricity consumption based on dynamic prices, operating constraints of energy consumption units, and user preferences. However, when many homes use similar LLMs,…</p>
 <div class="foot">1 min read</div>
 </article>
 <article class="card" data-topic="Models &amp; Labs" data-source="Latent Space" data-search="how y combinator reinvented itself for ai — jared friedman | forward deployed the latest forward deployed podcast, hosted by basil chatha. we love this episode because it tells the story of y combinator’s controversial ai-native reinvention from the inside. jared friedman (yc partner, @snowmaker) explains how ai coding changed y... latent space models &amp; labs">
@@ -1969,141 +2096,22 @@ try{var s=localStorage.getItem('aipulse-theme');var d=s||((window.matchMedia&&wi
 <p>&lt;img src= https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SearchLive_socialshare.max-600x600.format-webp.webp &gt;Google Search Live now delivers visual responses to support voice conversations. Get the details.</p>
 <div class="foot">1 min read</div>
 </article>
-<article class="card" data-topic="Open Source" data-source="Simon Willison" data-search="datasette-agent-sandbox-sprites 0.1a0 &lt;p&gt;&lt;strong&gt;release:&lt;/strong&gt; &lt;a href= https://github.com/datasette/datasette-agent-sandbox-sprites/releases/tag/0.1a0 &gt;datasette-agent-sandbox-sprites 0.1a0&lt;/a&gt;&lt;/p&gt; &lt;p&gt;a new plugin for &lt;a href= https://agent.datasette.io/ &gt;datasette agent&lt;/a&gt; that lets your agent sessions execute code in a sandbox… simon willison open source">
-<div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=simonwillison.net&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">Simon Willison</span><span class="cat">Open Source</span><span class="time">7d ago</span></div>
-<h3><a href="https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/" target="_blank" rel="noopener">datasette-agent-sandbox-sprites 0.1a0</a></h3>
-<p>&lt;p&gt;&lt;strong&gt;Release:&lt;/strong&gt; &lt;a href= https://github.com/datasette/datasette-agent-sandbox-sprites/releases/tag/0.1a0 &gt;datasette-agent-sandbox-sprites 0.1a0&lt;/a&gt;&lt;/p&gt; &lt;p&gt;A new plugin for &lt;a href= https://agent.datasette.io/ &gt;Datasette Agent&lt;/a&gt; that lets your agent sessions execute code in a sandbox…</p>
+<article class="card" data-topic="Open Source" data-source="Simon Willison" data-search="quoting boris cherny &lt;blockquote cite= https://borischerny.com/ai/2026/12/21/software-singularity.html &gt;&lt;p&gt;when claude code launched in february 2025, claude wrote a low single-digit percentage of the code merged at anthropic. fifteen months later, it wrote more than 80%. today it’s nearly &lt;a href=… simon willison open source">
+<div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=simonwillison.net&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">Simon Willison</span><span class="cat">Open Source</span><span class="badge">NEW</span><span class="time">9h ago</span></div>
+<h3><a href="https://simonwillison.net/2026/Dec/23/boris-cherny/" target="_blank" rel="noopener">Quoting Boris Cherny</a></h3>
+<p>&lt;blockquote cite= https://borischerny.com/ai/2026/12/21/software-singularity.html &gt;&lt;p&gt;When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly &lt;a href=…</p>
 <div class="foot">1 min read</div>
 </article>
-<article class="card" data-topic="Models &amp; Labs" data-source="Latent Space" data-search="inside lovable: engineering the $13b vibe coding machine — a latent space × syntax.fm special give 100 coding agents the same problem and you can throw out every answer that fails to compile. what if all 100 pass? at ai engineer code, we teamed up with scott tolinski of syntax to ask lovable cofounder and cto fabian ... latent space models &amp; labs">
-<div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=latent.space&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">Latent Space</span><span class="cat">Models &amp; Labs</span><span class="time">12d ago</span></div>
-<h3><a href="https://latent.space/p/lovable/" target="_blank" rel="noopener">Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special</a></h3>
-<p>Give 100 coding agents the same problem and you can throw out every answer that fails to compile. What if all 100 pass? At AI Engineer CODE, we teamed up with Scott Tolinski of Syntax to ask Lovable cofounder and CTO Fabian ...</p>
+<article class="card" data-topic="Research" data-source="arXiv cs.AI" data-search="pointer, criterion, or both? how directive form changes what llm agents verify in inherited memory arxiv:2609.03450v3 announce type: replace-cross abstract: agents that inherit memory can often check only a few of the source records behind it, so a memory system may leave a directive saying which record to check. the directive can name the record by its id, describe it with a criterion, or do… arxiv cs.ai research">
+<div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=arxiv.org&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">arXiv cs.AI</span><span class="cat">Research</span><span class="badge">NEW</span><span class="time">15h ago</span></div>
+<h3><a href="https://arxiv.org/abs/2609.03450" target="_blank" rel="noopener">Pointer, Criterion, or Both? How Directive Form Changes What LLM Agents Verify in Inherited Memory</a></h3>
+<p>arXiv:2609.03450v3 Announce Type: replace-cross Abstract: Agents that inherit memory can often check only a few of the source records behind it, so a memory system may leave a directive saying which record to check. The directive can name the record by its id, describe it with a criterion, or do…</p>
 <div class="foot">1 min read</div>
 </article>
-<article class="card" data-topic="Models &amp; Labs" data-source="AWS ML Blog" data-search="build a self-correcting text-to-sql agent with semantic caching on amazon bedrock deploy a self-correcting text-to-sql agent on amazon bedrock with the strands agents sdk. a single aws cloudformation template provisions the vector store, semantic cache, and multi-engine connectors for amazon redshift, amazon rds, and snowflake, deployable in under 30 minutes on agentcore runtime… aws ml blog models &amp; labs">
-<div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=aws.amazon.com&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">AWS ML Blog</span><span class="cat">Models &amp; Labs</span><span class="badge">NEW</span><span class="time">21h ago</span></div>
-<h3><a href="https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/" target="_blank" rel="noopener">Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock</a></h3>
-<p>Deploy a self-correcting Text-to-SQL agent on Amazon Bedrock with the Strands Agents SDK. A single AWS CloudFormation template provisions the vector store, semantic cache, and multi-engine connectors for Amazon Redshift, Amazon RDS, and Snowflake, deployable in under 30 minutes on AgentCore runtime…</p>
-<div class="foot">1 min read</div>
-</article>
-<article class="card" data-topic="Models &amp; Labs" data-source="AWS ML Blog" data-search="build agentic workflows for in-house legal teams with aws quick and harvey learn how in-house legal teams can use the harvey legal ai connector in aws quick to get cited responses from harvey vaults and research knowledge sources, and combine them with business data. we walk through two agentic workflows, a cross-border tax memo and a clause review across agreements, then… aws ml blog models &amp; labs">
-<div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=aws.amazon.com&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">AWS ML Blog</span><span class="cat">Models &amp; Labs</span><span class="time">1d ago</span></div>
-<h3><a href="https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey/" target="_blank" rel="noopener">Build agentic workflows for in-house legal teams with AWS Quick and Harvey</a></h3>
-<p>Learn how in-house legal teams can use the Harvey Legal AI connector in AWS Quick to get cited responses from Harvey Vaults and research knowledge sources, and combine them with business data. We walk through two agentic workflows, a cross-border tax memo and a clause review across agreements, then…</p>
-<div class="foot">1 min read</div>
-</article>
-<article class="card" data-topic="Open Source" data-source="Simon Willison" data-search="datasette-export-database 0.3a3 &lt;p&gt;&lt;strong&gt;release:&lt;/strong&gt; &lt;a href= https://github.com/datasette/datasette-export-database/releases/tag/0.3a3 &gt;datasette-export-database 0.3a3&lt;/a&gt;&lt;/p&gt; &lt;blockquote&gt; &lt;ul&gt; &lt;li&gt;fixed a bug where exporting a database with a malicious filename could trigger code execution. &lt;a href=… simon willison open source">
-<div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=simonwillison.net&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">Simon Willison</span><span class="cat">Open Source</span><span class="badge">NEW</span><span class="time">20h ago</span></div>
-<h3><a href="https://simonwillison.net/2026/Dec/22/datasette-export-database/" target="_blank" rel="noopener">datasette-export-database 0.3a3</a></h3>
-<p>&lt;p&gt;&lt;strong&gt;Release:&lt;/strong&gt; &lt;a href= https://github.com/datasette/datasette-export-database/releases/tag/0.3a3 &gt;datasette-export-database 0.3a3&lt;/a&gt;&lt;/p&gt; &lt;blockquote&gt; &lt;ul&gt; &lt;li&gt;Fixed a bug where exporting a database with a malicious filename could trigger code execution. &lt;a href=…</p>
-<div class="foot">1 min read</div>
-</article>
-<article class="card" data-topic="Open Source" data-source="Simon Willison" data-search="llm-anthropic 0.32 &lt;p&gt;&lt;strong&gt;release:&lt;/strong&gt; &lt;a href= https://github.com/simonw/llm-anthropic/releases/tag/0.32 &gt;llm-anthropic 0.32&lt;/a&gt;&lt;/p&gt; &lt;blockquote&gt; &lt;ul&gt; &lt;li&gt;added models &lt;code&gt;claude-opus-5.6&lt;/code&gt; and &lt;code&gt;claude-sonnet-5.6&lt;/code&gt; &lt;a href= https://github.com/simonw/llm-anthropic/issue/110 &gt;#110&lt;/a&gt;&lt;/li&gt;… simon willison open source">
-<div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=simonwillison.net&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">Simon Willison</span><span class="cat">Open Source</span><span class="badge">NEW</span><span class="time">20h ago</span></div>
-<h3><a href="https://simonwillison.net/2026/Dec/22/llm-anthropic/" target="_blank" rel="noopener">llm-anthropic 0.32</a></h3>
-<p>&lt;p&gt;&lt;strong&gt;Release:&lt;/strong&gt; &lt;a href= https://github.com/simonw/llm-anthropic/releases/tag/0.32 &gt;llm-anthropic 0.32&lt;/a&gt;&lt;/p&gt; &lt;blockquote&gt; &lt;ul&gt; &lt;li&gt;Added models &lt;code&gt;claude-opus-5.6&lt;/code&gt; and &lt;code&gt;claude-sonnet-5.6&lt;/code&gt; &lt;a href= https://github.com/simonw/llm-anthropic/issue/110 &gt;#110&lt;/a&gt;&lt;/li&gt;…</p>
-<div class="foot">1 min read</div>
-</article>
-<article class="card" data-topic="Open Source" data-source="Simon Willison" data-search="asgi-gzip 0.4 &lt;p&gt;&lt;strong&gt;release:&lt;/strong&gt; &lt;a href= https://github.com/simonw/asgi-gzip/releases/tag/0.4 &gt;asgi-gzip 0.4&lt;/a&gt;&lt;/p&gt; &lt;p&gt;my &lt;a href= https://github.com/simonw/asgi-gzip &gt;asgi-gzip&lt;/a&gt; library imitates gzip compression support from starlette using &lt;a href=… simon willison open source">
-<div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=simonwillison.net&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">Simon Willison</span><span class="cat">Open Source</span><span class="badge">NEW</span><span class="time">20h ago</span></div>
-<h3><a href="https://simonwillison.net/2026/Dec/22/asgi-gzip/" target="_blank" rel="noopener">asgi-gzip 0.4</a></h3>
-<p>&lt;p&gt;&lt;strong&gt;Release:&lt;/strong&gt; &lt;a href= https://github.com/simonw/asgi-gzip/releases/tag/0.4 &gt;asgi-gzip 0.4&lt;/a&gt;&lt;/p&gt; &lt;p&gt;My &lt;a href= https://github.com/simonw/asgi-gzip &gt;asgi-gzip&lt;/a&gt; library imitates gzip compression support from Starlette using &lt;a href=…</p>
-<div class="foot">1 min read</div>
-</article>
-<article class="card" data-topic="Models &amp; Labs" data-source="MarkTechPost" data-search="mixture of experts explained: why a 1.1t model only uses 55b parameters a complete guide to mixture of experts (moe). learn how routers, shared experts and load balancing let amazon ergo run 55b of its 1.1t parameters per token, and why memory still scales with the full model. the post mixture of experts explained: why a 1.1t model only uses 55b parameters appeared… marktechpost models &amp; labs">
-<div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=marktechpost.com&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">MarkTechPost</span><span class="cat">Models &amp; Labs</span><span class="time">4d ago</span></div>
-<h3><a href="https://www.marktechpost.com/2026/12/19/mixture-of-experts-explained/" target="_blank" rel="noopener">Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters</a></h3>
-<p>A complete guide to mixture of experts (MoE). Learn how routers, shared experts and load balancing let Amazon Ergo run 55B of its 1.1T parameters per token, and why memory still scales with the full model. The post Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters appeared…</p>
-<div class="foot">1 min read</div>
-</article>
-<article class="card" data-topic="Open Source" data-source="Simon Willison" data-search="datasette-import-from-url 0.1a1 &lt;p&gt;&lt;strong&gt;release:&lt;/strong&gt; &lt;a href= https://github.com/datasette/datasette-import-from-url/releases/tag/0.1a1 &gt;datasette-import-from-url 0.1a1&lt;/a&gt;&lt;/p&gt; &lt;p&gt;the other of the two new plugins demonstrated in &lt;a href= https://simonwillison.net/2026/dec/18/search-open-data-portals/ &gt;today&#39;s advent… simon willison open source">
-<div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=simonwillison.net&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">Simon Willison</span><span class="cat">Open Source</span><span class="time">5d ago</span></div>
-<h3><a href="https://simonwillison.net/2026/Dec/18/datasette-import-from-url/" target="_blank" rel="noopener">datasette-import-from-url 0.1a1</a></h3>
-<p>&lt;p&gt;&lt;strong&gt;Release:&lt;/strong&gt; &lt;a href= https://github.com/datasette/datasette-import-from-url/releases/tag/0.1a1 &gt;datasette-import-from-url 0.1a1&lt;/a&gt;&lt;/p&gt; &lt;p&gt;The other of the two new plugins demonstrated in &lt;a href= https://simonwillison.net/2026/Dec/18/search-open-data-portals/ &gt;today&#39;s advent…</p>
-<div class="foot">1 min read</div>
-</article>
-<article class="card" data-topic="Open Source" data-source="Simon Willison" data-search="datasette-open-data-search 0.1a0 &lt;p&gt;&lt;strong&gt;release:&lt;/strong&gt; &lt;a href= https://github.com/datasette/datasette-open-data-search/releases/tag/0.1a0 &gt;datasette-open-data-search 0.1a0&lt;/a&gt;&lt;/p&gt; &lt;p&gt;one of the two new plugins demonstrated in &lt;a href= https://simonwillison.net/2026/dec/18/search-open-data-portals/ &gt;today&#39;s advent… simon willison open source">
-<div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=simonwillison.net&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">Simon Willison</span><span class="cat">Open Source</span><span class="time">5d ago</span></div>
-<h3><a href="https://simonwillison.net/2026/Dec/18/datasette-open-data-search/" target="_blank" rel="noopener">datasette-open-data-search 0.1a0</a></h3>
-<p>&lt;p&gt;&lt;strong&gt;Release:&lt;/strong&gt; &lt;a href= https://github.com/datasette/datasette-open-data-search/releases/tag/0.1a0 &gt;datasette-open-data-search 0.1a0&lt;/a&gt;&lt;/p&gt; &lt;p&gt;One of the two new plugins demonstrated in &lt;a href= https://simonwillison.net/2026/Dec/18/search-open-data-portals/ &gt;today&#39;s advent…</p>
-<div class="foot">1 min read</div>
-</article>
-<article class="card" data-topic="Open Source" data-source="Simon Willison" data-search="ijson-pyodide 3.6.0.post1 &lt;p&gt;&lt;strong&gt;release:&lt;/strong&gt; &lt;a href= https://github.com/simonw/ijson-pyodide/releases/tag/3.6.0.post1 &gt;ijson-pyodide 3.6.0.post1&lt;/a&gt;&lt;/p&gt; &lt;p&gt;see alse &lt;a href= https://simonwillison.net/2026/dec/17/re2-pyodide/ &gt;re2-pyodide&lt;/a&gt; the other day - the &lt;a href= https://github.com/icrar/ijson &gt;ijson&lt;/a&gt;… simon willison open source">
-<div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=simonwillison.net&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">Simon Willison</span><span class="cat">Open Source</span><span class="time">5d ago</span></div>
-<h3><a href="https://simonwillison.net/2026/Dec/18/ijson-pyodide/" target="_blank" rel="noopener">ijson-pyodide 3.6.0.post1</a></h3>
-<p>&lt;p&gt;&lt;strong&gt;Release:&lt;/strong&gt; &lt;a href= https://github.com/simonw/ijson-pyodide/releases/tag/3.6.0.post1 &gt;ijson-pyodide 3.6.0.post1&lt;/a&gt;&lt;/p&gt; &lt;p&gt;See alse &lt;a href= https://simonwillison.net/2026/Dec/17/re2-pyodide/ &gt;re2-pyodide&lt;/a&gt; the other day - the &lt;a href= https://github.com/ICRAR/ijson &gt;ijson&lt;/a&gt;…</p>
-<div class="foot">1 min read</div>
-</article>
-<article class="card" data-topic="Open Source" data-source="Simon Willison" data-search="datasette-unsafe-root-for-all 0.1a0 &lt;p&gt;&lt;strong&gt;release:&lt;/strong&gt; &lt;a href= https://github.com/datasette/datasette-unsafe-root-for-all/releases/tag/0.1a0 &gt;datasette-unsafe-root-for-all 0.1a0&lt;/a&gt;&lt;/p&gt; &lt;p&gt;a really simple datasette plugin - here&#39;s the full implementation:&lt;/p&gt; &lt;pre&gt;&lt;span class= pl-k &gt;from&lt;/span&gt; &lt;span class= pl-s1… simon willison open source">
-<div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=simonwillison.net&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">Simon Willison</span><span class="cat">Open Source</span><span class="time">5d ago</span></div>
-<h3><a href="https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/" target="_blank" rel="noopener">datasette-unsafe-root-for-all 0.1a0</a></h3>
-<p>&lt;p&gt;&lt;strong&gt;Release:&lt;/strong&gt; &lt;a href= https://github.com/datasette/datasette-unsafe-root-for-all/releases/tag/0.1a0 &gt;datasette-unsafe-root-for-all 0.1a0&lt;/a&gt;&lt;/p&gt; &lt;p&gt;A really simple Datasette plugin - here&#39;s the full implementation:&lt;/p&gt; &lt;pre&gt;&lt;span class= pl-k &gt;from&lt;/span&gt; &lt;span class= pl-s1…</p>
-<div class="foot">1 min read</div>
-</article>
-<article class="card" data-topic="Open Source" data-source="Simon Willison" data-search="uk mountains in the grand canyon &lt;p&gt;&lt;strong&gt;tool:&lt;/strong&gt; &lt;a href= https://tools.simonwillison.net/fits-in-grand-canyon &gt;uk mountains in the grand canyon&lt;/a&gt;&lt;/p&gt; &lt;p&gt;when i visited the grand canyon in arizona a few years ago and looked down into the south rim one of my first thoughts was to ponder if the &lt;a href=… simon willison open source">
-<div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=simonwillison.net&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">Simon Willison</span><span class="cat">Open Source</span><span class="time">5d ago</span></div>
-<h3><a href="https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/" target="_blank" rel="noopener">UK mountains in the Grand Canyon</a></h3>
-<p>&lt;p&gt;&lt;strong&gt;Tool:&lt;/strong&gt; &lt;a href= https://tools.simonwillison.net/fits-in-grand-canyon &gt;UK mountains in the Grand Canyon&lt;/a&gt;&lt;/p&gt; &lt;p&gt;When I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the &lt;a href=…</p>
-<div class="foot">1 min read</div>
-</article>
-<article class="card" data-topic="Open Source" data-source="Simon Willison" data-search="datasette-enrichments-re2 0.2a0 &lt;p&gt;&lt;strong&gt;release:&lt;/strong&gt; &lt;a href= https://github.com/datasette/datasette-enrichments-re2/releases/tag/0.2a0 &gt;datasette-enrichments-re2 0.2a0&lt;/a&gt;&lt;/p&gt; &lt;p&gt;enrichment plugin for running regular expression transformations against data stored in sqlite, using google&#39;s &lt;a href= &gt;re2&lt;/a&gt; library.&lt;/p&gt;… simon willison open source">
-<div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=simonwillison.net&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">Simon Willison</span><span class="cat">Open Source</span><span class="time">6d ago</span></div>
-<h3><a href="https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/" target="_blank" rel="noopener">datasette-enrichments-re2 0.2a0</a></h3>
-<p>&lt;p&gt;&lt;strong&gt;Release:&lt;/strong&gt; &lt;a href= https://github.com/datasette/datasette-enrichments-re2/releases/tag/0.2a0 &gt;datasette-enrichments-re2 0.2a0&lt;/a&gt;&lt;/p&gt; &lt;p&gt;Enrichment plugin for running regular expression transformations against data stored in SQLite, using Google&#39;s &lt;a href= &gt;re2&lt;/a&gt; library.&lt;/p&gt;…</p>
-<div class="foot">1 min read</div>
-</article>
-<article class="card" data-topic="Open Source" data-source="Simon Willison" data-search="re2-pyodide v1.1.20261208 &lt;p&gt;&lt;strong&gt;release:&lt;/strong&gt; &lt;a href= https://github.com/simonw/re2-pyodide/releases/tag/v1.1.20261208 &gt;re2-pyodide v1.1.20261208&lt;/a&gt;&lt;/p&gt; &lt;p&gt;google&#39;s &lt;a href= https://github.com/google/re2 &gt;re2&lt;/a&gt; library provides a fast and safe regular expression implementation, designed to handle regular… simon willison open source">
-<div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=simonwillison.net&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">Simon Willison</span><span class="cat">Open Source</span><span class="time">6d ago</span></div>
-<h3><a href="https://simonwillison.net/2026/Dec/17/re2-pyodide/" target="_blank" rel="noopener">re2-pyodide v1.1.20261208</a></h3>
-<p>&lt;p&gt;&lt;strong&gt;Release:&lt;/strong&gt; &lt;a href= https://github.com/simonw/re2-pyodide/releases/tag/v1.1.20261208 &gt;re2-pyodide v1.1.20261208&lt;/a&gt;&lt;/p&gt; &lt;p&gt;Google&#39;s &lt;a href= https://github.com/google/re2 &gt;re2&lt;/a&gt; library provides a fast and safe regular expression implementation, designed to handle regular…</p>
-<div class="foot">1 min read</div>
-</article>
-<article class="card" data-topic="Models &amp; Labs" data-source="Latent Space" data-search="ainews nano banana 3: editability is all you need december 8, 2026 — google&#39;s sota image gen model gets its annual refresh and creeps ever closer to replacing photoshop latent space models &amp; labs">
-<div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=latent.space&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">Latent Space</span><span class="cat">Models &amp; Labs</span><span class="time">14d ago</span></div>
-<h3><a href="https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/" target="_blank" rel="noopener">AINews Nano Banana 3: Editability is All You Need</a></h3>
-<p>December 8, 2026 — Google&#39;s SOTA Image gen model gets its annual refresh and creeps ever closer to replacing Photoshop</p>
-<div class="foot">1 min read</div>
-</article>
-<article class="card" data-topic="Open Source" data-source="Simon Willison" data-search="quoting maciej cegłowski &lt;blockquote cite= https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm &gt;&lt;p&gt;there was a sharp divide between participants who used ai coding assistants in their work, and those who had only interacted with them in text. anyone who wrote code or massaged data with ai help was completely… simon willison open source">
-<div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=simonwillison.net&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">Simon Willison</span><span class="cat">Open Source</span><span class="time">3d ago</span></div>
-<h3><a href="https://simonwillison.net/2026/Dec/19/maciej-ceglowski/" target="_blank" rel="noopener">Quoting Maciej Cegłowski</a></h3>
-<p>&lt;blockquote cite= https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm &gt;&lt;p&gt;There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely…</p>
-<div class="foot">1 min read</div>
-</article>
-<article class="card" data-topic="Research" data-source="Google Research" data-search="building planetary resilience against disease outbreaks earth ai google research research">
-<div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=research.google&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">Google Research</span><span class="cat">Research</span><span class="time">6d ago</span></div>
-<h3><a href="https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/" target="_blank" rel="noopener">Building planetary resilience against disease outbreaks</a></h3>
-<p>Earth AI</p>
-<div class="foot">1 min read</div>
-</article>
-<article class="card" data-topic="Models &amp; Labs" data-source="AWS ML Blog" data-search="author dogwood policies in your coding agent for amazon bedrock agentcore the writing-agentcore-policy skill turns natural language policy rules into validated dogwood policies for amazon bedrock agentcore, right inside your coding agent. this post shows how the skill translates a bank&#39;s policy document, which authoring decisions it makes, and how the wording of a rule… aws ml blog models &amp; labs">
-<div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=aws.amazon.com&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">AWS ML Blog</span><span class="cat">Models &amp; Labs</span><span class="badge">NEW</span><span class="time">22h ago</span></div>
-<h3><a href="https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/" target="_blank" rel="noopener">Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore</a></h3>
-<p>The writing-agentcore-policy skill turns natural language policy rules into validated Dogwood policies for Amazon Bedrock AgentCore, right inside your coding agent. This post shows how the skill translates a bank&#39;s policy document, which authoring decisions it makes, and how the wording of a rule…</p>
-<div class="foot">1 min read</div>
-</article>
-<article class="card" data-topic="Open Source" data-source="Simon Willison" data-search="using opentelemetry traces in datasette to fix slow sql (datasette advent day 22) &lt;p&gt;&lt;strong&gt;&lt;a href= https://datasette.io/videos/day-22-opentelemetry-traces &gt;using opentelemetry traces in datasette to fix slow sql (datasette advent day 22)&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt; alex garcia added &lt;a href= https://docs.datasette.io/en/latest/internals.html#opentelemetry &gt;opentelemetry support to… simon willison open source">
-<div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=simonwillison.net&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">Simon Willison</span><span class="cat">Open Source</span><span class="badge">NEW</span><span class="time">20h ago</span></div>
-<h3><a href="https://simonwillison.net/2026/Dec/22/opentelemetry-traces/" target="_blank" rel="noopener">Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)</a></h3>
-<p>&lt;p&gt;&lt;strong&gt;&lt;a href= https://datasette.io/videos/day-22-opentelemetry-traces &gt;Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt; Alex Garcia added &lt;a href= https://docs.datasette.io/en/latest/internals.html#opentelemetry &gt;OpenTelemetry support to…</p>
-<div class="foot">1 min read</div>
-</article>
-<article class="card" data-topic="Research" data-source="Google Research" data-search="embedding-free topic discovery in google shopping machine intelligence google research research">
-<div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=research.google&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">Google Research</span><span class="cat">Research</span><span class="time">1d ago</span></div>
-<h3><a href="https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/" target="_blank" rel="noopener">Embedding-free topic discovery in Google Shopping</a></h3>
-<p>Machine Intelligence</p>
-<div class="foot">1 min read</div>
-</article>
-<article class="card" data-topic="Open Source" data-source="Simon Willison" data-search="datasette files (datasette advent day 21) &lt;p&gt;&lt;strong&gt;&lt;a href= https://datasette.io/videos/day-21-datasette-files &gt;datasette files (datasette advent day 21)&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt; &lt;a href= https://github.com/datasette/datasette-files &gt;datasette-files&lt;/a&gt; is a plugin that adds file storage and management to datasette.&lt;/p&gt; &lt;p&gt;file content is stored… simon willison open source">
-<div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=simonwillison.net&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">Simon Willison</span><span class="cat">Open Source</span><span class="time">1d ago</span></div>
-<h3><a href="https://simonwillison.net/2026/Dec/21/datasette-files/" target="_blank" rel="noopener">Datasette Files (Datasette Advent Day 21)</a></h3>
-<p>&lt;p&gt;&lt;strong&gt;&lt;a href= https://datasette.io/videos/day-21-datasette-files &gt;Datasette Files (Datasette Advent Day 21)&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt; &lt;a href= https://github.com/datasette/datasette-files &gt;datasette-files&lt;/a&gt; is a plugin that adds file storage and management to Datasette.&lt;/p&gt; &lt;p&gt;File content is stored…</p>
-<div class="foot">1 min read</div>
-</article>
-<article class="card" data-topic="Open Source" data-source="Hugging Face" data-search="up to 4.5x faster lfm3 on laptops and phones with dflash2 drafters  hugging face open source">
-<div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=huggingface.co&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">Hugging Face</span><span class="cat">Open Source</span><span class="time">2d ago</span></div>
-<h3><a href="https://huggingface.co/blog/LiquidAI/lfm3-dflash2" target="_blank" rel="noopener">Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters</a></h3>
+<article class="card" data-topic="Research" data-source="arXiv cs.AI" data-search="three-arm evaluation of the cliniatlas agentic harness on the full 525-case healthbench professional benchmark arxiv:2612.35713v1 announce type: new abstract: structured clinical harnesses are a promising way to improve large language model reliability in medicine, as standalone completions frequently omit safety boundaries, accept flawed premises, or lack verifiable citations. we evaluated the nested… arxiv cs.ai research">
+<div class="meta"><span class="src"><img src="https://www.google.com/s2/favicons?domain=arxiv.org&sz=64" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'">arXiv cs.AI</span><span class="cat">Research</span><span class="badge">NEW</span><span class="time">15h ago</span></div>
+<h3><a href="https://arxiv.org/abs/2612.35713" target="_blank" rel="noopener">Three-Arm Evaluation of the CliniAtlas Agentic Harness on the Full 525-Case HealthBench Professional Benchmark</a></h3>
+<p>arXiv:2612.35713v1 Announce Type: new Abstract: Structured clinical harnesses are a promising way to improve large language model reliability in medicine, as standalone completions frequently omit safety boundaries, accept flawed premises, or lack verifiable citations. We evaluated the nested…</p>
 <div class="foot">1 min read</div>
 </article>
 </div>
