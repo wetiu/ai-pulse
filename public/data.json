@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-24T06:00:23.627Z",
-  "count": 329,
-  "focusCount": 198,
+  "generatedAt": "2026-12-24T13:50:23.393Z",
+  "count": 330,
+  "focusCount": 199,
   "topics": [
     "Game Dev",
     "Web Dev",
@@ -322,34 +322,6 @@
       "isFocus": true
     },
     {
-      "title": "Anthropic says AI agents now handle roughly half of its AI research work",
-      "url": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/",
-      "summary": "New internal data from Anthropic shows that AI agents now handle roughly half of its research work. Code output per person has jumped 150-fold. According to the Financial Times, the lab expects recursive self-improvement as early as next summer and is slowing down its next major training run as a…",
-      "source": "The Decoder",
-      "feedTopic": "AI Business",
-      "weight": 2,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-22T19:28:55.000Z",
-      "topic": "AI Business",
-      "importance": 11.5,
-      "isFocus": true
-    },
-    {
-      "title": "Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models",
-      "url": "https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/",
-      "summary": "Mistral AI released Mistral 5 Flash (422B total, 24B active) and Mistral 5 Nano (95B total, 6.7B active), open-weight MoE previews with 1M-token context, co-pretrained with NVIDIA. The post Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models appeared first on MarkTechPost .",
-      "source": "MarkTechPost",
-      "feedTopic": "Research",
-      "weight": 1.5,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-18T08:24:50.000Z",
-      "topic": "Models & Labs",
-      "importance": 11.5,
-      "isFocus": false
-    },
-    {
       "title": "Chrome DevTools' first year in the agentic era: How it all fits together",
       "url": "https://developer.chrome.com/blog/chrome-devtools-agentic-era-2026?hl=en",
       "summary": "See how Chrome DevTools for agents (MCP and CLI), agent context comments, and rebuilt AI assistance fit together in your workflow.",
@@ -460,6 +432,20 @@
       "topic": "Web Dev",
       "importance": 11.1,
       "isFocus": true
+    },
+    {
+      "title": "AINews Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+      "url": "https://latent.space/p/ainews-agent-oversight/",
+      "summary": "December 23, 2026 — How three labs supervise the agents helping build their next models.",
+      "source": "Latent Space",
+      "feedTopic": "Models & Labs",
+      "weight": 2,
+      "native": true,
+      "researchOnly": false,
+      "date": "2026-12-24T08:09:05.000Z",
+      "topic": "Models & Labs",
+      "importance": 11,
+      "isFocus": false
     },
     {
       "title": "Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model",
@@ -602,17 +588,17 @@
       "isFocus": true
     },
     {
-      "title": "Moonshot AI Targets High-Volume Business Workloads With Cheaper, Faster Kimi K3.2 Flash",
-      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/moonshot-ai-targets-high-volume-business-workloads-with-cheaper-faster-kimi-flash/",
-      "summary": "Moonshot AI launched its latest artificial intelligence model, Kimi K3.2 Flash, Tuesday (Dec. 22), saying in a post on social platform X that this is the company’s “first Flash model for everyday work, built for speed and cost efficiency.” Moonshot AI is rolling out Kimi K3.2 Flash across Kimi…",
-      "source": "PYMNTS AI",
+      "title": "Gemini Helium for cyber is Google's latest AI model for cyber defense",
+      "url": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
+      "summary": "Google's new AI model for cyber defense, Gemini Helium for cyber, is designed to coordinate multiple subagents in parallel. Google says it patched security vulnerabilities nearly as well as the larger Neon model on CWE-Bench v2 at half the cost. Access is limited to the Fairwind Program. The…",
+      "source": "The Decoder",
       "feedTopic": "AI Business",
-      "weight": 1.5,
+      "weight": 2,
       "native": true,
       "researchOnly": false,
-      "date": "2026-12-22T17:19:54.000Z",
+      "date": "2026-12-24T11:46:27.000Z",
       "topic": "AI Business",
-      "importance": 10.7,
+      "importance": 10.6,
       "isFocus": true
     },
     {
@@ -625,20 +611,6 @@
       "native": true,
       "researchOnly": false,
       "date": "2026-12-23T20:23:10.000Z",
-      "topic": "AI Business",
-      "importance": 10.6,
-      "isFocus": true
-    },
-    {
-      "title": "Anthropic filters out select training data that could turn Claude against the company",
-      "url": "https://the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company/",
-      "summary": "Anthropic says in its own system card that it filters out training data that could turn Claude against Anthropic. That includes criticism of the company's stance on model welfare. Anthropic researcher Samuel Marks says the filters are meant to catch only AI-generated attempts to manipulate future…",
-      "source": "The Decoder",
-      "feedTopic": "AI Business",
-      "weight": 2,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-22T14:47:18.000Z",
       "topic": "AI Business",
       "importance": 10.6,
       "isFocus": true
@@ -784,6 +756,20 @@
       "isFocus": true
     },
     {
+      "title": "Google Releases Gemini Helium: 1M Context at $1.50/$7.50",
+      "url": "https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/",
+      "summary": "Google DeepMind released Gemini Helium, a fast 1M-context model for coding and subagents. It scores 55 on the Artificial Analysis Index and keeps Hydrogen's $1.50/$7.50 pricing, but xhigh thinking is verbose. The post Google Releases Gemini Helium: 1M Context at $1.50/$7.50 appeared first on…",
+      "source": "MarkTechPost",
+      "feedTopic": "Research",
+      "weight": 1.5,
+      "native": true,
+      "researchOnly": false,
+      "date": "2026-12-24T06:45:15.000Z",
+      "topic": "Models & Labs",
+      "importance": 10.2,
+      "isFocus": false
+    },
+    {
       "title": "AINews Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
       "url": "https://latent.space/p/ainews-claude-conjectures/",
       "summary": "December 17, 2026 — Hundreds of research leads, four preliminary experimental results, and a glimpse of Anthropic’s unreleased Model 7.",
@@ -894,6 +880,20 @@
       "topic": "Game Dev",
       "importance": 9.9,
       "isFocus": true
+    },
+    {
+      "title": "OpenAI Releases GPT-6.2 Cyber: 82.7% on ExploitBench Plus",
+      "url": "https://www.marktechpost.com/2026/12/23/openai-gpt-6-2-cyber-release/",
+      "summary": "OpenAI released GPT-6.2 Cyber, a security model that finds exploits, patches binaries and tests its own fixes. It scores 82.7% on ExploitBench Plus, costs $40/$200 per million tokens and is limited to select Daybreak Red customers. The post OpenAI Releases GPT-6.2 Cyber: 82.7% on ExploitBench Plus…",
+      "source": "MarkTechPost",
+      "feedTopic": "Research",
+      "weight": 1.5,
+      "native": true,
+      "researchOnly": false,
+      "date": "2026-12-24T06:13:54.000Z",
+      "topic": "Models & Labs",
+      "importance": 9.8,
+      "isFocus": false
     },
     {
       "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
@@ -1008,6 +1008,20 @@
       "isFocus": true
     },
     {
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "summary": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 290 # Comments: 185",
+      "source": "HN (AI 100+)",
+      "feedTopic": "AI Business",
+      "weight": 1.5,
+      "native": true,
+      "researchOnly": false,
+      "date": "2026-12-24T11:33:09.000Z",
+      "topic": "AI Business",
+      "importance": 9.6,
+      "isFocus": true
+    },
+    {
       "title": "METR’s Anthropic report 📝, Mistral Discovery 🔬, Devin on iPhone 📱, agent oversight gaps 🔐",
       "url": "https://tldr.tech/ai/2026-12-23",
       "summary": "",
@@ -1066,7 +1080,7 @@
     {
       "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
       "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
-      "summary": "Article URL: https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/ Comments URL: https://news.ycombinator.com/item?id=50984133 Points: 193 # Comments: 137",
+      "summary": "Article URL: https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/ Comments URL: https://news.ycombinator.com/item?id=50984133 Points: 194 # Comments: 137",
       "source": "HN (AI 100+)",
       "feedTopic": "AI Business",
       "weight": 1.5,
@@ -1080,7 +1094,7 @@
     {
       "title": "Anthropic to block Claude from being used to pretrain new AI models",
       "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-      "summary": "Article URL: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html Comments URL: https://news.ycombinator.com/item?id=50984048 Points: 569 # Comments: 136",
+      "summary": "Article URL: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html Comments URL: https://news.ycombinator.com/item?id=50984048 Points: 569 # Comments: 137",
       "source": "HN (AI 100+)",
       "feedTopic": "AI Business",
       "weight": 1.5,
@@ -1131,6 +1145,48 @@
       "date": "2026-12-17T23:34:10.000Z",
       "topic": "Web Dev",
       "importance": 9.5,
+      "isFocus": true
+    },
+    {
+      "title": "Anthropic requires Claude grant applicants to waive claims over similar independent research",
+      "url": "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/",
+      "summary": "Anthropic's Exploration Grant Program requires applicants to waive any claim arising from similarities with research the company pursues independently. Nothing in the terms obliges Anthropic to hold back from independent work in any field. The provisions feed into a broader debate over trust that…",
+      "source": "The Decoder",
+      "feedTopic": "AI Business",
+      "weight": 2,
+      "native": true,
+      "researchOnly": false,
+      "date": "2026-12-24T11:23:16.000Z",
+      "topic": "AI Business",
+      "importance": 9.4,
+      "isFocus": true
+    },
+    {
+      "title": "OpenAI is pushing for a federal agency to oversee the world's most powerful AI",
+      "url": "https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/",
+      "summary": "OpenAI CEO Sam Altman is calling for a federal agency to oversee powerful AI systems and require companies to demonstrate that their models are safe. The agency would regulate only the handful of companies whose models could cause catastrophic harm. In the long run, Altman also wants limits on how…",
+      "source": "The Decoder",
+      "feedTopic": "AI Business",
+      "weight": 2,
+      "native": true,
+      "researchOnly": false,
+      "date": "2026-12-24T09:55:58.000Z",
+      "topic": "AI Business",
+      "importance": 9.4,
+      "isFocus": true
+    },
+    {
+      "title": "ChatGPT and Codex now turn text prompts into layered stereo audio tracks",
+      "url": "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/",
+      "summary": "ChatGPT and Codex can now generate stereo audio tracks for videos, games, and animations, complete with sound effects, ambient sounds, instrumental music, and synthetic speech. Users can control timing and volume right in the prompt. Songs, singing, and voice cloning are still off-limits. The…",
+      "source": "The Decoder",
+      "feedTopic": "AI Business",
+      "weight": 2,
+      "native": true,
+      "researchOnly": false,
+      "date": "2026-12-24T08:50:06.000Z",
+      "topic": "AI Business",
+      "importance": 9.4,
       "isFocus": true
     },
     {
@@ -1257,6 +1313,20 @@
       "date": "2026-12-15T00:00:00.000Z",
       "topic": "App Dev",
       "importance": 9.4,
+      "isFocus": true
+    },
+    {
+      "title": "Merchants Welcome AI Agents but Want Control Over the Customer Relationship",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/merchants-welcome-ai-agents-want-control-over-customer-relationship/",
+      "summary": "Artificial intelligence agents could become valuable partners for retailers looking to strengthen customer loyalty, encourage repeat purchases and make shopping more personal. But merchants are drawing firm boundaries around how much control they’re willing to surrender as AI takes on a larger role…",
+      "source": "PYMNTS AI",
+      "feedTopic": "AI Business",
+      "weight": 1.5,
+      "native": true,
+      "researchOnly": false,
+      "date": "2026-12-24T09:00:28.000Z",
+      "topic": "AI Business",
+      "importance": 9.3,
       "isFocus": true
     },
     {
@@ -1496,6 +1566,20 @@
       "topic": "Models & Labs",
       "importance": 8.8,
       "isFocus": false
+    },
+    {
+      "title": "Mathematicians call for boycott of Anthropic researcher over millions spent on supposedly historic proofs they dismiss as Leanslop",
+      "url": "https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/",
+      "summary": "Mathematicians are calling for a boycott of Anthropic researcher Levent Alpöge in an open letter with 547 signatures. They accuse him of submitting 14.58 million lines of deliberately obfuscated Lean code for what he claims are landmark proofs of the abc conjecture, the extended Riemann hypothesis,…",
+      "source": "The Decoder",
+      "feedTopic": "AI Business",
+      "weight": 2,
+      "native": true,
+      "researchOnly": false,
+      "date": "2026-12-24T09:45:30.000Z",
+      "topic": "AI Business",
+      "importance": 8.7,
+      "isFocus": true
     },
     {
       "title": "These 5 Charts Show How AI Dominated Venture Funding And Exits In 2026",
@@ -1878,7 +1962,7 @@
     {
       "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
       "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-      "summary": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 146 # Comments: 75",
+      "summary": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 191 # Comments: 90",
       "source": "HN (AI 100+)",
       "feedTopic": "AI Business",
       "weight": 1.5,
@@ -1920,7 +2004,7 @@
     {
       "title": "Mistral Discovery: Frontier AI in the hands of scientists",
       "url": "https://mistral.ai/news/mistral-discovery/",
-      "summary": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 1566 # Comments: 328",
+      "summary": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 1578 # Comments: 330",
       "source": "HN (AI 100+)",
       "feedTopic": "AI Business",
       "weight": 1.5,
@@ -1934,7 +2018,7 @@
     {
       "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
       "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
-      "summary": "Article URL: https://danclark.org/blog/anthropic-verified-ai-guardrails Comments URL: https://news.ycombinator.com/item?id=50983657 Points: 606 # Comments: 222",
+      "summary": "Article URL: https://danclark.org/blog/anthropic-verified-ai-guardrails Comments URL: https://news.ycombinator.com/item?id=50983657 Points: 606 # Comments: 223",
       "source": "HN (AI 100+)",
       "feedTopic": "AI Business",
       "weight": 1.5,
@@ -1985,20 +2069,6 @@
       "date": "2026-12-11T00:00:00.000Z",
       "topic": "AI Business",
       "importance": 8.4,
-      "isFocus": true
-    },
-    {
-      "title": "How a Stanford researcher used the word may to expose a flaw in AI-generated hypotheses",
-      "url": "https://the-decoder.com/how-a-stanford-researcher-used-the-word-may-to-expose-a-flaw-in-ai-generated-hypotheses/",
-      "summary": "A Stanford researcher used Lean 4 to formally verify his interpretation of Anthropic's first Claude Conjecture without running a single lab experiment. The trick was how Tuomo Kiiskinen defined the word may. Under his definition of epistemic possibility, he could verify the claim through…",
-      "source": "The Decoder",
-      "feedTopic": "AI Business",
-      "weight": 2,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-23T08:35:56.000Z",
-      "topic": "AI Business",
-      "importance": 8.3,
       "isFocus": true
     },
     {
@@ -2408,31 +2478,17 @@
       "isFocus": true
     },
     {
-      "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
-      "url": "https://latent.space/p/decision-models-security/",
-      "summary": "We ran tests on Gemini, Jev and Clef to see which decision model best blocks hijacked tool calls without getting in the way of legit ones.",
-      "source": "Latent Space",
-      "feedTopic": "Models & Labs",
-      "weight": 2,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-10T14:00:00.000Z",
-      "topic": "Models & Labs",
-      "importance": 8.2,
-      "isFocus": false
-    },
-    {
-      "title": "Mathematicians challenge OpenAI to show its receipts",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
-      "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - show your work, a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their…",
-      "source": "The Verge AI",
+      "title": "AI is giving people an extreme case of future shock",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than…",
+      "source": "MIT Tech Review",
       "feedTopic": "AI Business",
       "weight": 1.5,
       "native": true,
       "researchOnly": false,
-      "date": "2026-12-22T19:43:10.000Z",
+      "date": "2026-12-24T10:00:00.000Z",
       "topic": "AI Business",
-      "importance": 8.1,
+      "importance": 8,
       "isFocus": true
     },
     {
@@ -2534,20 +2590,6 @@
       "isFocus": false
     },
     {
-      "title": "Vibe hacking let GPT-6.2 Cyber crack a router's firmware with almost no human help",
-      "url": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/",
-      "summary": "OpenAI's new GPT-6.2 Cyber model can find and fix security flaws in compiled software and device firmware with little human guidance, sometimes without readable source code. It scored 82.7 percent on ExploitBench Plus, well ahead of Gemini Titanium and Mythos 5.2. For now, only select companies…",
-      "source": "The Decoder",
-      "feedTopic": "AI Business",
-      "weight": 2,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-22T19:11:10.000Z",
-      "topic": "AI Business",
-      "importance": 7.8,
-      "isFocus": true
-    },
-    {
       "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
       "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
       "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
@@ -2644,6 +2686,20 @@
       "topic": "Models & Labs",
       "importance": 7.7,
       "isFocus": false
+    },
+    {
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "summary": "OpenAI says it is once again testing its experimental EIM-1 model under more restrictive conditions. The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a daughter. OpenAI…",
+      "source": "The Verge AI",
+      "feedTopic": "AI Business",
+      "weight": 1.5,
+      "native": true,
+      "researchOnly": false,
+      "date": "2026-12-24T10:50:37.000Z",
+      "topic": "AI Business",
+      "importance": 7.6,
+      "isFocus": true
     },
     {
       "title": "Friend Turns AI Companion Into $999-per Month Assistant",
@@ -2800,34 +2856,6 @@
       "isFocus": true
     },
     {
-      "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
-      "url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
-      "summary": "The Atlas 950 is China’s best attempt to catch up in the AI arms race, and Huawei has developed a custom AI model to help companies use it.",
-      "source": "WIRED AI",
-      "feedTopic": "AI Business",
-      "weight": 1.5,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-21T10:45:00.000Z",
-      "topic": "AI Business",
-      "importance": 7.6,
-      "isFocus": true
-    },
-    {
-      "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
-      "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
-      "summary": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
-      "source": "WIRED AI",
-      "feedTopic": "AI Business",
-      "weight": 1.5,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-20T10:30:00.000Z",
-      "topic": "AI Business",
-      "importance": 7.6,
-      "isFocus": true
-    },
-    {
       "title": "Lawmakers press Howard Lutnick on failures to prevent Nvidia chip smuggling, calling for his resignation",
       "url": "https://siliconangle.com/2026/12/17/lawmakers-press-howard-lutnick-over-failures-to-prevent-nvidia-chip-smuggling-calling-for-his-resignation/",
       "summary": "U.S. Commerce Secretary Howard Lutnick today exchanged fire with lawmakers on Capitol Hill over his department’s handling of the Nvidia Corp. chip-smuggling scandal, facing accusations that officials failed to act on evidence that advanced American artificial intelligence chips were being diverted…",
@@ -2854,20 +2882,6 @@
       "topic": "App Dev",
       "importance": 7.6,
       "isFocus": true
-    },
-    {
-      "title": "Reconstructing molecular structures with AI",
-      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
-      "source": "OpenAI",
-      "feedTopic": "Models & Labs",
-      "weight": 3,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-10T08:00:00.000Z",
-      "topic": "Models & Labs",
-      "importance": 7.6,
-      "isFocus": false
     },
     {
       "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
@@ -2968,6 +2982,20 @@
       "isFocus": false
     },
     {
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that we're benefitting from their content without sharing the benefits($$). A…",
+      "source": "The Verge AI",
+      "feedTopic": "AI Business",
+      "weight": 1.5,
+      "native": true,
+      "researchOnly": false,
+      "date": "2026-12-24T13:08:03.000Z",
+      "topic": "AI Business",
+      "importance": 7.2,
+      "isFocus": true
+    },
+    {
       "title": "6 things to consider before building a website with AI",
       "url": "https://www.creativebloq.com/features/6-things-to-consider-before-building-a-website-with-ai",
       "summary": "Avoid these common mistakes to make sure using an AI web builder doesn't backfire.",
@@ -2984,7 +3012,7 @@
     {
       "title": "Show HN: Tracking HN sentiment on AI labs and their models",
       "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-      "summary": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 394 # Comments: 182",
+      "summary": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 459 # Comments: 214",
       "source": "HN (AI 100+)",
       "feedTopic": "AI Business",
       "weight": 1.5,
@@ -3012,7 +3040,7 @@
     {
       "title": "The great AI freakout is coming",
       "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
-      "summary": "Article URL: https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/ Comments URL: https://news.ycombinator.com/item?id=51022760 Points: 192 # Comments: 322",
+      "summary": "Article URL: https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/ Comments URL: https://news.ycombinator.com/item?id=51022760 Points: 200 # Comments: 332",
       "source": "HN (AI 100+)",
       "feedTopic": "AI Business",
       "weight": 1.5,
@@ -3082,7 +3110,7 @@
     {
       "title": "AI is worse for the climate than previously known",
       "url": "https://skepticalscience.com/ai-worse-for-climate.html",
-      "summary": "Article URL: https://skepticalscience.com/ai-worse-for-climate.html Comments URL: https://news.ycombinator.com/item?id=51013474 Points: 246 # Comments: 163",
+      "summary": "Article URL: https://skepticalscience.com/ai-worse-for-climate.html Comments URL: https://news.ycombinator.com/item?id=51013474 Points: 247 # Comments: 164",
       "source": "HN (AI 100+)",
       "feedTopic": "AI Business",
       "weight": 1.5,
@@ -3096,27 +3124,13 @@
     {
       "title": "I do not consent to be governed by AI corporations",
       "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
-      "summary": "Article URL: https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/ Comments URL: https://news.ycombinator.com/item?id=51011848 Points: 498 # Comments: 259",
+      "summary": "Article URL: https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/ Comments URL: https://news.ycombinator.com/item?id=51011848 Points: 504 # Comments: 260",
       "source": "HN (AI 100+)",
       "feedTopic": "AI Business",
       "weight": 1.5,
       "native": true,
       "researchOnly": false,
       "date": "2026-12-22T19:28:08.000Z",
-      "topic": "AI Business",
-      "importance": 7.2,
-      "isFocus": true
-    },
-    {
-      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
-      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-      "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and…",
-      "source": "The Verge AI",
-      "feedTopic": "AI Business",
-      "weight": 1.5,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-22T13:27:18.000Z",
       "topic": "AI Business",
       "importance": 7.2,
       "isFocus": true
@@ -3318,18 +3332,18 @@
       "isFocus": false
     },
     {
-      "title": "European banks are getting hit with twice as many cyber incidents in 2026, ECB reports",
-      "url": "https://the-decoder.com/european-banks-are-getting-hit-with-twice-as-many-cyber-incidents-in-2026-ecb-reports/",
-      "summary": "ECB banking supervisor Anneli Tuominen wants a dedicated EU agency to tackle systemic cyberattacks, but her proposal has drawn little support so far. Banks reported twice as many cyber incidents in 2026, bringing the total to 90. The increase has been particularly sharp since April. The article…",
-      "source": "The Decoder",
-      "feedTopic": "AI Business",
-      "weight": 2,
+      "title": "How teams across MIXI build software with Codex",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+      "source": "OpenAI",
+      "feedTopic": "Models & Labs",
+      "weight": 3,
       "native": true,
       "researchOnly": false,
-      "date": "2026-12-22T19:33:21.000Z",
-      "topic": "AI Business",
-      "importance": 7,
-      "isFocus": true
+      "date": "2026-12-14T00:00:00.000Z",
+      "topic": "Models & Labs",
+      "importance": 7.2,
+      "isFocus": false
     },
     {
       "title": "This $99 phone has a vibe-codable OS",
@@ -3341,20 +3355,6 @@
       "native": true,
       "researchOnly": false,
       "date": "2026-12-23T10:39:56.000Z",
-      "topic": "AI Business",
-      "importance": 6.9,
-      "isFocus": true
-    },
-    {
-      "title": "Meta Muses can now talk to each other",
-      "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
-      "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange…",
-      "source": "The Verge AI",
-      "feedTopic": "AI Business",
-      "weight": 1.5,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-22T10:41:22.000Z",
       "topic": "AI Business",
       "importance": 6.9,
       "isFocus": true
@@ -3584,20 +3584,6 @@
       "isFocus": true
     },
     {
-      "title": "We might be easier to clone than we think",
-      "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in…",
-      "source": "MIT Tech Review",
-      "feedTopic": "AI Business",
-      "weight": 1.5,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-14T18:07:49.000Z",
-      "topic": "AI Business",
-      "importance": 6.5,
-      "isFocus": true
-    },
-    {
       "title": "Agentic Sentinel: A Digital Immunity Framework for Detecting and Correcting Intent Drift in LLM Agents",
       "url": "https://arxiv.org/abs/2612.38804",
       "summary": "arXiv:2612.38804v1 Announce Type: new Abstract: An agent powered by a large language model (LLM) can stay within its permissions and still pursue the wrong objective. Tool rules determine what the agent may do; the users goal determines which actions belong in the task. We call a departure from…",
@@ -3682,20 +3668,6 @@
       "isFocus": false
     },
     {
-      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
-      "summary": "",
-      "source": "Hugging Face",
-      "feedTopic": "Open Source",
-      "weight": 2,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-10T09:18:08.000Z",
-      "topic": "Open Source",
-      "importance": 6.4,
-      "isFocus": false
-    },
-    {
       "title": "Quoting Artificial Analysis",
       "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
       "summary": "<blockquote cite= https://twitter.com/artificialanlys/status/2135099265554997386 ><p>Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2</p> <p>Claude Opus…",
@@ -3736,6 +3708,48 @@
       "topic": "Open Source",
       "importance": 6.1,
       "isFocus": false
+    },
+    {
+      "title": "The night sky is not your server farm",
+      "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+      "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do,…",
+      "source": "The Verge AI",
+      "feedTopic": "AI Business",
+      "weight": 1.5,
+      "native": true,
+      "researchOnly": false,
+      "date": "2026-12-24T12:00:00.000Z",
+      "topic": "AI Business",
+      "importance": 6,
+      "isFocus": true
+    },
+    {
+      "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
+      "summary": "A previously skeptical public is now enamored with AI-generated memes and videos online. What does this mean for the culture at large?",
+      "source": "WIRED AI",
+      "feedTopic": "AI Business",
+      "weight": 1.5,
+      "native": true,
+      "researchOnly": false,
+      "date": "2026-12-24T11:00:00.000Z",
+      "topic": "AI Business",
+      "importance": 6,
+      "isFocus": true
+    },
+    {
+      "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
+      "summary": "This year saw the rise of papal parties, where people gather for live readings of Pope Leo XIV’s encyclical on the perils of AI. Tech bros, it seems, are yearning for something bigger.",
+      "source": "WIRED AI",
+      "feedTopic": "AI Business",
+      "weight": 1.5,
+      "native": true,
+      "researchOnly": false,
+      "date": "2026-12-24T11:00:00.000Z",
+      "topic": "AI Business",
+      "importance": 6,
+      "isFocus": true
     },
     {
       "title": "AdaMem: Adaptive Memory Selection and Ordering for LLM Agents via Reinforcement Learning",
@@ -4015,20 +4029,6 @@
       "date": "2026-12-10T13:59:25.000Z",
       "topic": "Models & Labs",
       "importance": 6,
-      "isFocus": false
-    },
-    {
-      "title": "Leaving Kilo Code? 5 AI Coding Agents Developers Are Switching To",
-      "url": "https://www.marktechpost.com/2026/12/18/leaving-kilo-code-5-ai-coding-agents-developers-are-switching-to/",
-      "summary": "Kilo Code's v7 rewrite left some users rolling back to v5. Here are 5 maintained alternatives, with verified licenses, prices and trade-offs. The post Leaving Kilo Code? 5 AI Coding Agents Developers Are Switching To appeared first on MarkTechPost .",
-      "source": "MarkTechPost",
-      "feedTopic": "Research",
-      "weight": 1.5,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-18T11:58:44.000Z",
-      "topic": "Research",
-      "importance": 5.9,
       "isFocus": false
     },
     {
@@ -4615,6 +4615,20 @@
       "native": true,
       "researchOnly": false,
       "date": "2026-12-22T22:45:37.000Z",
+      "topic": "Models & Labs",
+      "importance": 4.6,
+      "isFocus": false
+    },
+    {
+      "title": "Build agentic workflows for in-house legal teams with AWS Quick and Harvey",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey/",
+      "summary": "Learn how in-house legal teams can use the Harvey Legal AI connector in AWS Quick to get cited responses from Harvey Vaults and research knowledge sources, and combine them with business data. We walk through two agentic workflows, a cross-border tax memo and a clause review across agreements, then…",
+      "source": "AWS ML Blog",
+      "feedTopic": "Models & Labs",
+      "weight": 1.5,
+      "native": true,
+      "researchOnly": false,
+      "date": "2026-12-22T19:38:45.000Z",
       "topic": "Models & Labs",
       "importance": 4.6,
       "isFocus": false

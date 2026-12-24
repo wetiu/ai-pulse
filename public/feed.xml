@@ -5,7 +5,7 @@
   <link>https://wetiu.github.io/ai-pulse/</link>
   <atom:link href="https://wetiu.github.io/ai-pulse/feed.xml" rel="self" type="application/rss+xml" />
   <description>Important AI news for builders - game dev, web dev, app dev, art &amp; creative, and the AI business.</description>
-  <lastBuildDate>Thu, 24 Dec 2026 06:00:23 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 13:50:23 GMT</lastBuildDate>
   <item>
     <title>Micro1 acquires AI agent startup OpenHands for $100M+</title>
     <link>https://siliconangle.com/2026/12/21/micro1-acquires-ai-agent-startup-openhands-for-100m/</link>
@@ -183,22 +183,6 @@
     <description>&lt;img src= https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GoogleFlowAgent_BlogHero_FINAL_.max-600x600.format-webp.webp &gt;Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.</description>
   </item>
   <item>
-    <title>Anthropic says AI agents now handle roughly half of its AI research work</title>
-    <link>https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/</link>
-    <guid isPermaLink="true">https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/</guid>
-    <pubDate>Tue, 22 Dec 2026 19:28:55 GMT</pubDate>
-    <category>AI Business</category>
-    <description>New internal data from Anthropic shows that AI agents now handle roughly half of its research work. Code output per person has jumped 150-fold. According to the Financial Times, the lab expects recursive self-improvement as early as next summer and is slowing down its next major training run as a…</description>
-  </item>
-  <item>
-    <title>Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models</title>
-    <link>https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/</link>
-    <guid isPermaLink="true">https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/</guid>
-    <pubDate>Fri, 18 Dec 2026 08:24:50 GMT</pubDate>
-    <category>Models &amp; Labs</category>
-    <description>Mistral AI released Mistral 5 Flash (422B total, 24B active) and Mistral 5 Nano (95B total, 6.7B active), open-weight MoE previews with 1M-token context, co-pretrained with NVIDIA. The post Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models appeared first on MarkTechPost .</description>
-  </item>
-  <item>
     <title>Chrome DevTools&#39; first year in the agentic era: How it all fits together</title>
     <link>https://developer.chrome.com/blog/chrome-devtools-agentic-era-2026?hl=en</link>
     <guid isPermaLink="true">https://developer.chrome.com/blog/chrome-devtools-agentic-era-2026?hl=en</guid>
@@ -261,6 +245,14 @@
     <pubDate>Wed, 16 Dec 2026 21:00:00 GMT</pubDate>
     <category>Web Dev</category>
     <description>Agent Plugins 1.1 is now available, bringing portable hooks to agents. Plugin authors can package hooks alongside skills and MCP server configurations to run checks, supply context, and automate steps across compatible clients. Version 1.1 launches with support in ChatGPT and Codex , GitHub Copilot…</description>
+  </item>
+  <item>
+    <title>AINews Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines</title>
+    <link>https://latent.space/p/ainews-agent-oversight/</link>
+    <guid isPermaLink="true">https://latent.space/p/ainews-agent-oversight/</guid>
+    <pubDate>Thu, 24 Dec 2026 08:09:05 GMT</pubDate>
+    <category>Models &amp; Labs</category>
+    <description>December 23, 2026 — How three labs supervise the agents helping build their next models.</description>
   </item>
   <item>
     <title>Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model</title>
@@ -343,12 +335,12 @@
     <description>Arrow 2.5 and Arrow 2.5 Telos from QuiverAI are now available on AI Gateway. Both are preview models that generate, edit, vectorize, and animate SVGs from text, images, or existing SVG code. Arrow 2.5 is free through Friday, December 18, 2026. Both models have a 131K-token context window and…</description>
   </item>
   <item>
-    <title>Moonshot AI Targets High-Volume Business Workloads With Cheaper, Faster Kimi K3.2 Flash</title>
-    <link>https://www.pymnts.com/news/artificial-intelligence/2026/moonshot-ai-targets-high-volume-business-workloads-with-cheaper-faster-kimi-flash/</link>
-    <guid isPermaLink="true">https://www.pymnts.com/news/artificial-intelligence/2026/moonshot-ai-targets-high-volume-business-workloads-with-cheaper-faster-kimi-flash/</guid>
-    <pubDate>Tue, 22 Dec 2026 17:19:54 GMT</pubDate>
+    <title>Gemini Helium for cyber is Google&#39;s latest AI model for cyber defense</title>
+    <link>https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/</link>
+    <guid isPermaLink="true">https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/</guid>
+    <pubDate>Thu, 24 Dec 2026 11:46:27 GMT</pubDate>
     <category>AI Business</category>
-    <description>Moonshot AI launched its latest artificial intelligence model, Kimi K3.2 Flash, Tuesday (Dec. 22), saying in a post on social platform X that this is the company’s “first Flash model for everyday work, built for speed and cost efficiency.” Moonshot AI is rolling out Kimi K3.2 Flash across Kimi…</description>
+    <description>Google&#39;s new AI model for cyber defense, Gemini Helium for cyber, is designed to coordinate multiple subagents in parallel. Google says it patched security vulnerabilities nearly as well as the larger Neon model on CWE-Bench v2 at half the cost. Access is limited to the Fairwind Program. The…</description>
   </item>
   <item>
     <title>Anthropic&#39;s shadow company of AI agents shows just how weird the future of work could get</title>
@@ -357,14 +349,6 @@
     <pubDate>Wed, 23 Dec 2026 20:23:10 GMT</pubDate>
     <category>AI Business</category>
     <description>No Anthropic employee has written their own code in months, says Samuel Marks, the company&#39;s head of scalable oversight. Instead, a vast fleet of agents handles most of the work. The agents exchange more messages among themselves each day than Reddit gets in comments, invent their own jargon, and…</description>
-  </item>
-  <item>
-    <title>Anthropic filters out select training data that could turn Claude against the company</title>
-    <link>https://the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company/</link>
-    <guid isPermaLink="true">https://the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company/</guid>
-    <pubDate>Tue, 22 Dec 2026 14:47:18 GMT</pubDate>
-    <category>AI Business</category>
-    <description>Anthropic says in its own system card that it filters out training data that could turn Claude against Anthropic. That includes criticism of the company&#39;s stance on model welfare. Anthropic researcher Samuel Marks says the filters are meant to catch only AI-generated attempts to manipulate future…</description>
   </item>
   <item>
     <title>OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence</title>
@@ -447,6 +431,14 @@
     <description>Pricing will remain the same for both models.</description>
   </item>
   <item>
+    <title>Google Releases Gemini Helium: 1M Context at $1.50/$7.50</title>
+    <link>https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/</link>
+    <guid isPermaLink="true">https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/</guid>
+    <pubDate>Thu, 24 Dec 2026 06:45:15 GMT</pubDate>
+    <category>Models &amp; Labs</category>
+    <description>Google DeepMind released Gemini Helium, a fast 1M-context model for coding and subagents. It scores 55 on the Artificial Analysis Index and keeps Hydrogen&#39;s $1.50/$7.50 pricing, but xhigh thinking is verbose. The post Google Releases Gemini Helium: 1M Context at $1.50/$7.50 appeared first on…</description>
+  </item>
+  <item>
     <title>AINews Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads</title>
     <link>https://latent.space/p/ainews-claude-conjectures/</link>
     <guid isPermaLink="true">https://latent.space/p/ainews-claude-conjectures/</guid>
@@ -509,6 +501,14 @@
     <pubDate>Thu, 10 Dec 2026 17:31:58 GMT</pubDate>
     <category>Game Dev</category>
     <description>&lt;img src= https://d3kjluh73b9h9o.cloudfront.net/optimized/4X/a/e/3/ae37f2d30084deded48e3ab36c5f95f188b8d7d5_2_1024x128.jpeg /&gt; Unreal Engine 5.9 brings more of your workflow into the editor. Automate tasks with expanded Python scripting, work with your preferred AI agent through Unreal Assistant…</description>
+  </item>
+  <item>
+    <title>OpenAI Releases GPT-6.2 Cyber: 82.7% on ExploitBench Plus</title>
+    <link>https://www.marktechpost.com/2026/12/23/openai-gpt-6-2-cyber-release/</link>
+    <guid isPermaLink="true">https://www.marktechpost.com/2026/12/23/openai-gpt-6-2-cyber-release/</guid>
+    <pubDate>Thu, 24 Dec 2026 06:13:54 GMT</pubDate>
+    <category>Models &amp; Labs</category>
+    <description>OpenAI released GPT-6.2 Cyber, a security model that finds exploits, patches binaries and tests its own fixes. It scores 82.7% on ExploitBench Plus, costs $40/$200 per million tokens and is limited to select Daybreak Red customers. The post OpenAI Releases GPT-6.2 Cyber: 82.7% on ExploitBench Plus…</description>
   </item>
   <item>
     <title>AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out</title>
@@ -575,6 +575,14 @@
     <description>Filling a prescription and paying an insurance claim both depend on trained staff checking the details. CVS Health is handing more of that work to artificial intelligence, aiming to give pharmacists more time with patients and pay providers sooner. AI now supports the pharmacy workflow for 85% of…</description>
   </item>
   <item>
+    <title>Jensen Huang says Nvidia will now be a frontier AI model company</title>
+    <link>https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda</link>
+    <guid isPermaLink="true">https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda</guid>
+    <pubDate>Thu, 24 Dec 2026 11:33:09 GMT</pubDate>
+    <category>AI Business</category>
+    <description>Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 290 # Comments: 185</description>
+  </item>
+  <item>
     <title>METR’s Anthropic report 📝, Mistral Discovery 🔬, Devin on iPhone 📱, agent oversight gaps 🔐</title>
     <link>https://tldr.tech/ai/2026-12-23</link>
     <guid isPermaLink="true">https://tldr.tech/ai/2026-12-23</guid>
@@ -612,7 +620,7 @@
     <guid isPermaLink="true">https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/</guid>
     <pubDate>Mon, 21 Dec 2026 01:45:19 GMT</pubDate>
     <category>AI Business</category>
-    <description>Article URL: https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/ Comments URL: https://news.ycombinator.com/item?id=50984133 Points: 193 # Comments: 137</description>
+    <description>Article URL: https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/ Comments URL: https://news.ycombinator.com/item?id=50984133 Points: 194 # Comments: 137</description>
   </item>
   <item>
     <title>Anthropic to block Claude from being used to pretrain new AI models</title>
@@ -620,7 +628,7 @@
     <guid isPermaLink="true">https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html</guid>
     <pubDate>Mon, 21 Dec 2026 01:30:52 GMT</pubDate>
     <category>AI Business</category>
-    <description>Article URL: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html Comments URL: https://news.ycombinator.com/item?id=50984048 Points: 569 # Comments: 136</description>
+    <description>Article URL: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html Comments URL: https://news.ycombinator.com/item?id=50984048 Points: 569 # Comments: 137</description>
   </item>
   <item>
     <title>How we built Intelligent UI in ChatGPT</title>
@@ -637,14 +645,6 @@
     <pubDate>Sun, 20 Dec 2026 22:50:17 GMT</pubDate>
     <category>Web Dev</category>
     <description>&lt;p&gt;&lt;strong&gt;&lt;a href= https://datasette.io/videos/day-20-datasette-lite-web-component &gt;The &amp;lt;datasette-lite&amp;gt; Web Component (Datasette Advent Day 20)&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt; &lt;a href= https://lite.datasette.io/ &gt;Datasette Lite&lt;/a&gt; runs Datasette entirely in your web browser using Pyodide and WebAssembly…</description>
-  </item>
-  <item>
-    <title>How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day</title>
-    <link>https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/</link>
-    <guid isPermaLink="true">https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/</guid>
-    <pubDate>Thu, 17 Dec 2026 23:34:10 GMT</pubDate>
-    <category>Web Dev</category>
-    <description>Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day appeared first on The…</description>
   </item>
 </channel>
 </rss>
