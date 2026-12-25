@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-25T05:57:23.505Z",
-  "count": 319,
-  "focusCount": 192,
+  "generatedAt": "2026-12-25T13:43:41.839Z",
+  "count": 317,
+  "focusCount": 191,
   "topics": [
     "Game Dev",
     "Web Dev",
@@ -168,20 +168,6 @@
       "isFocus": true
     },
     {
-      "title": "Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio",
-      "url": "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/",
-      "summary": "Google Creative Lab has released GemJam, an open-source package on GitHub that gives AI agents eight music skills developers can mix and match, from music theory and notation to MIDI control. Developers can use them to build apps like a digital music teacher or an interactive jazz trio. GemJam…",
-      "source": "The Decoder",
-      "feedTopic": "AI Business",
-      "weight": 2,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-23T15:45:06.000Z",
-      "topic": "AI Business",
-      "importance": 12,
-      "isFocus": true
-    },
-    {
       "title": "AINews Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
       "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
       "summary": "December 21, 2026 — Opus leads on intelligence and cost efficiency as developers push back on Anthropic’s pretraining safeguards.",
@@ -207,6 +193,20 @@
       "date": "2026-12-21T22:30:03.000Z",
       "topic": "AI Business",
       "importance": 11.9,
+      "isFocus": true
+    },
+    {
+      "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
+      "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
+      "summary": "Google Deepmind's new MultiVerse benchmark tests 12 AI models on everyday tasks in replicas of Gmail, Slack, and 33 other services. GPT-6 Astra leads with a success rate of about 70 percent. But nearly 30 percent of attempts fail because agents don't ask users for missing information. The article…",
+      "source": "The Decoder",
+      "feedTopic": "AI Business",
+      "weight": 2,
+      "native": true,
+      "researchOnly": false,
+      "date": "2026-12-25T08:00:10.000Z",
+      "topic": "AI Business",
+      "importance": 11.8,
       "isFocus": true
     },
     {
@@ -305,20 +305,6 @@
       "date": "2026-12-15T18:00:00.000Z",
       "topic": "Art & Creative",
       "importance": 11.6,
-      "isFocus": true
-    },
-    {
-      "title": "Chrome DevTools' first year in the agentic era: How it all fits together",
-      "url": "https://developer.chrome.com/blog/chrome-devtools-agentic-era-2026?hl=en",
-      "summary": "See how Chrome DevTools for agents (MCP and CLI), agent context comments, and rebuilt AI assistance fit together in your workflow.",
-      "source": "Chrome Developers",
-      "feedTopic": "Web Dev",
-      "weight": 2,
-      "native": false,
-      "researchOnly": false,
-      "date": "2026-12-11T08:00:00.000Z",
-      "topic": "Web Dev",
-      "importance": 11.5,
       "isFocus": true
     },
     {
@@ -756,20 +742,6 @@
       "isFocus": false
     },
     {
-      "title": "Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses",
-      "url": "https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/",
-      "summary": "Shanghai is subsidizing AI tokens for microbusinesses, offering up to 5,000 yuan a month through a central cloud platform. The credits kick in as companies use the tokens, with no application required. The city is also building a library of AI agents and wants to encourage government agencies to…",
-      "source": "The Decoder",
-      "feedTopic": "AI Business",
-      "weight": 2,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-23T12:10:16.000Z",
-      "topic": "AI Business",
-      "importance": 9.9,
-      "isFocus": true
-    },
-    {
       "title": "Introducing GPT-Live-1.2 with full-duplex video",
       "url": "https://openai.com/index/introducing-gpt-live-1-2",
       "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
@@ -912,7 +884,7 @@
     {
       "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
       "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "summary": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 1150 # Comments: 705",
+      "summary": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 1236 # Comments: 737",
       "source": "HN (AI 100+)",
       "feedTopic": "AI Business",
       "weight": 1.5,
@@ -1033,6 +1005,20 @@
       "date": "2026-12-17T23:34:10.000Z",
       "topic": "Web Dev",
       "importance": 9.5,
+      "isFocus": true
+    },
+    {
+      "title": "AI agents still struggle to turn meeting videos into finished file edits, study shows",
+      "url": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
+      "summary": "Alibaba researchers used Omni-CoWork to test whether AI agents could watch a meeting and make the changes participants discussed to the files on their own. Even the best models failed almost every time, while humans completed most tasks. The researchers say AI agents are still a long way from being…",
+      "source": "The Decoder",
+      "feedTopic": "AI Business",
+      "weight": 2,
+      "native": true,
+      "researchOnly": false,
+      "date": "2026-12-25T10:15:53.000Z",
+      "topic": "AI Business",
+      "importance": 9.4,
       "isFocus": true
     },
     {
@@ -1300,20 +1286,6 @@
       "topic": "Open Source",
       "importance": 9.1,
       "isFocus": false
-    },
-    {
-      "title": "Coding agents can pause their own work to rewrite the software that runs them",
-      "url": "https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them/",
-      "summary": "With Boxbox, Microsoft researchers gave an AI coding agent the ability to rework its own harness on the fly. In tests on real-world software projects, the agent produced faster code at a lower cost than most alternatives. But it still lacks the safeguards it would need to run in production. The…",
-      "source": "The Decoder",
-      "feedTopic": "AI Business",
-      "weight": 2,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-23T15:06:09.000Z",
-      "topic": "AI Business",
-      "importance": 9,
-      "isFocus": true
     },
     {
       "title": "AINews The $100M market for your company's data",
@@ -1878,7 +1850,7 @@
     {
       "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
       "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-      "summary": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 213 # Comments: 106",
+      "summary": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 216 # Comments: 107",
       "source": "HN (AI 100+)",
       "feedTopic": "AI Business",
       "weight": 1.5,
@@ -1920,7 +1892,7 @@
     {
       "title": "Mistral Discovery: Frontier AI in the hands of scientists",
       "url": "https://mistral.ai/news/mistral-discovery/",
-      "summary": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 1583 # Comments: 335",
+      "summary": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 1589 # Comments: 335",
       "source": "HN (AI 100+)",
       "feedTopic": "AI Business",
       "weight": 1.5,
@@ -2014,6 +1986,20 @@
       "topic": "Models & Labs",
       "importance": 8.3,
       "isFocus": false
+    },
+    {
+      "title": "New text models aim to fool AI detectors into thinking a human wrote the text",
+      "url": "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/",
+      "summary": "Slashy Labs and EcoGPT are fueling the AI writing arms race with three new models. Two rewrite AI-generated text to make it sound human. The third tries to catch them in the act. EcoGPT is playing both sides, but neither company's impressive success rates have been independently confirmed. The…",
+      "source": "The Decoder",
+      "feedTopic": "AI Business",
+      "weight": 2,
+      "native": true,
+      "researchOnly": false,
+      "date": "2026-12-25T09:20:41.000Z",
+      "topic": "AI Business",
+      "importance": 8.2,
+      "isFocus": true
     },
     {
       "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
@@ -2956,7 +2942,7 @@
     {
       "title": "Open-source AI backers are organizing for a Washington fight",
       "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "summary": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 1304 # Comments: 453",
+      "summary": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 1722 # Comments: 612",
       "source": "HN (AI 100+)",
       "feedTopic": "AI Business",
       "weight": 1.5,
@@ -2984,7 +2970,7 @@
     {
       "title": "Show HN: Tracking HN sentiment on AI labs and their models",
       "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-      "summary": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 487 # Comments: 241",
+      "summary": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 489 # Comments: 241",
       "source": "HN (AI 100+)",
       "feedTopic": "AI Business",
       "weight": 1.5,
@@ -3012,7 +2998,7 @@
     {
       "title": "The great AI freakout is coming",
       "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
-      "summary": "Article URL: https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/ Comments URL: https://news.ycombinator.com/item?id=51022760 Points: 209 # Comments: 341",
+      "summary": "Article URL: https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/ Comments URL: https://news.ycombinator.com/item?id=51022760 Points: 211 # Comments: 344",
       "source": "HN (AI 100+)",
       "feedTopic": "AI Business",
       "weight": 1.5,
@@ -3054,7 +3040,7 @@
     {
       "title": "AI is worse for the climate than previously known",
       "url": "https://skepticalscience.com/ai-worse-for-climate.html",
-      "summary": "Article URL: https://skepticalscience.com/ai-worse-for-climate.html Comments URL: https://news.ycombinator.com/item?id=51013474 Points: 247 # Comments: 166",
+      "summary": "Article URL: https://skepticalscience.com/ai-worse-for-climate.html Comments URL: https://news.ycombinator.com/item?id=51013474 Points: 247 # Comments: 167",
       "source": "HN (AI 100+)",
       "feedTopic": "AI Business",
       "weight": 1.5,
@@ -3260,20 +3246,6 @@
       "topic": "Research",
       "importance": 6.9,
       "isFocus": false
-    },
-    {
-      "title": "This $99 phone has a vibe-codable OS",
-      "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
-      "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships…",
-      "source": "The Verge AI",
-      "feedTopic": "AI Business",
-      "weight": 1.5,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-23T10:39:56.000Z",
-      "topic": "AI Business",
-      "importance": 6.9,
-      "isFocus": true
     },
     {
       "title": "Animating worlds",
@@ -3486,6 +3458,20 @@
       "isFocus": true
     },
     {
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got …",
+      "source": "The Verge AI",
+      "feedTopic": "AI Business",
+      "weight": 1.5,
+      "native": true,
+      "researchOnly": false,
+      "date": "2026-12-25T12:00:00.000Z",
+      "topic": "AI Business",
+      "importance": 6.4,
+      "isFocus": true
+    },
+    {
       "title": "PlayForge: Test-Time Training of Multimodal Agents for End-to-End Game Creation",
       "url": "https://arxiv.org/abs/2612.40781",
       "summary": "arXiv:2612.40781v1 Announce Type: new Abstract: Large language model (LLM) agents have shown strong potential in automated game creation. However, existing methods mostly rely on prompt-driven multi-agent pipelines with frozen visual perception and fixed review orders, or static policies trained…",
@@ -3567,6 +3553,20 @@
       "date": "2026-12-21T23:59:32.000Z",
       "topic": "Models & Labs",
       "importance": 6.3,
+      "isFocus": false
+    },
+    {
+      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "summary": "<p><strong><a href= https://datasette.io/videos/day-25-building-datasette-plugins >How I build and release Datasette plugins (Datasette Advent Day 25)</a></strong></p> My full process for building and shipping a new Datasette plugin, using the <a href= https://github.com/simonw/datasette-plugin…",
+      "source": "Simon Willison",
+      "feedTopic": "Open Source",
+      "weight": 2,
+      "native": true,
+      "researchOnly": false,
+      "date": "2026-12-25T11:31:54.000Z",
+      "topic": "Open Source",
+      "importance": 6.1,
       "isFocus": false
     },
     {
@@ -4448,34 +4448,6 @@
       "researchOnly": false,
       "date": "2026-12-19T19:11:05.000Z",
       "topic": "Models & Labs",
-      "importance": 4.5,
-      "isFocus": false
-    },
-    {
-      "title": "datasette-import-from-url 0.1a1",
-      "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
-      "summary": "<p><strong>Release:</strong> <a href= https://github.com/datasette/datasette-import-from-url/releases/tag/0.1a1 >datasette-import-from-url 0.1a1</a></p> <p>The other of the two new plugins demonstrated in <a href= https://simonwillison.net/2026/Dec/18/search-open-data-portals/ >today's advent…",
-      "source": "Simon Willison",
-      "feedTopic": "Open Source",
-      "weight": 2,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-18T19:58:31.000Z",
-      "topic": "Open Source",
-      "importance": 4.5,
-      "isFocus": false
-    },
-    {
-      "title": "datasette-open-data-search 0.1a0",
-      "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
-      "summary": "<p><strong>Release:</strong> <a href= https://github.com/datasette/datasette-open-data-search/releases/tag/0.1a0 >datasette-open-data-search 0.1a0</a></p> <p>One of the two new plugins demonstrated in <a href= https://simonwillison.net/2026/Dec/18/search-open-data-portals/ >today's advent…",
-      "source": "Simon Willison",
-      "feedTopic": "Open Source",
-      "weight": 2,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-18T19:54:46.000Z",
-      "topic": "Open Source",
       "importance": 4.5,
       "isFocus": false
     }
