@@ -5,7 +5,7 @@
   <link>https://wetiu.github.io/ai-pulse/</link>
   <atom:link href="https://wetiu.github.io/ai-pulse/feed.xml" rel="self" type="application/rss+xml" />
   <description>Important AI news for builders - game dev, web dev, app dev, art &amp; creative, and the AI business.</description>
-  <lastBuildDate>Fri, 25 Dec 2026 13:43:41 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 22:52:06 GMT</lastBuildDate>
   <item>
     <title>Micro1 acquires AI agent startup OpenHands for $100M+</title>
     <link>https://siliconangle.com/2026/12/21/micro1-acquires-ai-agent-startup-openhands-for-100m/</link>
@@ -117,14 +117,6 @@
     <pubDate>Fri, 25 Dec 2026 08:00:10 GMT</pubDate>
     <category>AI Business</category>
     <description>Google Deepmind&#39;s new MultiVerse benchmark tests 12 AI models on everyday tasks in replicas of Gmail, Slack, and 33 other services. GPT-6 Astra leads with a success rate of about 70 percent. But nearly 30 percent of attempts fail because agents don&#39;t ask users for missing information. The article…</description>
-  </item>
-  <item>
-    <title>Introducing GPT‑6.3 Astra</title>
-    <link>https://openai.com/index/introducing-gpt-6-3-astra</link>
-    <guid isPermaLink="true">https://openai.com/index/introducing-gpt-6-3-astra</guid>
-    <pubDate>Fri, 11 Dec 2026 19:00:00 GMT</pubDate>
-    <category>Models &amp; Labs</category>
-    <description>We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.</description>
   </item>
   <item>
     <title>Desert Ant Labs raises $22.5M to run small AI models on phones and laptops</title>
@@ -303,14 +295,6 @@
     <description>Google&#39;s new AI model for cyber defense, Gemini Helium for cyber, is designed to coordinate multiple subagents in parallel. Google says it patched security vulnerabilities nearly as well as the larger Neon model on CWE-Bench v2 at half the cost. Access is limited to the Fairwind Program. The…</description>
   </item>
   <item>
-    <title>Anthropic&#39;s shadow company of AI agents shows just how weird the future of work could get</title>
-    <link>https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/</link>
-    <guid isPermaLink="true">https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/</guid>
-    <pubDate>Wed, 23 Dec 2026 20:23:10 GMT</pubDate>
-    <category>AI Business</category>
-    <description>No Anthropic employee has written their own code in months, says Samuel Marks, the company&#39;s head of scalable oversight. Instead, a vast fleet of agents handles most of the work. The agents exchange more messages among themselves each day than Reddit gets in comments, invent their own jargon, and…</description>
-  </item>
-  <item>
     <title>From better models to faster inference with Etched</title>
     <link>https://openai.com/index/faster-inference-with-etched</link>
     <guid isPermaLink="true">https://openai.com/index/faster-inference-with-etched</guid>
@@ -375,6 +359,14 @@
     <description>Pricing will remain the same for both models.</description>
   </item>
   <item>
+    <title>Nvidia&#39;s open-source nano-code2video agent turns code into editable 3D scenes</title>
+    <link>https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/</link>
+    <guid isPermaLink="true">https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/</guid>
+    <pubDate>Fri, 25 Dec 2026 18:45:28 GMT</pubDate>
+    <category>AI Business</category>
+    <description>Nvidia&#39;s Nanolize team has open-sourced a code-to-video agent called nano-code2video that creates editable 3D scenes in Blender. A rally racing demo complete with tire physics took 515 agents, 33 hours, and about $4,500 to produce. A new nano-skill aims to bring down those AI costs. The article…</description>
+  </item>
+  <item>
     <title>Google Releases Gemini Helium: 1M Context at $1.50/$7.50</title>
     <link>https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/</link>
     <guid isPermaLink="true">https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/</guid>
@@ -421,6 +413,14 @@
     <pubDate>Fri, 18 Dec 2026 11:30:00 GMT</pubDate>
     <category>Research</category>
     <description>OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.</description>
+  </item>
+  <item>
+    <title>FlashCUA is a fast, open-source alternative to OpenAI&#39;s Skydive for computer use</title>
+    <link>https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/</link>
+    <guid isPermaLink="true">https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/</guid>
+    <pubDate>Fri, 25 Dec 2026 19:35:47 GMT</pubDate>
+    <category>AI Business</category>
+    <description>Researchers at Carnegie Mellon University have unveiled FlashCUA, an open-source toolkit that turns open models into AI agents that can operate a computer in real time without specialized training. With FlashCUA, Qwen4-35B-A3B responds in about 100 milliseconds per step on a single B300 GPU,…</description>
   </item>
   <item>
     <title>Introducing GPT-Live-1.2 with full-duplex video</title>
@@ -508,7 +508,15 @@
     <guid isPermaLink="true">https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda</guid>
     <pubDate>Thu, 24 Dec 2026 11:33:09 GMT</pubDate>
     <category>AI Business</category>
-    <description>Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 1236 # Comments: 737</description>
+    <description>Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 1267 # Comments: 748</description>
+  </item>
+  <item>
+    <title>Anthropic&#39;s shadow company of AI agents</title>
+    <link>https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/</link>
+    <guid isPermaLink="true">https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/</guid>
+    <pubDate>Wed, 23 Dec 2026 20:58:30 GMT</pubDate>
+    <category>AI Business</category>
+    <description>Article URL: https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/ Comments URL: https://news.ycombinator.com/item?id=51028795 Points: 102 # Comments: 93</description>
   </item>
   <item>
     <title>METR’s Anthropic report 📝, Mistral Discovery 🔬, Devin on iPhone 📱, agent oversight gaps 🔐</title>
@@ -575,6 +583,14 @@
     <description>Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day appeared first on The…</description>
   </item>
   <item>
+    <title>OpenAI explains how your personal data shapes what ChatGPT finds on the web</title>
+    <link>https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/</link>
+    <guid isPermaLink="true">https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/</guid>
+    <pubDate>Fri, 25 Dec 2026 14:32:20 GMT</pubDate>
+    <category>AI Business</category>
+    <description>ChatGPT can personalize your search results even if you&#39;ve turned off Memory. Your location, earlier messages, and even other search engines can all influence which sources it draws on and how it answers your questions. For neutral answers, you&#39;ll need to use a temporary chat. The article OpenAI…</description>
+  </item>
+  <item>
     <title>AI agents still struggle to turn meeting videos into finished file edits, study shows</title>
     <link>https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/</link>
     <guid isPermaLink="true">https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/</guid>
@@ -597,22 +613,6 @@
     <pubDate>Thu, 24 Dec 2026 11:23:16 GMT</pubDate>
     <category>AI Business</category>
     <description>Anthropic&#39;s Exploration Grant Program requires applicants to waive any claim arising from similarities with research the company pursues independently. Nothing in the terms obliges Anthropic to hold back from independent work in any field. The provisions feed into a broader debate over trust that…</description>
-  </item>
-  <item>
-    <title>OpenAI is pushing for a federal agency to oversee the world&#39;s most powerful AI</title>
-    <link>https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/</link>
-    <guid isPermaLink="true">https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/</guid>
-    <pubDate>Thu, 24 Dec 2026 09:55:58 GMT</pubDate>
-    <category>AI Business</category>
-    <description>OpenAI CEO Sam Altman is calling for a federal agency to oversee powerful AI systems and require companies to demonstrate that their models are safe. The agency would regulate only the handful of companies whose models could cause catastrophic harm. In the long run, Altman also wants limits on how…</description>
-  </item>
-  <item>
-    <title>ChatGPT and Codex now turn text prompts into layered stereo audio tracks</title>
-    <link>https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/</link>
-    <guid isPermaLink="true">https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/</guid>
-    <pubDate>Thu, 24 Dec 2026 08:50:06 GMT</pubDate>
-    <category>AI Business</category>
-    <description>ChatGPT and Codex can now generate stereo audio tracks for videos, games, and animations, complete with sound effects, ambient sounds, instrumental music, and synthetic speech. Users can control timing and volume right in the prompt. Songs, singing, and voice cloning are still off-limits. The…</description>
   </item>
   <item>
     <title>Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’</title>
