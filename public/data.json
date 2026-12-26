@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-26T12:59:02.779Z",
-  "count": 319,
-  "focusCount": 192,
+  "generatedAt": "2026-12-26T21:47:36.238Z",
+  "count": 320,
+  "focusCount": 193,
   "topics": [
     "Game Dev",
     "Web Dev",
@@ -65,20 +65,6 @@
       "native": true,
       "researchOnly": false,
       "date": "2026-12-23T16:00:30.000Z",
-      "topic": "AI Business",
-      "importance": 12.7,
-      "isFocus": true
-    },
-    {
-      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-      "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
-      "source": "TechCrunch AI",
-      "feedTopic": "AI Business",
-      "weight": 2,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-21T18:05:35.000Z",
       "topic": "AI Business",
       "importance": 12.7,
       "isFocus": true
@@ -303,20 +289,6 @@
       "native": true,
       "researchOnly": false,
       "date": "2026-12-21T17:00:00.000Z",
-      "topic": "AI Business",
-      "importance": 11.2,
-      "isFocus": true
-    },
-    {
-      "title": "Savitar Enterprises raises $45M for its AI operating system for energy and utilities",
-      "url": "https://siliconangle.com/2026/12/18/savitar-enterprises-raises-45m-for-its-ai-operating-system-for-energy-and-utilities/",
-      "summary": "Critical infrastructure management company Savitar Enterprises today announced that it has raised $45 million in new funding to accelerate the international expansion of its artificial intelligence operating system for energy and utilities. Savitar offers what it calls an AI-native operating system…",
-      "source": "SiliconANGLE AI",
-      "feedTopic": "AI Business",
-      "weight": 1.5,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-18T14:00:26.000Z",
       "topic": "AI Business",
       "importance": 11.2,
       "isFocus": true
@@ -616,20 +588,6 @@
       "isFocus": true
     },
     {
-      "title": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
-      "url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
-      "summary": "Nvidia's Nanolize team has open-sourced a code-to-video agent called nano-code2video that creates editable 3D scenes in Blender. A rally racing demo complete with tire physics took 515 agents, 33 hours, and about $4,500 to produce. A new nano-skill aims to bring down those AI costs. The article…",
-      "source": "The Decoder",
-      "feedTopic": "AI Business",
-      "weight": 2,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-25T18:45:28.000Z",
-      "topic": "AI Business",
-      "importance": 10.2,
-      "isFocus": true
-    },
-    {
       "title": "Google Releases Gemini Helium: 1M Context at $1.50/$7.50",
       "url": "https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/",
       "summary": "Google DeepMind released Gemini Helium, a fast 1M-context model for coding and subagents. It scores 55 on the Artificial Analysis Index and keeps Hydrogen's $1.50/$7.50 pricing, but xhigh thinking is verbose. The post Google Releases Gemini Helium: 1M Context at $1.50/$7.50 appeared first on…",
@@ -884,7 +842,7 @@
     {
       "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
       "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "summary": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 1275 # Comments: 750",
+      "summary": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 1281 # Comments: 755",
       "source": "HN (AI 100+)",
       "feedTopic": "AI Business",
       "weight": 1.5,
@@ -992,6 +950,20 @@
       "topic": "Models & Labs",
       "importance": 9.6,
       "isFocus": false
+    },
+    {
+      "title": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
+      "url": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/",
+      "summary": "GPT-5.5, Gemini 3.1 Pro, and Claude Opus 4.7 almost always give safe medical advice on the first try. But they're quick to back down when patients push back. A study in Science found that just 16.7 percent of conversations stayed safe from start to finish. In all 84 conversations involving medical…",
+      "source": "The Decoder",
+      "feedTopic": "AI Business",
+      "weight": 2,
+      "native": true,
+      "researchOnly": false,
+      "date": "2026-12-26T13:36:24.000Z",
+      "topic": "AI Business",
+      "importance": 9.5,
+      "isFocus": true
     },
     {
       "title": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
@@ -1428,6 +1400,34 @@
       "isFocus": false
     },
     {
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "source": "TechCrunch AI",
+      "feedTopic": "AI Business",
+      "weight": 2,
+      "native": true,
+      "researchOnly": false,
+      "date": "2026-12-26T21:30:32.000Z",
+      "topic": "AI Business",
+      "importance": 8.7,
+      "isFocus": true
+    },
+    {
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "source": "TechCrunch AI",
+      "feedTopic": "AI Business",
+      "weight": 2,
+      "native": true,
+      "researchOnly": false,
+      "date": "2026-12-26T18:25:12.000Z",
+      "topic": "AI Business",
+      "importance": 8.7,
+      "isFocus": true
+    },
+    {
       "title": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
       "url": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
       "summary": "Project Cale has isolated a reasoning core with just around 3 billion parameters from Alibaba's 35-billion-parameter Qwen model without retraining it. Even after the team removed 97 percent of its MoE neurons, the model could still solve logic problems and use tools, though it lost factual…",
@@ -1638,6 +1638,20 @@
       "isFocus": false
     },
     {
+      "title": "Anthropic's internal Model 7 can solve complex problems without showing its work",
+      "url": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/",
+      "summary": "Anthropic's unreleased Model 7 solves tough math problems without spelling out its reasoning and can even write attack code in fewer than 320 characters. Its ability to do so much in its head could make AI systems much harder to monitor. In a study by METR, the model also saw through about half of…",
+      "source": "The Decoder",
+      "feedTopic": "AI Business",
+      "weight": 2,
+      "native": true,
+      "researchOnly": false,
+      "date": "2026-12-26T19:10:36.000Z",
+      "topic": "AI Business",
+      "importance": 8.6,
+      "isFocus": true
+    },
+    {
       "title": "Building vgpu, a WebGPU library designed by and for agents",
       "url": "https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents",
       "summary": "A shader can compile and run successfully while producing the wrong image. It might draw a gradient backwards or place a reflection a few degrees off, with no error message to help a coding agent find the problem. When we started using agents to build shaders for vercel.com , someone on our team…",
@@ -1675,20 +1689,6 @@
       "native": true,
       "researchOnly": false,
       "date": "2026-12-21T19:26:41.000Z",
-      "topic": "AI Business",
-      "importance": 8.6,
-      "isFocus": true
-    },
-    {
-      "title": "Another AI employee leaves Google over frontier pacing concerns",
-      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-      "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
-      "source": "TechCrunch AI",
-      "feedTopic": "AI Business",
-      "weight": 2,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-21T18:13:37.000Z",
       "topic": "AI Business",
       "importance": 8.6,
       "isFocus": true
@@ -1850,7 +1850,7 @@
     {
       "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
       "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-      "summary": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 218 # Comments: 109",
+      "summary": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 219 # Comments: 109",
       "source": "HN (AI 100+)",
       "feedTopic": "AI Business",
       "weight": 1.5,
@@ -1899,20 +1899,6 @@
       "native": true,
       "researchOnly": false,
       "date": "2026-12-22T15:58:09.000Z",
-      "topic": "AI Business",
-      "importance": 8.4,
-      "isFocus": true
-    },
-    {
-      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
-      "summary": "Article URL: https://danclark.org/blog/anthropic-verified-ai-guardrails Comments URL: https://news.ycombinator.com/item?id=50983657 Points: 606 # Comments: 223",
-      "source": "HN (AI 100+)",
-      "feedTopic": "AI Business",
-      "weight": 1.5,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-21T00:41:17.000Z",
       "topic": "AI Business",
       "importance": 8.4,
       "isFocus": true
@@ -2011,20 +1997,6 @@
       "native": true,
       "researchOnly": false,
       "date": "2026-12-25T23:25:29.000Z",
-      "topic": "AI Business",
-      "importance": 8.2,
-      "isFocus": true
-    },
-    {
-      "title": "Dutch court orders Meta to stop selling its AI smart glasses immediately",
-      "url": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
-      "summary": "A Dutch court has ordered Meta to immediately stop selling its AI smart glasses and barred the company from processing recordings for AI training. The court found that the glasses' discreet design makes it easier to film people without their knowledge and that Meta is violating the GDPR. Meta faces…",
-      "source": "The Decoder",
-      "feedTopic": "AI Business",
-      "weight": 2,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-25T14:43:05.000Z",
       "topic": "AI Business",
       "importance": 8.2,
       "isFocus": true
@@ -2856,6 +2828,62 @@
       "isFocus": false
     },
     {
+      "title": "Ask HN: How are you hoping to build a business in the AI era?",
+      "url": "https://news.ycombinator.com/item?id=51063812",
+      "summary": "Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the solo hacker out there? Comments URL: https://news.ycombinator.com/item?id=51063812 Points: 128 # Comments: 149",
+      "source": "HN (AI 100+)",
+      "feedTopic": "AI Business",
+      "weight": 1.5,
+      "native": true,
+      "researchOnly": false,
+      "date": "2026-12-26T17:23:59.000Z",
+      "topic": "AI Business",
+      "importance": 7.2,
+      "isFocus": true
+    },
+    {
+      "title": "7 times human creativity beat AI in 2026",
+      "url": "https://www.creativebloq.com/news/7-times-human-creativity-beat-ai-in-2026",
+      "summary": "In a year of doom, gloom and AI slop, painstaking traditional craft stood out.",
+      "source": "Creative Bloq",
+      "feedTopic": "Art & Creative",
+      "weight": 1.5,
+      "native": false,
+      "researchOnly": false,
+      "date": "2026-12-26T16:26:23.000Z",
+      "topic": "Art & Creative",
+      "importance": 7.2,
+      "isFocus": true
+    },
+    {
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 572 # Comments: 236",
+      "source": "HN (AI 100+)",
+      "feedTopic": "AI Business",
+      "weight": 1.5,
+      "native": true,
+      "researchOnly": false,
+      "date": "2026-12-26T16:19:19.000Z",
+      "topic": "AI Business",
+      "importance": 7.2,
+      "isFocus": true
+    },
+    {
+      "title": "Don’t suppress the Jevons paradox. In the AI era, own it instead",
+      "url": "https://siliconangle.com/2026/12/26/dont-suppress-the-jevons-paradox-in-the-ai-era-own-it-instead/",
+      "summary": "The Jevons paradox dictates that the more efficient a resource’s usage becomes, the more the demand for it grows. Economist William Stanley Jevons observed this in 1865, when steam engines became more efficient and Britain’s coal consumption surged as a result. The same thing is happening with…",
+      "source": "SiliconANGLE AI",
+      "feedTopic": "AI Business",
+      "weight": 1.5,
+      "native": true,
+      "researchOnly": false,
+      "date": "2026-12-26T16:00:20.000Z",
+      "topic": "AI Business",
+      "importance": 7.2,
+      "isFocus": true
+    },
+    {
       "title": "Quoting Sholto Douglas, Anthropic",
       "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
       "summary": "<blockquote cite= https://twitter.com/_sholtodouglas/status/2136543791209455758 ><p>5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see <a href=…",
@@ -2868,20 +2896,6 @@
       "topic": "Models & Labs",
       "importance": 7.2,
       "isFocus": false
-    },
-    {
-      "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
-      "url": "https://news.ycombinator.com/item?id=51039208",
-      "summary": "Forgive my Grug-brained question here but I've been stuck on this the last few days so I'm hoping someone will talk me out of making a foolish spending decision. The setup in the title costs $10,799.00 or you can lease it for $224.16 a month for 36 months. At the end of the lease you can buy the…",
-      "source": "HN (AI 100+)",
-      "feedTopic": "AI Business",
-      "weight": 1.5,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-24T15:58:39.000Z",
-      "topic": "AI Business",
-      "importance": 7.2,
-      "isFocus": true
     },
     {
       "title": "The worst AI slop of 2026, from Colgate to Samsung",
@@ -2928,7 +2942,7 @@
     {
       "title": "Open-source AI backers are organizing for a Washington fight",
       "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "summary": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 1958 # Comments: 703",
+      "summary": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 1995 # Comments: 722",
       "source": "HN (AI 100+)",
       "feedTopic": "AI Business",
       "weight": 1.5,
@@ -2956,7 +2970,7 @@
     {
       "title": "Show HN: Tracking HN sentiment on AI labs and their models",
       "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-      "summary": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 493 # Comments: 246",
+      "summary": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 494 # Comments: 247",
       "source": "HN (AI 100+)",
       "feedTopic": "AI Business",
       "weight": 1.5,
@@ -2984,7 +2998,7 @@
     {
       "title": "The great AI freakout is coming",
       "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
-      "summary": "Article URL: https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/ Comments URL: https://news.ycombinator.com/item?id=51022760 Points: 214 # Comments: 346",
+      "summary": "Article URL: https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/ Comments URL: https://news.ycombinator.com/item?id=51022760 Points: 216 # Comments: 347",
       "source": "HN (AI 100+)",
       "feedTopic": "AI Business",
       "weight": 1.5,
@@ -3040,7 +3054,7 @@
     {
       "title": "I do not consent to be governed by AI corporations",
       "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
-      "summary": "Article URL: https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/ Comments URL: https://news.ycombinator.com/item?id=51011848 Points: 506 # Comments: 264",
+      "summary": "Article URL: https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/ Comments URL: https://news.ycombinator.com/item?id=51011848 Points: 507 # Comments: 265",
       "source": "HN (AI 100+)",
       "feedTopic": "AI Business",
       "weight": 1.5,
@@ -4004,6 +4018,20 @@
       "isFocus": false
     },
     {
+      "title": "datasette-sparklines 0.1",
+      "url": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
+      "summary": "<p><strong>Release:</strong> <a href= https://github.com/datasette/datasette-sparklines/releases/tag/0.1 >datasette-sparklines 0.1</a></p> <p>The plugin I built while recording <a href= https://simonwillison.net/2026/Dec/25/building-datasette-plugins/ >this video</a>.</p> <p><img alt= A table with…",
+      "source": "Simon Willison",
+      "feedTopic": "Open Source",
+      "weight": 2,
+      "native": true,
+      "researchOnly": false,
+      "date": "2026-12-25T08:57:27.000Z",
+      "topic": "Open Source",
+      "importance": 4.5,
+      "isFocus": false
+    },
+    {
       "title": "datasette-export-database 0.3a3",
       "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
       "summary": "<p><strong>Release:</strong> <a href= https://github.com/datasette/datasette-export-database/releases/tag/0.3a3 >datasette-export-database 0.3a3</a></p> <blockquote> <ul> <li>Fixed a bug where exporting a database with a malicious filename could trigger code execution. <a href=…",
@@ -4308,20 +4336,6 @@
       "researchOnly": true,
       "date": "2026-12-22T15:57:40.000Z",
       "topic": "Research",
-      "importance": 4,
-      "isFocus": false
-    },
-    {
-      "title": "Datasette Files (Datasette Advent Day 21)",
-      "url": "https://simonwillison.net/2026/Dec/21/datasette-files/",
-      "summary": "<p><strong><a href= https://datasette.io/videos/day-21-datasette-files >Datasette Files (Datasette Advent Day 21)</a></strong></p> <a href= https://github.com/datasette/datasette-files >datasette-files</a> is a plugin that adds file storage and management to Datasette.</p> <p>File content is stored…",
-      "source": "Simon Willison",
-      "feedTopic": "Open Source",
-      "weight": 2,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-21T20:27:51.000Z",
-      "topic": "Open Source",
       "importance": 4,
       "isFocus": false
     },
