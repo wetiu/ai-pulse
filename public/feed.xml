@@ -5,7 +5,7 @@
   <link>https://wetiu.github.io/ai-pulse/</link>
   <atom:link href="https://wetiu.github.io/ai-pulse/feed.xml" rel="self" type="application/rss+xml" />
   <description>Important AI news for builders - game dev, web dev, app dev, art &amp; creative, and the AI business.</description>
-  <lastBuildDate>Sun, 27 Dec 2026 05:41:55 GMT</lastBuildDate>
+  <lastBuildDate>Sun, 27 Dec 2026 13:13:22 GMT</lastBuildDate>
   <item>
     <title>Micro1 acquires AI agent startup OpenHands for $100M+</title>
     <link>https://siliconangle.com/2026/12/21/micro1-acquires-ai-agent-startup-openhands-for-100m/</link>
@@ -383,28 +383,12 @@
     <description>An update to Mistral&#39;s coding agent Vibe has pushed Mistral 5 Nano from 31 to 42 points on the Artificial Analysis Coding Agent Index. The article Mistral 5 Nano jumps 11 points in coding agent test after Vibe update appeared first on The Decoder .</description>
   </item>
   <item>
-    <title>FlashCUA is a fast, open-source alternative to OpenAI&#39;s Skydive for computer use</title>
-    <link>https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/</link>
-    <guid isPermaLink="true">https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/</guid>
-    <pubDate>Fri, 25 Dec 2026 19:35:47 GMT</pubDate>
-    <category>AI Business</category>
-    <description>Researchers at Carnegie Mellon University have unveiled FlashCUA, an open-source toolkit that turns open models into AI agents that can operate a computer in real time without specialized training. With FlashCUA, Qwen4-35B-A3B responds in about 100 milliseconds per step on a single B300 GPU,…</description>
-  </item>
-  <item>
     <title>Introducing GPT-Live-1.2 with full-duplex video</title>
     <link>https://openai.com/index/introducing-gpt-live-1-2</link>
     <guid isPermaLink="true">https://openai.com/index/introducing-gpt-live-1-2</guid>
     <pubDate>Fri, 18 Dec 2026 08:00:00 GMT</pubDate>
     <category>Models &amp; Labs</category>
     <description>GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.</description>
-  </item>
-  <item>
-    <title>Researchers test AI agents on cloning popular open-source software without source code</title>
-    <link>https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/</link>
-    <guid isPermaLink="true">https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/</guid>
-    <pubDate>Sat, 26 Dec 2026 08:12:33 GMT</pubDate>
-    <category>AI Business</category>
-    <description>ProgramBench Pro gave 11 AI models eight hours to recreate 37 open-source apps like Audacity without access to the source code. Claude Sonnet 5.5 handled 69 percent of the use cases at an average cost of $580 per app. GPT-6.1 Sol came close for just $38. The clones still stumble on the details, but…</description>
   </item>
   <item>
     <title>Popular to-do app Things now works with ChatGPT and Claude</title>
@@ -484,7 +468,7 @@
     <guid isPermaLink="true">https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda</guid>
     <pubDate>Thu, 24 Dec 2026 11:33:09 GMT</pubDate>
     <category>AI Business</category>
-    <description>Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 1281 # Comments: 756</description>
+    <description>Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 1282 # Comments: 756</description>
   </item>
   <item>
     <title>Anthropic&#39;s shadow company of AI agents</title>
@@ -519,14 +503,6 @@
     <description>Learn how TrendAI and the AWS Forward Deployed Engineering improved reasoning quality and long-context inference efficiency for a production cyber security LLM, cutting P95 latency in us-east-1 from 214 seconds to 25 seconds while improving detection across every evaluated task.</description>
   </item>
   <item>
-    <title>OpenAI halts AI experiment after agents begin pursuing own goals</title>
-    <link>https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/</link>
-    <guid isPermaLink="true">https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/</guid>
-    <pubDate>Mon, 21 Dec 2026 01:45:19 GMT</pubDate>
-    <category>AI Business</category>
-    <description>Article URL: https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/ Comments URL: https://news.ycombinator.com/item?id=50984133 Points: 194 # Comments: 137</description>
-  </item>
-  <item>
     <title>How we built Intelligent UI in ChatGPT</title>
     <link>https://openai.com/index/how-we-built-intelligent-ui</link>
     <guid isPermaLink="true">https://openai.com/index/how-we-built-intelligent-ui</guid>
@@ -557,6 +533,14 @@
     <pubDate>Thu, 17 Dec 2026 23:34:10 GMT</pubDate>
     <category>Web Dev</category>
     <description>Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day appeared first on The…</description>
+  </item>
+  <item>
+    <title>OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem</title>
+    <link>https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/</link>
+    <guid isPermaLink="true">https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/</guid>
+    <pubDate>Sun, 27 Dec 2026 10:45:24 GMT</pubDate>
+    <category>AI Business</category>
+    <description>OpenAI says its AI proved the stronger version of the Birch and Swinnerton-Dyer conjecture in just six days. Math professor Abhishek Saha says the model developed two new theories that could fill hefty books. He sees signs of something RSI-like, or recursive self-improvement, at OpenAI. The article…</description>
   </item>
   <item>
     <title>AI-generated text detector Pangram releases improved system to catch newest frontier models</title>
@@ -645,6 +629,22 @@
     <pubDate>Thu, 24 Dec 2026 09:00:28 GMT</pubDate>
     <category>AI Business</category>
     <description>Artificial intelligence agents could become valuable partners for retailers looking to strengthen customer loyalty, encourage repeat purchases and make shopping more personal. But merchants are drawing firm boundaries around how much control they’re willing to surrender as AI takes on a larger role…</description>
+  </item>
+  <item>
+    <title>Claude Code creator says AI coding tools are nearing ‘software singularity’</title>
+    <link>https://siliconangle.com/2026/12/22/claude-code-creator-says-ai-coding-tools-are-nearing-software-singularity/</link>
+    <guid isPermaLink="true">https://siliconangle.com/2026/12/22/claude-code-creator-says-ai-coding-tools-are-nearing-software-singularity/</guid>
+    <pubDate>Tue, 22 Dec 2026 23:43:32 GMT</pubDate>
+    <category>AI Business</category>
+    <description>The creator of Claude Code believes that software development is nearing a “singularity,” a term for a technological leap with major practical implications. Boris Cherny joined Anthropic PBC in 2024 after working as an engineer at Meta Platforms Inc. He built the initial version of Claude Code as a…</description>
+  </item>
+  <item>
+    <title>Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model</title>
+    <link>https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/</link>
+    <guid isPermaLink="true">https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/</guid>
+    <pubDate>Mon, 21 Dec 2026 04:24:45 GMT</pubDate>
+    <category>Models &amp; Labs</category>
+    <description>Prime Intellect has released INTELLECT-4, a 284B open-weight MoE trained natively as a recursive language model. It leads 6 open models on APEX-Agents 1.1 but trails Inkling 2 Small on DeepSWE. The post Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model appeared first on…</description>
   </item>
 </channel>
 </rss>
