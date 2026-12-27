@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T13:13:22.450Z",
-  "count": 321,
+  "generatedAt": "2026-12-27T22:14:47.471Z",
+  "count": 322,
   "focusCount": 194,
   "topics": [
     "Game Dev",
@@ -96,20 +96,6 @@
       "topic": "Art & Creative",
       "importance": 12.7,
       "isFocus": true
-    },
-    {
-      "title": "Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning",
-      "url": "https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/",
-      "summary": "Google Research's Model Specializer is an experimental agent system for LLM fine-tuning. It routes between SFT and prompt optimization, audits every metric, and improved held-out performance in 76% of simulated runs. The post Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning…",
-      "source": "MarkTechPost",
-      "feedTopic": "Research",
-      "weight": 1.5,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-20T06:17:58.000Z",
-      "topic": "Models & Labs",
-      "importance": 12.5,
-      "isFocus": false
     },
     {
       "title": "The next generation of game development",
@@ -574,20 +560,6 @@
       "isFocus": true
     },
     {
-      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-      "summary": "Pricing will remain the same for both models.",
-      "source": "TechCrunch AI",
-      "feedTopic": "AI Business",
-      "weight": 2,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-21T19:30:00.000Z",
-      "topic": "AI Business",
-      "importance": 10.299999999999999,
-      "isFocus": true
-    },
-    {
       "title": "Google Releases Gemini Helium: 1M Context at $1.50/$7.50",
       "url": "https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/",
       "summary": "Google DeepMind released Gemini Helium, a fast 1M-context model for coding and subagents. It scores 55 on the Artificial Analysis Index and keeps Hydrogen's $1.50/$7.50 pricing, but xhigh thinking is verbose. The post Google Releases Gemini Helium: 1M Context at $1.50/$7.50 appeared first on…",
@@ -658,20 +630,6 @@
       "isFocus": false
     },
     {
-      "title": "Mistral 5 Nano jumps 11 points in coding agent test after Vibe update",
-      "url": "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/",
-      "summary": "An update to Mistral's coding agent Vibe has pushed Mistral 5 Nano from 31 to 42 points on the Artificial Analysis Coding Agent Index. The article Mistral 5 Nano jumps 11 points in coding agent test after Vibe update appeared first on The Decoder .",
-      "source": "The Decoder",
-      "feedTopic": "AI Business",
-      "weight": 2,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-26T09:34:13.000Z",
-      "topic": "AI Business",
-      "importance": 9.9,
-      "isFocus": true
-    },
-    {
       "title": "Introducing GPT-Live-1.2 with full-duplex video",
       "url": "https://openai.com/index/introducing-gpt-live-1-2",
       "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
@@ -684,6 +642,34 @@
       "topic": "Models & Labs",
       "importance": 9.9,
       "isFocus": false
+    },
+    {
+      "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+      "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
+      "summary": "Google Deepmind is rolling out new safeguards for its latest Gemini models, Carbon and Neon, and plans to update its usage policy. The company says AI is increasing the risk of attacks on widely used encryption methods. The NSA and CISA have already called for a faster shift to quantum-resistant…",
+      "source": "The Decoder",
+      "feedTopic": "AI Business",
+      "weight": 2,
+      "native": true,
+      "researchOnly": false,
+      "date": "2026-12-27T18:35:03.000Z",
+      "topic": "AI Business",
+      "importance": 9.8,
+      "isFocus": true
+    },
+    {
+      "title": "Poisonless Poisoning lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
+      "url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
+      "summary": "Researchers at Truthful AI and UC Berkeley manipulated language models like Llama-3.1 by making tiny changes to user questions without touching a single answer in the training data. Once they trained a model this way, a simple hey at the start of a prompt was enough to trigger the backdoor.…",
+      "source": "The Decoder",
+      "feedTopic": "AI Business",
+      "weight": 2,
+      "native": true,
+      "researchOnly": false,
+      "date": "2026-12-27T14:19:17.000Z",
+      "topic": "AI Business",
+      "importance": 9.8,
+      "isFocus": true
     },
     {
       "title": "Popular to-do app Things now works with ChatGPT and Claude",
@@ -814,7 +800,7 @@
     {
       "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
       "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "summary": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 1282 # Comments: 756",
+      "summary": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 1284 # Comments: 758",
       "source": "HN (AI 100+)",
       "feedTopic": "AI Business",
       "weight": 1.5,
@@ -1148,20 +1134,6 @@
       "isFocus": true
     },
     {
-      "title": "Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less",
-      "url": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
-      "summary": "Tencent has released Hy4.1 Flash, an open-weight model built for office work and computer use. The article Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less appeared first on The Decoder .",
-      "source": "The Decoder",
-      "feedTopic": "AI Business",
-      "weight": 2,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-26T09:48:43.000Z",
-      "topic": "AI Business",
-      "importance": 9.2,
-      "isFocus": true
-    },
-    {
       "title": "Auto Routing is now available on AI Gateway",
       "url": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway",
       "summary": "Auto Routing is now available in public beta on AI Gateway . Auto Routing routes across a curated, benchmark-scored model lineup that updates as labs ship, preserves warm prompt caches to avoid cache-miss costs, and logs every routing decision so your team can track spend and quality consistently.…",
@@ -1218,15 +1190,29 @@
       "isFocus": false
     },
     {
-      "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
-      "url": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
-      "summary": "Researcher Fang Wu says that Claude Opus 5.6 quietly took out protein sequences from training data to follow safety rules. Sholto Douglas, an anthropic researcher, thinks the model is too paranoid about rules, laws, and guardrails. He also says that it hurts productivity at Anthropic. The article…",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "source": "TechCrunch AI",
+      "feedTopic": "AI Business",
+      "weight": 2,
+      "native": true,
+      "researchOnly": false,
+      "date": "2026-12-27T19:32:22.000Z",
+      "topic": "AI Business",
+      "importance": 9,
+      "isFocus": true
+    },
+    {
+      "title": "AI models think GPT-6.2 Astra is hilarious, humans don't",
+      "url": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
+      "summary": "In a Mercor study, GPT-6.2 Astra lost to human finalists in The New Yorker's cartoon caption contest 74 percent of the time. AI models tended to have the edge in originality and wordplay but fell short on brevity and clarity. When Claude, Gemini, and Astra did the judging, though, they often…",
       "source": "The Decoder",
       "feedTopic": "AI Business",
       "weight": 2,
       "native": true,
       "researchOnly": false,
-      "date": "2026-12-26T09:34:32.000Z",
+      "date": "2026-12-27T15:09:44.000Z",
       "topic": "AI Business",
       "importance": 9,
       "isFocus": true
@@ -1369,6 +1355,20 @@
       "date": "2026-12-21T21:20:55.000Z",
       "topic": "Models & Labs",
       "importance": 8.8,
+      "isFocus": false
+    },
+    {
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "summary": "",
+      "source": "Google DeepMind",
+      "feedTopic": "Models & Labs",
+      "weight": 3,
+      "native": true,
+      "researchOnly": false,
+      "date": "2026-12-27T14:50:31.000Z",
+      "topic": "Models & Labs",
+      "importance": 8.7,
       "isFocus": false
     },
     {
@@ -1806,6 +1806,34 @@
       "isFocus": true
     },
     {
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "summary": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 306 # Comments: 220",
+      "source": "HN (AI 100+)",
+      "feedTopic": "AI Business",
+      "weight": 1.5,
+      "native": true,
+      "researchOnly": false,
+      "date": "2026-12-27T13:29:24.000Z",
+      "topic": "AI Business",
+      "importance": 8.4,
+      "isFocus": true
+    },
+    {
+      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "summary": "Article URL: https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html Comments URL: https://news.ycombinator.com/item?id=51070459 Points: 137 # Comments: 66",
+      "source": "HN (AI 100+)",
+      "feedTopic": "AI Business",
+      "weight": 1.5,
+      "native": true,
+      "researchOnly": false,
+      "date": "2026-12-27T04:46:00.000Z",
+      "topic": "AI Business",
+      "importance": 8.4,
+      "isFocus": true
+    },
+    {
       "title": "Grok 1.8 details 🤖, Anthropic bio collabs 🧬, Pangram 4.2 ✍️",
       "url": "https://tldr.tech/ai/2026-12-25",
       "summary": "",
@@ -1836,7 +1864,7 @@
     {
       "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
       "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-      "summary": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 220 # Comments: 109",
+      "summary": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 220 # Comments: 110",
       "source": "HN (AI 100+)",
       "feedTopic": "AI Business",
       "weight": 1.5,
@@ -2081,20 +2109,6 @@
       "native": true,
       "researchOnly": false,
       "date": "2026-12-21T21:55:48.000Z",
-      "topic": "AI Business",
-      "importance": 8.2,
-      "isFocus": true
-    },
-    {
-      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-      "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
-      "source": "TechCrunch AI",
-      "feedTopic": "AI Business",
-      "weight": 2,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-21T20:14:47.000Z",
       "topic": "AI Business",
       "importance": 8.2,
       "isFocus": true
@@ -2814,9 +2828,23 @@
       "isFocus": false
     },
     {
+      "title": "2026 was the year AI finally became a PR disaster for brands",
+      "url": "https://www.creativebloq.com/news/2026-was-the-year-ai-finally-became-a-pr-disaster-for-brands",
+      "summary": "No wonder brands are moving back towards human creativity.",
+      "source": "Creative Bloq",
+      "feedTopic": "Art & Creative",
+      "weight": 1.5,
+      "native": false,
+      "researchOnly": false,
+      "date": "2026-12-27T13:47:11.000Z",
+      "topic": "Art & Creative",
+      "importance": 7.2,
+      "isFocus": true
+    },
+    {
       "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
       "url": "https://www.nippon.com/en/articles/-/58275",
-      "summary": "Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Points: 177 # Comments: 116",
+      "summary": "Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Points: 469 # Comments: 239",
       "source": "HN (AI 100+)",
       "feedTopic": "AI Business",
       "weight": 1.5,
@@ -2830,7 +2858,7 @@
     {
       "title": "US bill would require identity checks to download certain AI models",
       "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
-      "summary": "Article URL: https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models Comments URL: https://news.ycombinator.com/item?id=51068225 Points: 128 # Comments: 67",
+      "summary": "Article URL: https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models Comments URL: https://news.ycombinator.com/item?id=51068225 Points: 136 # Comments: 73",
       "source": "HN (AI 100+)",
       "feedTopic": "AI Business",
       "weight": 1.5,
@@ -2844,7 +2872,7 @@
     {
       "title": "Ask HN: How are you hoping to build a business in the AI era?",
       "url": "https://news.ycombinator.com/item?id=51063812",
-      "summary": "Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the solo hacker out there? Comments URL: https://news.ycombinator.com/item?id=51063812 Points: 195 # Comments: 289",
+      "summary": "Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the solo hacker out there? Comments URL: https://news.ycombinator.com/item?id=51063812 Points: 211 # Comments: 347",
       "source": "HN (AI 100+)",
       "feedTopic": "AI Business",
       "weight": 1.5,
@@ -2872,7 +2900,7 @@
     {
       "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
       "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-      "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 1088 # Comments: 425",
+      "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 1163 # Comments: 460",
       "source": "HN (AI 100+)",
       "feedTopic": "AI Business",
       "weight": 1.5,
@@ -2984,7 +3012,7 @@
     {
       "title": "Show HN: Tracking HN sentiment on AI labs and their models",
       "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-      "summary": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 494 # Comments: 246",
+      "summary": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 497 # Comments: 246",
       "source": "HN (AI 100+)",
       "feedTopic": "AI Business",
       "weight": 1.5,
@@ -3012,7 +3040,7 @@
     {
       "title": "The great AI freakout is coming",
       "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
-      "summary": "Article URL: https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/ Comments URL: https://news.ycombinator.com/item?id=51022760 Points: 216 # Comments: 347",
+      "summary": "Article URL: https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/ Comments URL: https://news.ycombinator.com/item?id=51022760 Points: 218 # Comments: 347",
       "source": "HN (AI 100+)",
       "feedTopic": "AI Business",
       "weight": 1.5,
@@ -3020,20 +3048,6 @@
       "researchOnly": false,
       "date": "2026-12-23T13:24:42.000Z",
       "topic": "AI Business",
-      "importance": 7.2,
-      "isFocus": true
-    },
-    {
-      "title": "2027's creative tech trends won’t just be about AI",
-      "url": "https://www.creativebloq.com/news/thankfully-2027s-creative-tech-trends-wont-just-be-about-ai",
-      "summary": "Here's what experts think is coming.",
-      "source": "Creative Bloq",
-      "feedTopic": "Art & Creative",
-      "weight": 1.5,
-      "native": false,
-      "researchOnly": false,
-      "date": "2026-12-23T11:00:00.000Z",
-      "topic": "Art & Creative",
       "importance": 7.2,
       "isFocus": true
     },
@@ -3089,34 +3103,6 @@
       "native": true,
       "researchOnly": false,
       "date": "2026-12-22T00:00:00.000Z",
-      "topic": "AI Business",
-      "importance": 7.2,
-      "isFocus": true
-    },
-    {
-      "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
-      "url": "https://iacr.org/policy/ai_statement.html",
-      "summary": "Article URL: https://iacr.org/policy/ai_statement.html Comments URL: https://news.ycombinator.com/item?id=50998800 Points: 109 # Comments: 23",
-      "source": "HN (AI 100+)",
-      "feedTopic": "AI Business",
-      "weight": 1.5,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-21T22:56:11.000Z",
-      "topic": "AI Business",
-      "importance": 7.2,
-      "isFocus": true
-    },
-    {
-      "title": "EY study finds AI value is lost where work hasn’t been redesigned",
-      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
-      "summary": "Article URL: https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned Comments URL: https://news.ycombinator.com/item?id=50984235 Points: 343 # Comments: 226",
-      "source": "HN (AI 100+)",
-      "feedTopic": "AI Business",
-      "weight": 1.5,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-21T01:58:31.000Z",
       "topic": "AI Business",
       "importance": 7.2,
       "isFocus": true
@@ -3232,6 +3218,20 @@
       "topic": "Models & Labs",
       "importance": 7.2,
       "isFocus": false
+    },
+    {
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+      "source": "TechCrunch AI",
+      "feedTopic": "AI Business",
+      "weight": 2,
+      "native": true,
+      "researchOnly": false,
+      "date": "2026-12-27T17:00:00.000Z",
+      "topic": "AI Business",
+      "importance": 7,
+      "isFocus": true
     },
     {
       "title": "Meet Superintelligence 1: A 72.9M Reasoning Model",
@@ -3539,6 +3539,20 @@
       "date": "2026-12-21T23:59:32.000Z",
       "topic": "Models & Labs",
       "importance": 6.3,
+      "isFocus": false
+    },
+    {
+      "title": "From Full-Duplex Models to Voice Computer Use: Top 12 Voice AI Technologies of 2026",
+      "url": "https://www.marktechpost.com/2026/12/27/top-12-voice-ai-technologies-of-2026/",
+      "summary": "A field guide to 12 voice AI technologies that defined 2026, from full-duplex models to deepfake detection. Each section covers how it works, the best tools and where it breaks. The post From Full-Duplex Models to Voice Computer Use: Top 12 Voice AI Technologies of 2026 appeared first on…",
+      "source": "MarkTechPost",
+      "feedTopic": "Research",
+      "weight": 1.5,
+      "native": true,
+      "researchOnly": false,
+      "date": "2026-12-27T21:30:22.000Z",
+      "topic": "Models & Labs",
+      "importance": 6.2,
       "isFocus": false
     },
     {
