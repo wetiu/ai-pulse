@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-27T22:14:47.471Z",
-  "count": 322,
-  "focusCount": 194,
+  "generatedAt": "2026-12-28T06:25:47.618Z",
+  "count": 320,
+  "focusCount": 193,
   "topics": [
     "Game Dev",
     "Web Dev",
@@ -26,20 +26,6 @@
       "topic": "AI Business",
       "importance": 13.2,
       "isFocus": true
-    },
-    {
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
-      "source": "OpenAI",
-      "feedTopic": "Models & Labs",
-      "weight": 3,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-14T00:00:00.000Z",
-      "topic": "Models & Labs",
-      "importance": 13.2,
-      "isFocus": false
     },
     {
       "title": "Cheaper AI Agents Put Pressure on Premium Models to Prove Their Worth",
@@ -82,20 +68,6 @@
       "topic": "Models & Labs",
       "importance": 12.7,
       "isFocus": false
-    },
-    {
-      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
-      "source": "OpenAI",
-      "feedTopic": "Models & Labs",
-      "weight": 3,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-14T00:00:00.000Z",
-      "topic": "Art & Creative",
-      "importance": 12.7,
-      "isFocus": true
     },
     {
       "title": "The next generation of game development",
@@ -434,6 +406,20 @@
       "isFocus": true
     },
     {
+      "title": "Amazon Mulls Access to Meta and OpenAI Shopping Agents",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/amazon-could-open-door-to-meta-and-openai-shopping-agents/",
+      "summary": "Last week, Amazon launched a partnership with the startup artificial intelligence assistant-maker Instinct. Now, the company is considering potential agentic shopping collaborations with other, much larger partners, the Financial Times (FT) reported Friday (Dec. 25). Amazon is discussing potential…",
+      "source": "PYMNTS AI",
+      "feedTopic": "AI Business",
+      "weight": 1.5,
+      "native": true,
+      "researchOnly": false,
+      "date": "2026-12-28T00:36:09.000Z",
+      "topic": "AI Business",
+      "importance": 10.7,
+      "isFocus": true
+    },
+    {
       "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
       "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
       "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
@@ -756,20 +742,6 @@
       "isFocus": true
     },
     {
-      "title": "DeepSeek V4.1 Flash 1214 now available on AI Gateway",
-      "url": "https://vercel.com/changelog/deepseek-v4-1-flash-1214-now-available-on-ai-gateway",
-      "summary": "DeepSeek V4.1 Flash 1214 is now available on AI Gateway. The December 14 update improves coding, computer use, and multi-step agent workflows. The model supports parallel tool calls, allowing an agent to request several operations in one turn. Compared with Flash 1017, DeepSeek reports shorter…",
-      "source": "Vercel",
-      "feedTopic": "Web Dev",
-      "weight": 2,
-      "native": false,
-      "researchOnly": false,
-      "date": "2026-12-14T00:00:00.000Z",
-      "topic": "Web Dev",
-      "importance": 9.8,
-      "isFocus": true
-    },
-    {
       "title": "CVS Says AI Gives Pharmacists 1 Million Hours Back",
       "url": "https://www.pymnts.com/news/artificial-intelligence/2026/cvs-gives-pharmacists-1-million-hours-back-with-ai/",
       "summary": "Filling a prescription and paying an insurance claim both depend on trained staff checking the details. CVS Health is handing more of that work to artificial intelligence, aiming to give pharmacists more time with patients and pay providers sooner. AI now supports the pharmacy workflow for 85% of…",
@@ -800,7 +772,7 @@
     {
       "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
       "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "summary": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 1284 # Comments: 758",
+      "summary": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 1285 # Comments: 758",
       "source": "HN (AI 100+)",
       "feedTopic": "AI Business",
       "weight": 1.5,
@@ -1075,6 +1047,20 @@
       "date": "2026-12-15T00:00:00.000Z",
       "topic": "App Dev",
       "importance": 9.4,
+      "isFocus": true
+    },
+    {
+      "title": "AI debt insurance cost surges to record level",
+      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "summary": "Article URL: https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de Comments URL: https://news.ycombinator.com/item?id=51077249 Points: 213 # Comments: 150",
+      "source": "HN (AI 100+)",
+      "feedTopic": "AI Business",
+      "weight": 1.5,
+      "native": true,
+      "researchOnly": false,
+      "date": "2026-12-27T19:28:49.000Z",
+      "topic": "AI Business",
+      "importance": 9.3,
       "isFocus": true
     },
     {
@@ -1470,20 +1456,6 @@
       "isFocus": true
     },
     {
-      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-      "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
-      "source": "TechCrunch AI",
-      "feedTopic": "AI Business",
-      "weight": 2,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-21T21:35:40.000Z",
-      "topic": "AI Business",
-      "importance": 8.7,
-      "isFocus": true
-    },
-    {
       "title": "These are the Copilot skills GitHub employees use every day",
       "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
       "summary": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own. The post These are the Copilot skills GitHub employees use every day appeared first on The GitHub Blog .",
@@ -1808,7 +1780,7 @@
     {
       "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
       "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "summary": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 306 # Comments: 220",
+      "summary": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 390 # Comments: 302",
       "source": "HN (AI 100+)",
       "feedTopic": "AI Business",
       "weight": 1.5,
@@ -1822,7 +1794,7 @@
     {
       "title": "Intel GPU D270: Software Ready for Evolving AI Models",
       "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-      "summary": "Article URL: https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html Comments URL: https://news.ycombinator.com/item?id=51070459 Points: 137 # Comments: 66",
+      "summary": "Article URL: https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html Comments URL: https://news.ycombinator.com/item?id=51070459 Points: 143 # Comments: 73",
       "source": "HN (AI 100+)",
       "feedTopic": "AI Business",
       "weight": 1.5,
@@ -1899,20 +1871,6 @@
       "native": true,
       "researchOnly": false,
       "date": "2026-12-23T00:36:26.000Z",
-      "topic": "AI Business",
-      "importance": 8.4,
-      "isFocus": true
-    },
-    {
-      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "url": "https://mistral.ai/news/mistral-discovery/",
-      "summary": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 1594 # Comments: 337",
-      "source": "HN (AI 100+)",
-      "feedTopic": "AI Business",
-      "weight": 1.5,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-22T15:58:09.000Z",
       "topic": "AI Business",
       "importance": 8.4,
       "isFocus": true
@@ -2226,6 +2184,20 @@
       "isFocus": true
     },
     {
+      "title": "Muse Realtime Voice 1.0 now available on AI Gateway",
+      "url": "https://vercel.com/changelog/muse-realtime-voice-1-0-now-available-on-ai-gateway",
+      "summary": "Muse Realtime Voice 1.0 from Meta is now available on AI Gateway. The speech-to-speech model handles voice conversations and transcribes both sides. It can keep the conversation going while your application looks up data, runs actions, or calls another model. The model supports: Asynchronous…",
+      "source": "Vercel",
+      "feedTopic": "Web Dev",
+      "weight": 2,
+      "native": false,
+      "researchOnly": false,
+      "date": "2026-12-17T00:00:00.000Z",
+      "topic": "Web Dev",
+      "importance": 8.2,
+      "isFocus": true
+    },
+    {
       "title": "Epic Games COO says Grand Theft Auto 6's features are not out of reach of AI",
       "url": "https://www.gamesindustry.biz/epic-games-cco-says-grand-theft-auto-6s-features-are-not-out-of-reach-of-ai",
       "summary": "Epic Games chief operating officer Daniel Vogel has said that none of the features in Grand Theft Auto 6 are out of reach of AI. Read more",
@@ -2534,6 +2506,20 @@
       "isFocus": false
     },
     {
+      "title": "Musk Says AI That Outperforms Humans Could Arrive in 2027",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/musk-says-ai-that-outperforms-humans-could-arrive-in-2027/",
+      "summary": "Elon Musk says artificial intelligence could surpass humans in every field in 2027. “Digital super intelligence will exceed almost all (maybe all) humans at everything in 2027,” the world’s richest person wrote in a post on his X social media platform Friday (Dec. 25). His post was in response to…",
+      "source": "PYMNTS AI",
+      "feedTopic": "AI Business",
+      "weight": 1.5,
+      "native": true,
+      "researchOnly": false,
+      "date": "2026-12-28T01:19:15.000Z",
+      "topic": "AI Business",
+      "importance": 7.6,
+      "isFocus": true
+    },
+    {
       "title": "China’s MiniMax is using its most advanced frontier model to enhance domestic chip design",
       "url": "https://siliconangle.com/2026/12/24/chinas-minimax-is-using-its-most-advanced-frontier-model-to-enhance-domestic-chip-design/",
       "summary": "Leading Chinese artificial intelligence model maker MiniMax Group Inc. said today it’s going to collaborate with four domestic electronic design automation software firms to try to enhance their software with AI. The move comes as China seeks ways to accelerate progress in its chipmaking industry…",
@@ -2641,34 +2627,6 @@
       "native": true,
       "researchOnly": false,
       "date": "2026-12-23T01:12:04.000Z",
-      "topic": "AI Business",
-      "importance": 7.6,
-      "isFocus": true
-    },
-    {
-      "title": "AI Gives Choice Hotels a 27% Lift in Group Revenue",
-      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/ai-gives-choice-hotels-a-27-lift-in-group-revenue/",
-      "summary": "Many economy and midscale hotels don’t have a sales team to chase group bookings. Choice Hotels International is using artificial intelligence to help them compete for that business. The company’s EasyBid tool, which helps hotels respond to requests from businesses, sports teams and wedding…",
-      "source": "PYMNTS AI",
-      "feedTopic": "AI Business",
-      "weight": 1.5,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-23T00:52:24.000Z",
-      "topic": "AI Business",
-      "importance": 7.6,
-      "isFocus": true
-    },
-    {
-      "title": "Incoming Congress Poised to Put Prerelease Safety Testing at Top of AI Agenda",
-      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/incoming-congress-poised-to-put-prerelease-safety-testing-at-top-of-ai-agenda/",
-      "summary": "Prerelease safety testing is likely to top the agenda of potential artificial intelligence regulations to be considered by the incoming Congress, which will be led by Democrats, Reuters reported Tuesday (Dec. 22). Lawmakers of both parties as well as leading technology companies have proposed a…",
-      "source": "PYMNTS AI",
-      "feedTopic": "AI Business",
-      "weight": 1.5,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-23T00:19:08.000Z",
       "topic": "AI Business",
       "importance": 7.6,
       "isFocus": true
@@ -2828,6 +2786,20 @@
       "isFocus": false
     },
     {
+      "title": "Things AI won't do in 2027",
+      "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+      "summary": "Article URL: https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027 Comments URL: https://news.ycombinator.com/item?id=51077159 Points: 107 # Comments: 98",
+      "source": "HN (AI 100+)",
+      "feedTopic": "AI Business",
+      "weight": 1.5,
+      "native": true,
+      "researchOnly": false,
+      "date": "2026-12-27T19:18:59.000Z",
+      "topic": "AI Business",
+      "importance": 7.2,
+      "isFocus": true
+    },
+    {
       "title": "2026 was the year AI finally became a PR disaster for brands",
       "url": "https://www.creativebloq.com/news/2026-was-the-year-ai-finally-became-a-pr-disaster-for-brands",
       "summary": "No wonder brands are moving back towards human creativity.",
@@ -2844,7 +2816,7 @@
     {
       "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
       "url": "https://www.nippon.com/en/articles/-/58275",
-      "summary": "Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Points: 469 # Comments: 239",
+      "summary": "Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Points: 541 # Comments: 266",
       "source": "HN (AI 100+)",
       "feedTopic": "AI Business",
       "weight": 1.5,
@@ -2858,7 +2830,7 @@
     {
       "title": "US bill would require identity checks to download certain AI models",
       "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
-      "summary": "Article URL: https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models Comments URL: https://news.ycombinator.com/item?id=51068225 Points: 136 # Comments: 73",
+      "summary": "Article URL: https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models Comments URL: https://news.ycombinator.com/item?id=51068225 Points: 136 # Comments: 75",
       "source": "HN (AI 100+)",
       "feedTopic": "AI Business",
       "weight": 1.5,
@@ -2872,7 +2844,7 @@
     {
       "title": "Ask HN: How are you hoping to build a business in the AI era?",
       "url": "https://news.ycombinator.com/item?id=51063812",
-      "summary": "Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the solo hacker out there? Comments URL: https://news.ycombinator.com/item?id=51063812 Points: 211 # Comments: 347",
+      "summary": "Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the solo hacker out there? Comments URL: https://news.ycombinator.com/item?id=51063812 Points: 219 # Comments: 359",
       "source": "HN (AI 100+)",
       "feedTopic": "AI Business",
       "weight": 1.5,
@@ -2900,7 +2872,7 @@
     {
       "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
       "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-      "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 1163 # Comments: 460",
+      "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 1179 # Comments: 467",
       "source": "HN (AI 100+)",
       "feedTopic": "AI Business",
       "weight": 1.5,
@@ -2984,7 +2956,7 @@
     {
       "title": "Open-source AI backers are organizing for a Washington fight",
       "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "summary": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 2003 # Comments: 736",
+      "summary": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 2006 # Comments: 737",
       "source": "HN (AI 100+)",
       "feedTopic": "AI Business",
       "weight": 1.5,
@@ -3040,7 +3012,7 @@
     {
       "title": "The great AI freakout is coming",
       "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
-      "summary": "Article URL: https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/ Comments URL: https://news.ycombinator.com/item?id=51022760 Points: 218 # Comments: 347",
+      "summary": "Article URL: https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/ Comments URL: https://news.ycombinator.com/item?id=51022760 Points: 218 # Comments: 348",
       "source": "HN (AI 100+)",
       "feedTopic": "AI Business",
       "weight": 1.5,
@@ -3206,18 +3178,18 @@
       "isFocus": false
     },
     {
-      "title": "How teams across MIXI build software with Codex",
-      "url": "https://openai.com/business/customer-stories/mixi-codex",
-      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
-      "source": "OpenAI",
-      "feedTopic": "Models & Labs",
-      "weight": 3,
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.",
+      "source": "TechCrunch AI",
+      "feedTopic": "AI Business",
+      "weight": 2,
       "native": true,
       "researchOnly": false,
-      "date": "2026-12-14T00:00:00.000Z",
-      "topic": "Models & Labs",
-      "importance": 7.2,
-      "isFocus": false
+      "date": "2026-12-27T22:15:00.000Z",
+      "topic": "AI Business",
+      "importance": 7,
+      "isFocus": true
     },
     {
       "title": "Asia-Pacific ends 2026 on high cyber alert",
@@ -3341,6 +3313,20 @@
       "native": true,
       "researchOnly": false,
       "date": "2026-12-14T18:00:00.000Z",
+      "topic": "Models & Labs",
+      "importance": 6.8,
+      "isFocus": false
+    },
+    {
+      "title": "Preserving human understanding in the age of superintelligence",
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+      "source": "OpenAI",
+      "feedTopic": "Models & Labs",
+      "weight": 3,
+      "native": true,
+      "researchOnly": false,
+      "date": "2026-12-14T12:00:00.000Z",
       "topic": "Models & Labs",
       "importance": 6.8,
       "isFocus": false
@@ -3528,6 +3514,20 @@
       "isFocus": false
     },
     {
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "source": "OpenAI",
+      "feedTopic": "Models & Labs",
+      "weight": 3,
+      "native": true,
+      "researchOnly": false,
+      "date": "2026-12-15T18:00:00.000Z",
+      "topic": "Models & Labs",
+      "importance": 6.4,
+      "isFocus": false
+    },
+    {
       "title": "Quoting Artificial Analysis",
       "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
       "summary": "<blockquote cite= https://twitter.com/artificialanlys/status/2135099265554997386 ><p>Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2</p> <p>Claude Opus…",
@@ -3710,6 +3710,20 @@
       "isFocus": true
     },
     {
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "source": "OpenAI",
+      "feedTopic": "Models & Labs",
+      "weight": 3,
+      "native": true,
+      "researchOnly": false,
+      "date": "2026-12-21T06:00:00.000Z",
+      "topic": "Models & Labs",
+      "importance": 6,
+      "isFocus": false
+    },
+    {
       "title": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
       "url": "https://latent.space/p/dyno/",
       "summary": "What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an experiment. Sam and Adrian Veres were roommates long before they were cofounders. At Dyno Therapeutics, they’ve spent years on a decept...",
@@ -3736,20 +3750,6 @@
       "topic": "Models & Labs",
       "importance": 6,
       "isFocus": false
-    },
-    {
-      "title": "GPT-6.3 Astra 🚀, Inkling 2 Mini base 🧠, abc conjecture 📐",
-      "url": "https://tldr.tech/ai/2026-12-14",
-      "summary": "",
-      "source": "TLDR AI",
-      "feedTopic": "AI Business",
-      "weight": 1.5,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-14T00:00:00.000Z",
-      "topic": "AI Business",
-      "importance": 6,
-      "isFocus": true
     },
     {
       "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
@@ -4491,34 +4491,6 @@
       "date": "2026-12-27T05:43:54.000Z",
       "topic": "Research",
       "importance": 3.5,
-      "isFocus": false
-    },
-    {
-      "title": "Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore",
-      "url": "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/",
-      "summary": "SnapLogic built SLIM (SnapLogic Intelligent Modernizer), an AI-powered ETL and legacy-migration tool on Amazon Bedrock AgentCore that automates the full five-phase migration lifecycle. Learn how a managed agent runtime let SnapLogic cut migration costs by up to 80% and go from concept to production…",
-      "source": "AWS ML Blog",
-      "feedTopic": "Models & Labs",
-      "weight": 1.5,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-21T19:48:44.000Z",
-      "topic": "Models & Labs",
-      "importance": 3.4,
-      "isFocus": false
-    },
-    {
-      "title": "From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock",
-      "url": "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock/",
-      "summary": "Nice One, a leading beauty and personal care ecommerce platform in Saudi Arabia, replaced keyword search with AI-powered semantic search on Amazon Bedrock and Amazon OpenSearch Service. See how the team built intent-aware Arabic search, the pragmatic engineering choices they made, and the results…",
-      "source": "AWS ML Blog",
-      "feedTopic": "Models & Labs",
-      "weight": 1.5,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-22T23:03:22.000Z",
-      "topic": "Models & Labs",
-      "importance": 3,
       "isFocus": false
     }
   ]
