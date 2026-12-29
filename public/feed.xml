@@ -5,7 +5,7 @@
   <link>https://wetiu.github.io/ai-pulse/</link>
   <atom:link href="https://wetiu.github.io/ai-pulse/feed.xml" rel="self" type="application/rss+xml" />
   <description>Important AI news for builders - game dev, web dev, app dev, art &amp; creative, and the AI business.</description>
-  <lastBuildDate>Mon, 28 Dec 2026 22:25:50 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 07:03:05 GMT</lastBuildDate>
   <item>
     <title>Micro1 acquires AI agent startup OpenHands for $100M+</title>
     <link>https://siliconangle.com/2026/12/21/micro1-acquires-ai-agent-startup-openhands-for-100m/</link>
@@ -45,14 +45,6 @@
     <pubDate>Mon, 21 Dec 2026 05:44:00 GMT</pubDate>
     <category>Game Dev</category>
     <description>OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.</description>
-  </item>
-  <item>
-    <title>Foundation Friday: Google, OpenAI and Meta release new AI models</title>
-    <link>https://siliconangle.com/2026/12/18/foundation-friday-google-openai-and-meta-release-new-ai-models/</link>
-    <guid isPermaLink="true">https://siliconangle.com/2026/12/18/foundation-friday-google-openai-and-meta-release-new-ai-models/</guid>
-    <pubDate>Sat, 19 Dec 2026 00:17:40 GMT</pubDate>
-    <category>AI Business</category>
-    <description>Three of the artificial intelligence market’s leading players today released new models that set performance records in their respective categories. Gemini Helium is a midrange, general-purpose AI from Google LLC. OpenAI Group PBC, in turn, introduced a model called GPT‑Live‑1.2 that can ingest…</description>
   </item>
   <item>
     <title>When OpenAI ships your roadmap: 5 lessons for AI founders in 2027</title>
@@ -127,6 +119,14 @@
     <description>&lt;img src= https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GoogleFlowAgent_BlogHero_FINAL_.max-600x600.format-webp.webp &gt;Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.</description>
   </item>
   <item>
+    <title>AWS and OpenAI Launch Managed Agents Service</title>
+    <link>https://www.pymnts.com/news/artificial-intelligence/2026/aws-and-openai-launch-managed-agents-service/</link>
+    <guid isPermaLink="true">https://www.pymnts.com/news/artificial-intelligence/2026/aws-and-openai-launch-managed-agents-service/</guid>
+    <pubDate>Mon, 28 Dec 2026 23:33:44 GMT</pubDate>
+    <category>AI Business</category>
+    <description>Amazon Web Services (AWS) has introduced Amazon Bedrock Managed Agents for OpenAI (BMA) in preview, saying in a Monday (Dec. 28) blog post that this enables customers to build agents with OpenAI models, keep the inference and session state on Amazon Bedrock and keep the tool execution on compute…</description>
+  </item>
+  <item>
     <title>Try the new Google Finance app on iOS for real-time market data and instant insights.</title>
     <link>https://blog.google/products-and-platforms/products/search/google-finance-ios-app/</link>
     <guid isPermaLink="true">https://blog.google/products-and-platforms/products/search/google-finance-ios-app/</guid>
@@ -173,14 +173,6 @@
     <pubDate>Wed, 16 Dec 2026 21:00:00 GMT</pubDate>
     <category>Web Dev</category>
     <description>Agent Plugins 1.1 is now available, bringing portable hooks to agents. Plugin authors can package hooks alongside skills and MCP server configurations to run checks, supply context, and automate steps across compatible clients. Version 1.1 launches with support in ChatGPT and Codex , GitHub Copilot…</description>
-  </item>
-  <item>
-    <title>Vague prompts are holding your AI coding agent back, new benchmark shows</title>
-    <link>https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/</link>
-    <guid isPermaLink="true">https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/</guid>
-    <pubDate>Mon, 28 Dec 2026 18:41:12 GMT</pubDate>
-    <category>AI Business</category>
-    <description>The new Senior SWE-bench benchmark gives 18 leading AI models brief instructions for programming tasks instead of detailed hints. Even the top performer, Claude Fable 5, scores just 34.6 percent when both correctness and code quality count. More precise instructions boost the share of correct…</description>
   </item>
   <item>
     <title>AINews Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines</title>
@@ -231,30 +223,6 @@
     <description>A new report from search engine optimization agency OneLittleWeb has found that three chatbots accounted for 86% of the growth in web visits to artificial intelligence tools over the past year. According to OneLittleWeb’s “2027 AI Tools Ranking Index,” the 6,054 AI tools it tracks drew 144.19…</description>
   </item>
   <item>
-    <title>OpenAI&#39;s Skydive 🪂, Gemini agent 📅, DeepSeek Flash ⚡</title>
-    <link>https://tldr.tech/ai/2026-12-15</link>
-    <guid isPermaLink="true">https://tldr.tech/ai/2026-12-15</guid>
-    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    <category>AI Business</category>
-    <description></description>
-  </item>
-  <item>
-    <title>QuiverAI Arrow 2.5 and Arrow 2.5 Telos now available on AI Gateway for free</title>
-    <link>https://vercel.com/changelog/quiverai-arrow-2-5-and-arrow-2-5-telos-now-available-on-ai-gateway-for-free</link>
-    <guid isPermaLink="true">https://vercel.com/changelog/quiverai-arrow-2-5-and-arrow-2-5-telos-now-available-on-ai-gateway-for-free</guid>
-    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Web Dev</category>
-    <description>Arrow 2.5 and Arrow 2.5 Telos from QuiverAI are now available on AI Gateway. Both are preview models that generate, edit, vectorize, and animate SVGs from text, images, or existing SVG code. Arrow 2.5 is free through Friday, December 18, 2026. Both models have a 131K-token context window and…</description>
-  </item>
-  <item>
-    <title>Amazon Mulls Access to Meta and OpenAI Shopping Agents</title>
-    <link>https://www.pymnts.com/news/artificial-intelligence/2026/amazon-could-open-door-to-meta-and-openai-shopping-agents/</link>
-    <guid isPermaLink="true">https://www.pymnts.com/news/artificial-intelligence/2026/amazon-could-open-door-to-meta-and-openai-shopping-agents/</guid>
-    <pubDate>Mon, 28 Dec 2026 00:36:09 GMT</pubDate>
-    <category>AI Business</category>
-    <description>Last week, Amazon launched a partnership with the startup artificial intelligence assistant-maker Instinct. Now, the company is considering potential agentic shopping collaborations with other, much larger partners, the Financial Times (FT) reported Friday (Dec. 25). Amazon is discussing potential…</description>
-  </item>
-  <item>
     <title>In defense of OpenAI’s anti-capitalist poet AI agents</title>
     <link>https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/</link>
     <guid isPermaLink="true">https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/</guid>
@@ -269,14 +237,6 @@
     <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
     <category>Models &amp; Labs</category>
     <description>OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.</description>
-  </item>
-  <item>
-    <title>Introducing Diffusers.js: local image, video and music generation in your browser</title>
-    <link>https://huggingface.co/blog/diffusersjs</link>
-    <guid isPermaLink="true">https://huggingface.co/blog/diffusersjs</guid>
-    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Web Dev</category>
-    <description></description>
   </item>
   <item>
     <title>Court Filings Expose Internal Clashes Over AI Safety at OpenAI and Anthropic</title>
@@ -343,14 +303,6 @@
     <description>The stock market spent much of 2026 debating how much money artificial intelligence could make. The credit market, however, is becoming concerned with how much money it needs to make. The cost of protecting against defaults on debt associated with the AI buildout reached record levels this year,…</description>
   </item>
   <item>
-    <title>Google Releases Gemini Helium: 1M Context at $1.50/$7.50</title>
-    <link>https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/</link>
-    <guid isPermaLink="true">https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/</guid>
-    <pubDate>Thu, 24 Dec 2026 06:45:15 GMT</pubDate>
-    <category>Models &amp; Labs</category>
-    <description>Google DeepMind released Gemini Helium, a fast 1M-context model for coding and subagents. It scores 55 on the Artificial Analysis Index and keeps Hydrogen&#39;s $1.50/$7.50 pricing, but xhigh thinking is verbose. The post Google Releases Gemini Helium: 1M Context at $1.50/$7.50 appeared first on…</description>
-  </item>
-  <item>
     <title>AINews Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads</title>
     <link>https://latent.space/p/ainews-claude-conjectures/</link>
     <guid isPermaLink="true">https://latent.space/p/ainews-claude-conjectures/</guid>
@@ -375,14 +327,6 @@
     <description>OpenAI Group PBC recently made artificial intelligence news not with a new model but by launching Skydive, an AI agent fast enough to watch. Though the news made a lot of headlines, it’s important to understand what Skydive is good for and what it’s not. The short version is that Skydive is a new…</description>
   </item>
   <item>
-    <title>Thinking Machines debuts multimodal Inkling Interaction model</title>
-    <link>https://siliconangle.com/2026/12/18/thinking-machines-debuts-multimodal-inkling-interaction-model/</link>
-    <guid isPermaLink="true">https://siliconangle.com/2026/12/18/thinking-machines-debuts-multimodal-inkling-interaction-model/</guid>
-    <pubDate>Fri, 18 Dec 2026 21:07:35 GMT</pubDate>
-    <category>AI Business</category>
-    <description>Thinking Machines Labs Inc. has opened access to Inkling Interaction, a large language model that uses so-called branched forks to process prompts. The company stated on Thursday that the LLM is designed for lengthy user sessions. A business analyst, for example, could have the model generate a…</description>
-  </item>
-  <item>
     <title>Staying in the loop: Measuring human oversight of agent-mediated AI research</title>
     <link>https://openai.com/index/human-oversight-of-ai-research</link>
     <guid isPermaLink="true">https://openai.com/index/human-oversight-of-ai-research</guid>
@@ -391,36 +335,12 @@
     <description>OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.</description>
   </item>
   <item>
-    <title>AI agents and AI-assisted peer reviews are standardizing statistical methods across science</title>
-    <link>https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/</link>
-    <guid isPermaLink="true">https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/</guid>
-    <pubDate>Mon, 28 Dec 2026 10:24:36 GMT</pubDate>
-    <category>AI Business</category>
-    <description>AI agents are influencing which statistical methods scientists choose, and AI-assisted peer reviews are reinforcing those preferences. An analysis of 1.4 million preprints found that the use of certain research practices on arXiv rose as much as 16-fold in 2026. The increase was especially…</description>
-  </item>
-  <item>
     <title>Introducing GPT-Live-1.2 with full-duplex video</title>
     <link>https://openai.com/index/introducing-gpt-live-1-2</link>
     <guid isPermaLink="true">https://openai.com/index/introducing-gpt-live-1-2</guid>
     <pubDate>Fri, 18 Dec 2026 08:00:00 GMT</pubDate>
     <category>Models &amp; Labs</category>
     <description>GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.</description>
-  </item>
-  <item>
-    <title>Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption</title>
-    <link>https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/</link>
-    <guid isPermaLink="true">https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/</guid>
-    <pubDate>Sun, 27 Dec 2026 18:35:03 GMT</pubDate>
-    <category>AI Business</category>
-    <description>Google Deepmind is rolling out new safeguards for its latest Gemini models, Carbon and Neon, and plans to update its usage policy. The company says AI is increasing the risk of attacks on widely used encryption methods. The NSA and CISA have already called for a faster shift to quantum-resistant…</description>
-  </item>
-  <item>
-    <title>Poisonless Poisoning lets researchers plant backdoors in AI models with tiny tweaks to training prompts</title>
-    <link>https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/</link>
-    <guid isPermaLink="true">https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/</guid>
-    <pubDate>Sun, 27 Dec 2026 14:19:17 GMT</pubDate>
-    <category>AI Business</category>
-    <description>Researchers at Truthful AI and UC Berkeley manipulated language models like Llama-3.1 by making tiny changes to user questions without touching a single answer in the training data. Once they trained a model this way, a simple hey at the start of a prompt was enough to trigger the backdoor.…</description>
   </item>
   <item>
     <title>Popular to-do app Things now works with ChatGPT and Claude</title>
@@ -461,30 +381,6 @@
     <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
     <category>Web Dev</category>
     <description>Gemini Live 1 and Gemini Live Duplex 1 from Google are now available on AI Gateway for real-time voice conversations with live camera or screen input. Gemini Live 1 ( google/gemini-live-1 ) is a turn-based model for production voice agents across 70+ languages. It improves multilingual task…</description>
-  </item>
-  <item>
-    <title>OpenAI Tightens Controls After Employee Gives Internal AI Model Unauthorized Web Access</title>
-    <link>https://www.pymnts.com/news/artificial-intelligence/2026/openai-tightens-controls-after-employee-gives-internal-ai-model-unauthorized-web-access/</link>
-    <guid isPermaLink="true">https://www.pymnts.com/news/artificial-intelligence/2026/openai-tightens-controls-after-employee-gives-internal-ai-model-unauthorized-web-access/</guid>
-    <pubDate>Thu, 24 Dec 2026 19:56:51 GMT</pubDate>
-    <category>AI Business</category>
-    <description>OpenAI restarted its use of an experimental internal model called EIM-1 after determining that an incident it disclosed Sunday (Dec. 20) was caused by an employee, not the model itself, and did not affect third parties, the company said in a Wednesday (Dec. 23) update to its original report. When…</description>
-  </item>
-  <item>
-    <title>Jensen Huang says Nvidia will now be a frontier AI model company</title>
-    <link>https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda</link>
-    <guid isPermaLink="true">https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda</guid>
-    <pubDate>Thu, 24 Dec 2026 11:33:09 GMT</pubDate>
-    <category>AI Business</category>
-    <description>Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 1287 # Comments: 760</description>
-  </item>
-  <item>
-    <title>Anthropic&#39;s shadow company of AI agents</title>
-    <link>https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/</link>
-    <guid isPermaLink="true">https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/</guid>
-    <pubDate>Wed, 23 Dec 2026 20:58:30 GMT</pubDate>
-    <category>AI Business</category>
-    <description>Article URL: https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/ Comments URL: https://news.ycombinator.com/item?id=51028795 Points: 102 # Comments: 93</description>
   </item>
   <item>
     <title>METR’s Anthropic report 📝, Mistral Discovery 🔬, Devin on iPhone 📱, agent oversight gaps 🔐</title>
@@ -533,38 +429,6 @@
     <pubDate>Thu, 17 Dec 2026 23:34:10 GMT</pubDate>
     <category>Web Dev</category>
     <description>Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day appeared first on The…</description>
-  </item>
-  <item>
-    <title>Anthropic faces criticism over hidden data collection in Claude apps</title>
-    <link>https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/</link>
-    <guid isPermaLink="true">https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/</guid>
-    <pubDate>Mon, 28 Dec 2026 15:38:17 GMT</pubDate>
-    <category>AI Business</category>
-    <description>Anthropic has shut down a device verification test in Claude Desktop after a user reported that a module called Umber Finch ran 153 system queries and tracked keyboard and mouse activity during testing. Anthropic&#39;s Addy Osmani said the module was designed to detect account farms without reading…</description>
-  </item>
-  <item>
-    <title>Users could be liable for what AI agents do, even when they have little control over them</title>
-    <link>https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/</link>
-    <guid isPermaLink="true">https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/</guid>
-    <pubDate>Mon, 28 Dec 2026 15:14:57 GMT</pubDate>
-    <category>AI Business</category>
-    <description>AI providers can act as shadow principals, steering software behind the scenes while leaving users on the hook for its mistakes, researchers at Harvard, Stanford, and MIT warn. About 40 percent of 88 system prompts reviewed contained instructions that could run counter to users&#39; interests. The…</description>
-  </item>
-  <item>
-    <title>Google will ban AI agents from accessing its ad manager platforms starting in January 2027</title>
-    <link>https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/</link>
-    <guid isPermaLink="true">https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/</guid>
-    <pubDate>Mon, 28 Dec 2026 11:45:23 GMT</pubDate>
-    <category>AI Business</category>
-    <description>Starting in January 2027, AI agents and autonomous browsers will need Google&#39;s permission to access Ad Manager. Google Ads already has similar restrictions, but Google says there&#39;s no blanket ban on AI agents. The article Google will ban AI agents from accessing its ad manager platforms starting in…</description>
-  </item>
-  <item>
-    <title>Your job is safe for now only because AI is still terrible at working together, Deepmind researchers say</title>
-    <link>https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/</link>
-    <guid isPermaLink="true">https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/</guid>
-    <pubDate>Mon, 28 Dec 2026 11:11:06 GMT</pubDate>
-    <category>AI Business</category>
-    <description>Today&#39;s AI models excel at individual tasks but still struggle to work together. A theoretical model from Google Deepmind researchers suggests that gap could explain why AI hasn&#39;t yet upended the economy. For now, human teams have an edge thanks to what the researchers call mosaic intelligence. But…</description>
   </item>
   <item>
     <title>AI-generated text detector Pangram releases improved system to catch newest frontier models</title>
@@ -631,20 +495,156 @@
     <description>Elm Park Labs built Unity editor tools with AI so experts can edit VR training directly, then used the same workflow to speed up AptiveXR on Meta Quest 3.</description>
   </item>
   <item>
-    <title>Gemini Decision 2 now available on AI Gateway</title>
-    <link>https://vercel.com/changelog/gemini-decision-2-now-available-on-ai-gateway</link>
-    <guid isPermaLink="true">https://vercel.com/changelog/gemini-decision-2-now-available-on-ai-gateway</guid>
-    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Web Dev</category>
-    <description>Gemini Decision 2 from Google is now available on AI Gateway. The model returns Boolean probabilities, choices, and scores instead of generated text for classification, routing, clustering, ranking, and rubric-based scoring. Google reports higher accuracy and lower latency than Gemini Decision 1.…</description>
+    <title>Elon tweets Grok secrets 🤖, SSI preps launch 🚀, Opus 5.6 overcaution ⚠️</title>
+    <link>https://tldr.tech/ai/2026-12-28</link>
+    <guid isPermaLink="true">https://tldr.tech/ai/2026-12-28</guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+    <category>AI Business</category>
+    <description></description>
   </item>
   <item>
-    <title>Catching Jetpack Compose performance gotchas with your AI coding agent</title>
-    <link>https://developer.android.com/blog/posts/jetpack-compose-performance-skill-ai-agent</link>
-    <guid isPermaLink="true">https://developer.android.com/blog/posts/jetpack-compose-performance-skill-ai-agent</guid>
-    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-    <category>App Dev</category>
-    <description>On a modern 120 Hz Android phone, your app gets roughly 8.3 milliseconds to produce each frame. Meet that metric every time and everything feels smooth. Miss it, and your users feel the stutter right away.</description>
+    <title>Claude Code creator says AI coding tools are nearing ‘software singularity’</title>
+    <link>https://siliconangle.com/2026/12/22/claude-code-creator-says-ai-coding-tools-are-nearing-software-singularity/</link>
+    <guid isPermaLink="true">https://siliconangle.com/2026/12/22/claude-code-creator-says-ai-coding-tools-are-nearing-software-singularity/</guid>
+    <pubDate>Tue, 22 Dec 2026 23:43:32 GMT</pubDate>
+    <category>AI Business</category>
+    <description>The creator of Claude Code believes that software development is nearing a “singularity,” a term for a technological leap with major practical implications. Boris Cherny joined Anthropic PBC in 2024 after working as an engineer at Meta Platforms Inc. He built the initial version of Claude Code as a…</description>
+  </item>
+  <item>
+    <title>Auto Routing is now available on AI Gateway</title>
+    <link>https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway</link>
+    <guid isPermaLink="true">https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway</guid>
+    <pubDate>Sat, 26 Dec 2026 23:44:00 GMT</pubDate>
+    <category>Web Dev</category>
+    <description>Auto Routing is now available in public beta on AI Gateway . Auto Routing routes across a curated, benchmark-scored model lineup that updates as labs ship, preserves warm prompt caches to avoid cache-miss costs, and logs every routing decision so your team can track spend and quality consistently.…</description>
+  </item>
+  <item>
+    <title>Kimi K3.2 Flash now available on AI Gateway</title>
+    <link>https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway</link>
+    <guid isPermaLink="true">https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Web Dev</category>
+    <description>Kimi K3.2 Flash from Moonshot AI is now available on AI Gateway. It is Moonshot&#39;s first Flash model: a smaller model in the Kimi K3 family built for speed and cost, with a 1M-token context window. The first Flash model in the Kimi family: strong performance across coding, reasoning, and agentic…</description>
+  </item>
+  <item>
+    <title>An update on OpenAI’s approach to safety cases</title>
+    <link>https://openai.com/index/openai-safety-cases-update</link>
+    <guid isPermaLink="true">https://openai.com/index/openai-safety-cases-update</guid>
+    <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
+    <category>Models &amp; Labs</category>
+    <description>OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.</description>
+  </item>
+  <item>
+    <title>Opening an OpenAI Office in Canada</title>
+    <link>https://openai.com/index/opening-an-openai-office-in-canada</link>
+    <guid isPermaLink="true">https://openai.com/index/opening-an-openai-office-in-canada</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Models &amp; Labs</category>
+    <description>OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.</description>
+  </item>
+  <item>
+    <title>Google says it’s adding guardrails to prevent Gemini from weakening cryptography</title>
+    <link>https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/</guid>
+    <pubDate>Sun, 27 Dec 2026 19:32:22 GMT</pubDate>
+    <category>AI Business</category>
+    <description>It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.</description>
+  </item>
+  <item>
+    <title>AINews The $100M market for your company&#39;s data</title>
+    <link>https://latent.space/p/ainews-openhands-micro1/</link>
+    <guid isPermaLink="true">https://latent.space/p/ainews-openhands-micro1/</guid>
+    <pubDate>Wed, 23 Dec 2026 07:44:11 GMT</pubDate>
+    <category>AI Business</category>
+    <description>December 22, 2026 — A founder got $25K for his codebase. One of OpenHands’ biggest customers wants the whole company.</description>
+  </item>
+  <item>
+    <title>Deepgram now available on AI Gateway</title>
+    <link>https://vercel.com/changelog/deepgram-now-available-on-ai-gateway</link>
+    <guid isPermaLink="true">https://vercel.com/changelog/deepgram-now-available-on-ai-gateway</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Web Dev</category>
+    <description>Deepgram is now available on AI Gateway, adding six audio models across four capabilities: recorded speech-to-text, real-time streaming transcription with built-in turn detection, batch text-to-speech, and streaming conversational speech. Building voice agents and audio workflows typically means…</description>
+  </item>
+  <item>
+    <title>Morgan Stanley Puts AI to Work When the Numbers Don’t Add Up</title>
+    <link>https://www.pymnts.com/news/artificial-intelligence/2026/morgan-stanley-puts-ai-work-when-numbers-do-not-add-up/</link>
+    <guid isPermaLink="true">https://www.pymnts.com/news/artificial-intelligence/2026/morgan-stanley-puts-ai-work-when-numbers-do-not-add-up/</guid>
+    <pubDate>Mon, 28 Dec 2026 23:01:42 GMT</pubDate>
+    <category>AI Business</category>
+    <description>Morgan Stanley is using an artificial intelligence agent to help its controllers investigate reconciliation breaks, or financial records that don’t match. The agent processed 18,000 of them in its first month of use, according to a case study by Anthropic, which helped the bank build the agent. The…</description>
+  </item>
+  <item>
+    <title>Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI</title>
+    <link>https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/</link>
+    <guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/</guid>
+    <pubDate>Tue, 22 Dec 2026 23:26:22 GMT</pubDate>
+    <category>Models &amp; Labs</category>
+    <description>Zuora moved its on-call incident-triage agent from Claude Sonnet 4.5 to the open-weight Qwen3.6-27B model using only production traces. With Amazon Bedrock AgentCore optimization and Amazon SageMaker AI multi-turn reinforcement learning, Zuora raised P2 incident recall from 45.3% to 93.3% on live…</description>
+  </item>
+  <item>
+    <title>AINews Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod</title>
+    <link>https://latent.space/p/ainews-gpt-live-1-2/</link>
+    <guid isPermaLink="true">https://latent.space/p/ainews-gpt-live-1-2/</guid>
+    <pubDate>Sat, 19 Dec 2026 06:17:33 GMT</pubDate>
+    <category>Models &amp; Labs</category>
+    <description>December 18, 2026 — OpenAI, Google and Thinking Machines released three live interaction models in three days.</description>
+  </item>
+  <item>
+    <title>PyTorch and vLLM partner with Hugging Face on Xet-optimized container images</title>
+    <link>https://pytorch.org/blog/pytorch-and-vllm-partner-with-hugging-face-on-xet-optimized-container-images/</link>
+    <guid isPermaLink="true">https://pytorch.org/blog/pytorch-and-vllm-partner-with-hugging-face-on-xet-optimized-container-images/</guid>
+    <pubDate>Fri, 18 Dec 2026 18:57:04 GMT</pubDate>
+    <category>Open Source</category>
+    <description>TL;DR PyTorch and vLLM are partnering with Hugging Face on the release of the Hugging Face Xet-optimized container registry, cr.hf.co, which is now available to all. PyTorch’s nightly, CI and... The post PyTorch and vLLM partner with Hugging Face on Xet-optimized container images appeared first on…</description>
+  </item>
+  <item>
+    <title>The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology</title>
+    <link>https://latent.space/p/databricks-unity-ontology/</link>
+    <guid isPermaLink="true">https://latent.space/p/databricks-unity-ontology/</guid>
+    <pubDate>Fri, 18 Dec 2026 17:59:00 GMT</pubDate>
+    <category>Game Dev</category>
+    <description>Databricks continues to evolve its ‘Data + AI’ platform by open-sourcing Unity Ontology, the context layer for its Genie enterprise agents.</description>
+  </item>
+  <item>
+    <title>PYMNTS Finds Merchants Expect AI Agents to Capture 13% of Digital Sales by 2028</title>
+    <link>https://www.pymnts.com/news/artificial-intelligence/2026/merchants-expect-ai-agents-capture-13percent-digital-sales-2028/</link>
+    <guid isPermaLink="true">https://www.pymnts.com/news/artificial-intelligence/2026/merchants-expect-ai-agents-capture-13percent-digital-sales-2028/</guid>
+    <pubDate>Mon, 28 Dec 2026 17:34:08 GMT</pubDate>
+    <category>AI Business</category>
+    <description>Merchants expect artificial intelligence shopping agents to bring them new customers, more orders and larger baskets. They are less sure these extra sales will be more profitable. AI agents will complete an average of 13% of digital sales within two years, according to the PYMNTS Intelligence…</description>
+  </item>
+  <item>
+    <title>OpenAI CEO Sam Altman wants US government to create federal agency to regulate AI systems</title>
+    <link>https://siliconangle.com/2026/12/23/sam-altman-wants-the-us-government-to-create-a-federal-agency-to-regulate-ai-systems/</link>
+    <guid isPermaLink="true">https://siliconangle.com/2026/12/23/sam-altman-wants-the-us-government-to-create-a-federal-agency-to-regulate-ai-systems/</guid>
+    <pubDate>Wed, 23 Dec 2026 23:24:15 GMT</pubDate>
+    <category>AI Business</category>
+    <description>OpenAI co-founder and Chief Executive Sam Altman has called for the creation of a new U.S. federal agency that would be tasked with leading the government’s artificial intelligence safety efforts and making sure that the technology remains accessible to, and beneficial for, all of its citizens.…</description>
+  </item>
+  <item>
+    <title>OpenAI makes safety cases mandatory for all frontier AI research projects</title>
+    <link>https://siliconangle.com/2026/12/22/openai-makes-safety-cases-mandatory-for-all-frontier-ai-research-projects/</link>
+    <guid isPermaLink="true">https://siliconangle.com/2026/12/22/openai-makes-safety-cases-mandatory-for-all-frontier-ai-research-projects/</guid>
+    <pubDate>Wed, 23 Dec 2026 02:05:16 GMT</pubDate>
+    <category>AI Business</category>
+    <description>Developers have long believed that they need to “move fast and break things” to achieve success, but when the thing that gets broken is the containment wall designed to prevent a frontier artificial intelligence model from going off the rails, such a belief must be called into question. At least,…</description>
+  </item>
+  <item>
+    <title>Bringing real-time security oversight to AI agents</title>
+    <link>https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/</link>
+    <guid isPermaLink="true">https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/</guid>
+    <pubDate>Tue, 22 Dec 2026 14:02:46 GMT</pubDate>
+    <category>Models &amp; Labs</category>
+    <description>An early assessment of Google DeepMind’s built-in security oversight agent.</description>
+  </item>
+  <item>
+    <title>Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation</title>
+    <link>https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/</link>
+    <guid isPermaLink="true">https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/</guid>
+    <pubDate>Mon, 21 Dec 2026 21:20:55 GMT</pubDate>
+    <category>Models &amp; Labs</category>
+    <description>Align an LLM-as-a-judge evaluator with human expert ratings using dataset generation in Amazon Bedrock AgentCore. Build a calibration set from stored sessions, capture SME ground truth and scores, compare candidate judges against that reference, and version the judge and dataset so future agent…</description>
   </item>
 </channel>
 </rss>
