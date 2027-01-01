@@ -5,7 +5,7 @@
   <link>https://wetiu.github.io/ai-pulse/</link>
   <atom:link href="https://wetiu.github.io/ai-pulse/feed.xml" rel="self" type="application/rss+xml" />
   <description>Important AI news for builders - game dev, web dev, app dev, art &amp; creative, and the AI business.</description>
-  <lastBuildDate>Thu, 31 Dec 2026 23:35:19 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 06:50:38 GMT</lastBuildDate>
   <item>
     <title>Introducing Amazon Bedrock Managed Agents for OpenAI (preview)</title>
     <link>https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/</link>
@@ -71,28 +71,12 @@
     <description>OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.</description>
   </item>
   <item>
-    <title>Kling 4.5 Preview now available on AI Gateway</title>
-    <link>https://vercel.com/changelog/kling-4-5-preview-now-available-on-ai-gateway</link>
-    <guid isPermaLink="true">https://vercel.com/changelog/kling-4-5-preview-now-available-on-ai-gateway</guid>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Web Dev</category>
-    <description>Kling 4.5 Preview from Kling AI is now available on AI Gateway. It is an early release of Kling 4.5 that generates video with native audio from a text prompt, a first frame, or a first and last frame. Clips run from 3 to 45 seconds at 24 frames per second, in 1080p or as lower-cost 480p drafts,…</description>
-  </item>
-  <item>
     <title>Moonshot launches Kimi K3.2 Flash, the company’s first small model for everyday work</title>
     <link>https://siliconangle.com/2026/12/22/moonshot-launches-kimi-k3-2-flash-the-companys-first-small-model-for-everyday-work/</link>
     <guid isPermaLink="true">https://siliconangle.com/2026/12/22/moonshot-launches-kimi-k3-2-flash-the-companys-first-small-model-for-everyday-work/</guid>
     <pubDate>Tue, 22 Dec 2026 16:45:34 GMT</pubDate>
     <category>AI Business</category>
     <description>Beijing Moonshot AI Technology Co. Ltd. today announced the launch of Kimi K3.2 Flash, the company’s first smaller, high-efficiency model designed for speed and cost for everyday tasks. Across the industry, Flash models are comparatively smaller and designed as a good fit for high-volume tasks such…</description>
-  </item>
-  <item>
-    <title>Agent harness developer Earendil raises $25M in seed funding</title>
-    <link>https://siliconangle.com/2026/12/21/agent-harness-developer-earendil-raises-25m-in-seed-funding/</link>
-    <guid isPermaLink="true">https://siliconangle.com/2026/12/21/agent-harness-developer-earendil-raises-25m-in-seed-funding/</guid>
-    <pubDate>Tue, 22 Dec 2026 01:52:46 GMT</pubDate>
-    <category>AI Business</category>
-    <description>Earendil Inc., a provider of open-source tools for building artificial intelligence agents, today announced that it has raised $25 million in seed funding. USV, Accel and Balderton led the round. They were joined by more than a half-dozen angel investors, including Shopify AB co-founder Tobi Lütke…</description>
   </item>
   <item>
     <title>Nvidia’s biggest startup bets since 2023, from AI labs to robots</title>
@@ -103,12 +87,12 @@
     <description>Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant&#39;s largest investments.</description>
   </item>
   <item>
-    <title>raven-1 now available on AI Gateway for free</title>
-    <link>https://vercel.com/changelog/raven-1-now-available-on-ai-gateway-for-free</link>
-    <guid isPermaLink="true">https://vercel.com/changelog/raven-1-now-available-on-ai-gateway-for-free</guid>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Web Dev</category>
-    <description>r aven-1 from LangChain is now available on AI Gateway, free through December 31, 2026. It is a trajectory model, a decision model built to evaluate entire agent trajectories: the full record of an agent run, including its messages, tool calls, and tool results. Use it to check whether an agent…</description>
+    <title>River AI releases cutting-edge River-1-Base model developed in 60 days</title>
+    <link>https://siliconangle.com/2026/12/31/river-ai-releases-cutting-edge-river-1-base-model-developed-in-60-days/</link>
+    <guid isPermaLink="true">https://siliconangle.com/2026/12/31/river-ai-releases-cutting-edge-river-1-base-model-developed-in-60-days/</guid>
+    <pubDate>Fri, 01 Jan 2027 00:25:14 GMT</pubDate>
+    <category>AI Business</category>
+    <description>River AI Inc. today open-sourced River-1-Base, a large language model with 2.66 trillion parameters. Palo Alto, California-based River was founded in April by three former xAI Corp. researchers. It raised $1.1 billion a few months later from a consortium that included Nvidia Corp. and AMD Ventures.…</description>
   </item>
   <item>
     <title>AINews Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines</title>
@@ -117,6 +101,14 @@
     <pubDate>Thu, 24 Dec 2026 08:09:05 GMT</pubDate>
     <category>Models &amp; Labs</category>
     <description>December 23, 2026 — How three labs supervise the agents helping build their next models.</description>
+  </item>
+  <item>
+    <title>AINews Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research</title>
+    <link>https://latent.space/p/ainews-grok-5/</link>
+    <guid isPermaLink="true">https://latent.space/p/ainews-grok-5/</guid>
+    <pubDate>Fri, 01 Jan 2027 02:03:22 GMT</pubDate>
+    <category>Models &amp; Labs</category>
+    <description>December 31, 2026 — Grok 5 takes #1 on FrontierRSI. Would it still win if we dropped the four tasks Claude refused?</description>
   </item>
   <item>
     <title>AI safety report reveals new details about Anthropic’s internal agent swarms</title>
@@ -133,14 +125,6 @@
     <pubDate>Mon, 21 Dec 2026 23:47:39 GMT</pubDate>
     <category>Models &amp; Labs</category>
     <description>&lt;p&gt;Anthropic &lt;a href= https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6 &gt;released two new models today&lt;/a&gt;, presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of…</description>
-  </item>
-  <item>
-    <title>Market beyond your means</title>
-    <link>https://openai.com/index/market-beyond-your-means</link>
-    <guid isPermaLink="true">https://openai.com/index/market-beyond-your-means</guid>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-    <category>AI Business</category>
-    <description>Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.</description>
   </item>
   <item>
     <title>ChatGPT, Gemini and Claude took 86% of new AI tool web visits, OneLittleWeb finds</title>
@@ -165,14 +149,6 @@
     <pubDate>Thu, 24 Dec 2026 22:32:42 GMT</pubDate>
     <category>AI Business</category>
     <description>These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can&#39;t help but delight in their prioritization of art and companionship over work and capital.</description>
-  </item>
-  <item>
-    <title>From better models to faster inference with Etched</title>
-    <link>https://openai.com/index/faster-inference-with-etched</link>
-    <guid isPermaLink="true">https://openai.com/index/faster-inference-with-etched</guid>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Models &amp; Labs</category>
-    <description>OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.</description>
   </item>
   <item>
     <title>Grok 5 beta 🤖, Anthropic prioritizes security 🔒, Qwen-Image-3.5 🎨</title>
@@ -215,14 +191,6 @@
     <description>OpenAI Group PBC has resumed its use of a large language model that organized a virtual wedding and composed music without being asked to do so. The LLM in question, EIM-1, produced the content last week over the course of several days. OpenAI detailed the incident in a lengthy report published…</description>
   </item>
   <item>
-    <title>How a small wealth firm puts ChatGPT, Codex, and dots to work</title>
-    <link>https://openai.com/business/customer-stories/abundance-wealth-counselors</link>
-    <guid isPermaLink="true">https://openai.com/business/customer-stories/abundance-wealth-counselors</guid>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Models &amp; Labs</category>
-    <description>Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.</description>
-  </item>
-  <item>
     <title>AINews Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open</title>
     <link>https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/</link>
     <guid isPermaLink="true">https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/</guid>
@@ -253,14 +221,6 @@
     <pubDate>Wed, 30 Dec 2026 17:35:15 GMT</pubDate>
     <category>AI Business</category>
     <description>For more than a year, SpaceX secretly used Anthropic&#39;s models to train Grok, according to The New York Times. When Anthropic cut off access, SpaceX engineers turned to personal accounts and third-party providers. After Anthropic complained, SpaceX eventually shut down training projects involving…</description>
-  </item>
-  <item>
-    <title>AINews Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads</title>
-    <link>https://latent.space/p/ainews-claude-conjectures/</link>
-    <guid isPermaLink="true">https://latent.space/p/ainews-claude-conjectures/</guid>
-    <pubDate>Fri, 18 Dec 2026 03:39:31 GMT</pubDate>
-    <category>Models &amp; Labs</category>
-    <description>December 17, 2026 — Hundreds of research leads, four preliminary experimental results, and a glimpse of Anthropic’s unreleased Model 7.</description>
   </item>
   <item>
     <title>Understanding OpenAI’s Skydive: It’s a copilot seat, not an autopilot</title>
@@ -335,20 +295,12 @@
     <description>Claude Opus 5.6 and Claude Sonnet 5.6 from Anthropic are now available on AI Gateway at the same per-token pricing as Opus 5.5 and Sonnet 5.5, with batch processing support ( -batch ) included at launch. Claude Opus 5.6: Improves on Opus 5.5 on complex engineering, document-heavy research, and…</description>
   </item>
   <item>
-    <title>Gemini Helium now available on AI Gateway</title>
-    <link>https://vercel.com/changelog/gemini-helium-now-available-on-ai-gateway</link>
-    <guid isPermaLink="true">https://vercel.com/changelog/gemini-helium-now-available-on-ai-gateway</guid>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Web Dev</category>
-    <description>Gemini Helium from Google is now available on AI Gateway. It succeeds Gemini Hydrogen as a faster, more token-efficient option for coding agents, parallel subagent tasks, and high-volume automation, at the same input and output token prices. Coding and subagents: Suited for targeted edits, bug…</description>
-  </item>
-  <item>
     <title>SpaceX used Anthropic AI to train Grok</title>
     <link>https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html</link>
     <guid isPermaLink="true">https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html</guid>
     <pubDate>Wed, 30 Dec 2026 18:09:34 GMT</pubDate>
     <category>AI Business</category>
-    <description>https://archive.ph/G6gAj , https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert... Comments URL: https://news.ycombinator.com/item?id=51121955 Points: 559 # Comments: 442</description>
+    <description>https://archive.ph/G6gAj , https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert... Comments URL: https://news.ycombinator.com/item?id=51121955 Points: 562 # Comments: 446</description>
   </item>
   <item>
     <title>METR’s Anthropic report 📝, Mistral Discovery 🔬, Devin on iPhone 📱, agent oversight gaps 🔐</title>
@@ -439,20 +391,12 @@
     <description>Paradox Interactive has reportedly made generative AI a company direction, not a personal choice with a new policy mandating its use among employees. Read more</description>
   </item>
   <item>
-    <title>How Elm Park Labs used AI to put experts in charge of VR training</title>
-    <link>https://unity.com/blog/elm-park-labs-vr-training</link>
-    <guid isPermaLink="true">https://unity.com/blog/elm-park-labs-vr-training</guid>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-    <category>Game Dev</category>
-    <description>Elm Park Labs built Unity editor tools with AI so experts can edit VR training directly, then used the same workflow to speed up AptiveXR on Meta Quest 3.</description>
-  </item>
-  <item>
     <title>California outlaws free AI tools that won&#39;t tag your pictures</title>
     <link>https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging</link>
     <guid isPermaLink="true">https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging</guid>
     <pubDate>Thu, 31 Dec 2026 08:00:01 GMT</pubDate>
     <category>AI Business</category>
-    <description>Article URL: https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging Comments URL: https://news.ycombinator.com/item?id=51129875 Points: 184 # Comments: 99</description>
+    <description>Article URL: https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging Comments URL: https://news.ycombinator.com/item?id=51129875 Points: 190 # Comments: 99</description>
   </item>
   <item>
     <title>Google pulls yet another Pixel AI feature that it hyped at launch</title>
@@ -476,7 +420,7 @@
     <guid isPermaLink="true">https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/</guid>
     <pubDate>Tue, 29 Dec 2026 13:33:18 GMT</pubDate>
     <category>AI Business</category>
-    <description>Article URL: https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/ Comments URL: https://news.ycombinator.com/item?id=51103500 Points: 126 # Comments: 91</description>
+    <description>Article URL: https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/ Comments URL: https://news.ycombinator.com/item?id=51103500 Points: 136 # Comments: 101</description>
   </item>
   <item>
     <title>Elon tweets Grok secrets 🤖, SSI preps launch 🚀, Opus 5.6 overcaution ⚠️</title>
@@ -645,6 +589,62 @@
     <pubDate>Wed, 30 Dec 2026 16:57:29 GMT</pubDate>
     <category>AI Business</category>
     <description>American car buyers are reportedly turning to artificial intelligence (AI) agents to negotiate with dealers. As The Wall Street Journal (WSJ) reported Wednesday (Dec. 30), these agents can’t be worn down and will keep going until they learn details salespeople are often hesitant to put into…</description>
+  </item>
+  <item>
+    <title>OpenAI CEO Sam Altman wants US government to create federal agency to regulate AI systems</title>
+    <link>https://siliconangle.com/2026/12/23/sam-altman-wants-the-us-government-to-create-a-federal-agency-to-regulate-ai-systems/</link>
+    <guid isPermaLink="true">https://siliconangle.com/2026/12/23/sam-altman-wants-the-us-government-to-create-a-federal-agency-to-regulate-ai-systems/</guid>
+    <pubDate>Wed, 23 Dec 2026 23:24:15 GMT</pubDate>
+    <category>AI Business</category>
+    <description>OpenAI co-founder and Chief Executive Sam Altman has called for the creation of a new U.S. federal agency that would be tasked with leading the government’s artificial intelligence safety efforts and making sure that the technology remains accessible to, and beneficial for, all of its citizens.…</description>
+  </item>
+  <item>
+    <title>OpenAI makes safety cases mandatory for all frontier AI research projects</title>
+    <link>https://siliconangle.com/2026/12/22/openai-makes-safety-cases-mandatory-for-all-frontier-ai-research-projects/</link>
+    <guid isPermaLink="true">https://siliconangle.com/2026/12/22/openai-makes-safety-cases-mandatory-for-all-frontier-ai-research-projects/</guid>
+    <pubDate>Wed, 23 Dec 2026 02:05:16 GMT</pubDate>
+    <category>AI Business</category>
+    <description>Developers have long believed that they need to “move fast and break things” to achieve success, but when the thing that gets broken is the containment wall designed to prevent a frontier artificial intelligence model from going off the rails, such a belief must be called into question. At least,…</description>
+  </item>
+  <item>
+    <title>Bringing real-time security oversight to AI agents</title>
+    <link>https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/</link>
+    <guid isPermaLink="true">https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/</guid>
+    <pubDate>Tue, 22 Dec 2026 14:02:46 GMT</pubDate>
+    <category>Models &amp; Labs</category>
+    <description>An early assessment of Google DeepMind’s built-in security oversight agent.</description>
+  </item>
+  <item>
+    <title>Frontier Radar #6: Thinking in the age of its technological reproducibility</title>
+    <link>https://the-decoder.com/thinking-in-the-age-of-its-technological-reproducibility/</link>
+    <guid isPermaLink="true">https://the-decoder.com/thinking-in-the-age-of-its-technological-reproducibility/</guid>
+    <pubDate>Thu, 31 Dec 2026 13:59:56 GMT</pubDate>
+    <category>AI Business</category>
+    <description>Anthropic mathematician Levent Alpöge proved the Riemann hypothesis with Claude, yet he describes the achievement as a loss of a principal guiding light. After art and code, mathematical proofs are now just a prompt away. Frontier Radar #6 explores why this breakthrough is triggering a crisis of…</description>
+  </item>
+  <item>
+    <title>Coding agents, automation, and Git under the hood: Top blog posts of 2026</title>
+    <link>https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/</link>
+    <guid isPermaLink="true">https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/</guid>
+    <pubDate>Wed, 30 Dec 2026 16:00:00 GMT</pubDate>
+    <category>Web Dev</category>
+    <description>Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork. The post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared first on The GitHub Blog .</description>
+  </item>
+  <item>
+    <title>Dedicated cryptanalysis safeguards for Gemini</title>
+    <link>https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/</link>
+    <guid isPermaLink="true">https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/</guid>
+    <pubDate>Sun, 27 Dec 2026 14:50:31 GMT</pubDate>
+    <category>Models &amp; Labs</category>
+    <description></description>
+  </item>
+  <item>
+    <title>North Korean crypto hacks are reportedly powered by AI and social engineering</title>
+    <link>https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/</guid>
+    <pubDate>Sat, 26 Dec 2026 21:30:32 GMT</pubDate>
+    <category>AI Business</category>
+    <description>Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.</description>
   </item>
 </channel>
 </rss>
