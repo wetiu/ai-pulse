@@ -5,7 +5,23 @@
   <link>https://wetiu.github.io/ai-pulse/</link>
   <atom:link href="https://wetiu.github.io/ai-pulse/feed.xml" rel="self" type="application/rss+xml" />
   <description>Important AI news for builders - game dev, web dev, app dev, art &amp; creative, and the AI business.</description>
-  <lastBuildDate>Fri, 01 Jan 2027 06:50:38 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 19:50:39 GMT</lastBuildDate>
+  <item>
+    <title>SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic</title>
+    <link>https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/</link>
+    <guid isPermaLink="true">https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/</guid>
+    <pubDate>Fri, 01 Jan 2027 16:01:51 GMT</pubDate>
+    <category>AI Business</category>
+    <description>Grok 5 is launching as the new flagship AI model for coding, engineering, and knowledge work on SpaceX&#39;s platform. Independent tests show big gains over its predecessor, but OpenAI and Anthropic are still ahead. The article SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and…</description>
+  </item>
+  <item>
+    <title>Four people, a few weeks, and under $8 million in hardware: River-1 marks River AI&#39;s first push for more efficient AI training</title>
+    <link>https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/</link>
+    <guid isPermaLink="true">https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/</guid>
+    <pubDate>Fri, 01 Jan 2027 14:58:32 GMT</pubDate>
+    <category>AI Business</category>
+    <description>The US startup says its 2.66-trillion-parameter model beat every open model it tested. CEO Igor Babuschkin, who co-founded xAI, sees faster, cheaper training as the key to competing with AI labs that keep their models closed. The article Four people, a few weeks, and under $8 million in hardware:…</description>
+  </item>
   <item>
     <title>Introducing Amazon Bedrock Managed Agents for OpenAI (preview)</title>
     <link>https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/</link>
@@ -85,6 +101,14 @@
     <pubDate>Tue, 29 Dec 2026 16:05:00 GMT</pubDate>
     <category>AI Business</category>
     <description>Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant&#39;s largest investments.</description>
+  </item>
+  <item>
+    <title>Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate</title>
+    <link>https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/</link>
+    <guid isPermaLink="true">https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/</guid>
+    <pubDate>Fri, 01 Jan 2027 17:12:50 GMT</pubDate>
+    <category>AI Business</category>
+    <description>Dozens of cyberattacks hit businesses and government agencies over the holidays, forcing French authorities to shut down public services and prompting emergency declarations in several US states. Microsoft&#39;s research shows how a single attacker can put AI agents to work for days for as little as…</description>
   </item>
   <item>
     <title>River AI releases cutting-edge River-1-Base model developed in 60 days</title>
@@ -215,14 +239,6 @@
     <description>Batch processing is now available in beta on AI Gateway for asynchronous text generation jobs like evaluations, classification, and bulk extraction. Batches are processed at each provider&#39;s discounted batch prices . Zero payload storage on Vercel: AI Gateway streams jobs straight to each provider&#39;s…</description>
   </item>
   <item>
-    <title>Elon Musk&#39;s SpaceXSI reportedly trained Grok on Claude&#39;s answers</title>
-    <link>https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/</link>
-    <guid isPermaLink="true">https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/</guid>
-    <pubDate>Wed, 30 Dec 2026 17:35:15 GMT</pubDate>
-    <category>AI Business</category>
-    <description>For more than a year, SpaceX secretly used Anthropic&#39;s models to train Grok, according to The New York Times. When Anthropic cut off access, SpaceX engineers turned to personal accounts and third-party providers. After Anthropic complained, SpaceX eventually shut down training projects involving…</description>
-  </item>
-  <item>
     <title>Understanding OpenAI’s Skydive: It’s a copilot seat, not an autopilot</title>
     <link>https://siliconangle.com/2026/12/28/understanding-openais-skydive-its-a-co-pilot-seat-not-an-autopilot/</link>
     <guid isPermaLink="true">https://siliconangle.com/2026/12/28/understanding-openais-skydive-its-a-co-pilot-seat-not-an-autopilot/</guid>
@@ -247,14 +263,6 @@
     <description>Chinese embodied robotics artificial intelligence company Shanghai Ant Robby Technology Co. Ltd., best known as Robbyant, late Monday announced it has raised 6 million yuan, aabout $890 million, to develop more intelligent robot “brains.” According to the announcement, the Series A funding round…</description>
   </item>
   <item>
-    <title>Staying in the loop: Measuring human oversight of agent-mediated AI research</title>
-    <link>https://openai.com/index/human-oversight-of-ai-research</link>
-    <guid isPermaLink="true">https://openai.com/index/human-oversight-of-ai-research</guid>
-    <pubDate>Fri, 18 Dec 2026 11:30:00 GMT</pubDate>
-    <category>Research</category>
-    <description>OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.</description>
-  </item>
-  <item>
     <title>Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong</title>
     <link>https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/</link>
     <guid isPermaLink="true">https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/</guid>
@@ -263,28 +271,12 @@
     <description>The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. The post Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong appeared first on The GitHub…</description>
   </item>
   <item>
-    <title>Introducing GPT-Live-1.2 with full-duplex video</title>
-    <link>https://openai.com/index/introducing-gpt-live-1-2</link>
-    <guid isPermaLink="true">https://openai.com/index/introducing-gpt-live-1-2</guid>
-    <pubDate>Fri, 18 Dec 2026 08:00:00 GMT</pubDate>
-    <category>Models &amp; Labs</category>
-    <description>GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.</description>
-  </item>
-  <item>
     <title>Alibaba Qwen Releases Qwen-Audio-4 Live, ASR and TTS Voice Models</title>
     <link>https://www.marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts/</link>
     <guid isPermaLink="true">https://www.marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts/</guid>
     <pubDate>Thu, 31 Dec 2026 08:32:43 GMT</pubDate>
     <category>Models &amp; Labs</category>
     <description>Alibaba Qwen has released Qwen-Audio-4, a series of 3 hosted speech models. Live handles full-duplex conversation at $0.039 per active minute, ASR covers 153 languages, and TTS covers 138 languages with separate voice and style control. The post Alibaba Qwen Releases Qwen-Audio-4 Live, ASR and TTS…</description>
-  </item>
-  <item>
-    <title>Popular to-do app Things now works with ChatGPT and Claude</title>
-    <link>https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/</link>
-    <guid isPermaLink="true">https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/</guid>
-    <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-    <category>AI Business</category>
-    <description>Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.</description>
   </item>
   <item>
     <title>Claude Opus 5.6 and Claude Sonnet 5.6 now available on AI Gateway</title>
@@ -300,7 +292,7 @@
     <guid isPermaLink="true">https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html</guid>
     <pubDate>Wed, 30 Dec 2026 18:09:34 GMT</pubDate>
     <category>AI Business</category>
-    <description>https://archive.ph/G6gAj , https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert... Comments URL: https://news.ycombinator.com/item?id=51121955 Points: 562 # Comments: 446</description>
+    <description>https://archive.ph/G6gAj , https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert... Comments URL: https://news.ycombinator.com/item?id=51121955 Points: 569 # Comments: 447</description>
   </item>
   <item>
     <title>METR’s Anthropic report 📝, Mistral Discovery 🔬, Devin on iPhone 📱, agent oversight gaps 🔐</title>
@@ -319,22 +311,6 @@
     <description>How YC companies now hit $2M ARR during the batch, and why the next big market is building for agents instead of humans</description>
   </item>
   <item>
-    <title>How we built Intelligent UI in ChatGPT</title>
-    <link>https://openai.com/index/how-we-built-intelligent-ui</link>
-    <guid isPermaLink="true">https://openai.com/index/how-we-built-intelligent-ui</guid>
-    <pubDate>Fri, 18 Dec 2026 08:00:00 GMT</pubDate>
-    <category>Models &amp; Labs</category>
-    <description>Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.</description>
-  </item>
-  <item>
-    <title>Bytedance launches SeedWorld, a programmable world model for creating interactive 4D worlds</title>
-    <link>https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/</link>
-    <guid isPermaLink="true">https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/</guid>
-    <pubDate>Wed, 30 Dec 2026 14:46:24 GMT</pubDate>
-    <category>AI Business</category>
-    <description>ByteDance is launching SeedWorld, a programmable world model that generates 4D worlds complete with physics, long-term memory, and sound. Users can control cameras, objects, and events with a mouse, keyboard, or voice commands. In early experiments, the developers say training in SeedWorld even…</description>
-  </item>
-  <item>
     <title>The &lt;datasette-lite&gt; Web Component (Datasette Advent Day 20)</title>
     <link>https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/</link>
     <guid isPermaLink="true">https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/</guid>
@@ -343,12 +319,12 @@
     <description>&lt;p&gt;&lt;strong&gt;&lt;a href= https://datasette.io/videos/day-20-datasette-lite-web-component &gt;The &amp;lt;datasette-lite&amp;gt; Web Component (Datasette Advent Day 20)&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt; &lt;a href= https://lite.datasette.io/ &gt;Datasette Lite&lt;/a&gt; runs Datasette entirely in your web browser using Pyodide and WebAssembly…</description>
   </item>
   <item>
-    <title>When AI agents call, South Korea says it&#39;s OK to hang up</title>
-    <link>https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/</link>
-    <guid isPermaLink="true">https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/</guid>
-    <pubDate>Wed, 30 Dec 2026 16:38:56 GMT</pubDate>
+    <title>Anthropic discloses a second Claude data leak involving fraud detection vendor Sift</title>
+    <link>https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/</link>
+    <guid isPermaLink="true">https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/</guid>
+    <pubDate>Fri, 01 Jan 2027 08:01:11 GMT</pubDate>
     <category>AI Business</category>
-    <description>South Korea has issued emergency guidelines giving government employees discretion to hang up on AI agents. In less than two months, the number of people using one such app each week has grown roughly 50-fold to about 1.17 million. The article When AI agents call, South Korea says it&#39;s OK to hang…</description>
+    <description>The leak, the second Anthropic has disclosed for Claude, dates back to summer 2024 and involved page URLs and the titles of chats, projects, and artifacts. Entire prompts or search terms may have been among the data Anthropic accidentally shared with Sift. The article Anthropic discloses a second…</description>
   </item>
   <item>
     <title>Paradox Interactive reportedly mandates generative AI usage in game development</title>
@@ -383,20 +359,12 @@
     <description></description>
   </item>
   <item>
-    <title>Paradox Interactive reportedly makes generative AI a company direction, not a personal choice with new policy mandating its use</title>
-    <link>https://www.gamesindustry.biz/paradox-interactive-reportedly-makes-generative-ai-a-company-direction-not-a-personal-choice-with-new-policy-mandating-its-use</link>
-    <guid isPermaLink="true">https://www.gamesindustry.biz/paradox-interactive-reportedly-makes-generative-ai-a-company-direction-not-a-personal-choice-with-new-policy-mandating-its-use</guid>
-    <pubDate>Fri, 18 Dec 2026 11:22:30 GMT</pubDate>
-    <category>Game Dev</category>
-    <description>Paradox Interactive has reportedly made generative AI a company direction, not a personal choice with a new policy mandating its use among employees. Read more</description>
-  </item>
-  <item>
     <title>California outlaws free AI tools that won&#39;t tag your pictures</title>
     <link>https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging</link>
     <guid isPermaLink="true">https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging</guid>
     <pubDate>Thu, 31 Dec 2026 08:00:01 GMT</pubDate>
     <category>AI Business</category>
-    <description>Article URL: https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging Comments URL: https://news.ycombinator.com/item?id=51129875 Points: 190 # Comments: 99</description>
+    <description>Article URL: https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging Comments URL: https://news.ycombinator.com/item?id=51129875 Points: 194 # Comments: 102</description>
   </item>
   <item>
     <title>Google pulls yet another Pixel AI feature that it hyped at launch</title>
@@ -420,7 +388,7 @@
     <guid isPermaLink="true">https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/</guid>
     <pubDate>Tue, 29 Dec 2026 13:33:18 GMT</pubDate>
     <category>AI Business</category>
-    <description>Article URL: https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/ Comments URL: https://news.ycombinator.com/item?id=51103500 Points: 136 # Comments: 101</description>
+    <description>Article URL: https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/ Comments URL: https://news.ycombinator.com/item?id=51103500 Points: 143 # Comments: 104</description>
   </item>
   <item>
     <title>Elon tweets Grok secrets 🤖, SSI preps launch 🚀, Opus 5.6 overcaution ⚠️</title>
@@ -429,14 +397,6 @@
     <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
     <category>AI Business</category>
     <description></description>
-  </item>
-  <item>
-    <title>AI debt insurance cost surges to record level</title>
-    <link>https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de</link>
-    <guid isPermaLink="true">https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de</guid>
-    <pubDate>Sun, 27 Dec 2026 19:28:49 GMT</pubDate>
-    <category>AI Business</category>
-    <description>Article URL: https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de Comments URL: https://news.ycombinator.com/item?id=51077249 Points: 239 # Comments: 166</description>
   </item>
   <item>
     <title>Claude Code creator says AI coding tools are nearing ‘software singularity’</title>
@@ -511,6 +471,14 @@
     <description>OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.</description>
   </item>
   <item>
+    <title>OpenAI&#39;s desktop app kept sending local code to its servers despite privacy opt-outs</title>
+    <link>https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/</link>
+    <guid isPermaLink="true">https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/</guid>
+    <pubDate>Fri, 01 Jan 2027 09:01:47 GMT</pubDate>
+    <category>AI Business</category>
+    <description>OpenAI&#39;s desktop app for ChatGPT and Codex sent local code changes and project files to an analytics server even when users explicitly turned off analytics. Each chat turn triggered an upload of roughly a megabyte of unredacted content in plain text. OpenAI has since disabled the feature, but after…</description>
+  </item>
+  <item>
     <title>2026’s biggest power play</title>
     <link>https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids</link>
     <guid isPermaLink="true">https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids</guid>
@@ -565,22 +533,6 @@
     <pubDate>Sat, 19 Dec 2026 06:17:33 GMT</pubDate>
     <category>Models &amp; Labs</category>
     <description>December 18, 2026 — OpenAI, Google and Thinking Machines released three live interaction models in three days.</description>
-  </item>
-  <item>
-    <title>PyTorch and vLLM partner with Hugging Face on Xet-optimized container images</title>
-    <link>https://pytorch.org/blog/pytorch-and-vllm-partner-with-hugging-face-on-xet-optimized-container-images/</link>
-    <guid isPermaLink="true">https://pytorch.org/blog/pytorch-and-vllm-partner-with-hugging-face-on-xet-optimized-container-images/</guid>
-    <pubDate>Fri, 18 Dec 2026 18:57:04 GMT</pubDate>
-    <category>Open Source</category>
-    <description>TL;DR PyTorch and vLLM are partnering with Hugging Face on the release of the Hugging Face Xet-optimized container registry, cr.hf.co, which is now available to all. PyTorch’s nightly, CI and... The post PyTorch and vLLM partner with Hugging Face on Xet-optimized container images appeared first on…</description>
-  </item>
-  <item>
-    <title>The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology</title>
-    <link>https://latent.space/p/databricks-unity-ontology/</link>
-    <guid isPermaLink="true">https://latent.space/p/databricks-unity-ontology/</guid>
-    <pubDate>Fri, 18 Dec 2026 17:59:00 GMT</pubDate>
-    <category>Game Dev</category>
-    <description>Databricks continues to evolve its ‘Data + AI’ platform by open-sourcing Unity Ontology, the context layer for its Genie enterprise agents.</description>
   </item>
   <item>
     <title>Car Dealers Learn AI Agents Drive Hard Bargains</title>
@@ -645,6 +597,54 @@
     <pubDate>Sat, 26 Dec 2026 21:30:32 GMT</pubDate>
     <category>AI Business</category>
     <description>Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.</description>
+  </item>
+  <item>
+    <title>Study finds AI chatbots abandon safe medical advice when users push back</title>
+    <link>https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/</link>
+    <guid isPermaLink="true">https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/</guid>
+    <pubDate>Sat, 26 Dec 2026 18:25:12 GMT</pubDate>
+    <category>AI Business</category>
+    <description>While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.</description>
+  </item>
+  <item>
+    <title>These 5 Charts Show How AI Dominated Venture Funding And Exits In 2026</title>
+    <link>https://news.crunchbase.com/ai/venture-funding-startups-2026-charts-data/</link>
+    <guid isPermaLink="true">https://news.crunchbase.com/ai/venture-funding-startups-2026-charts-data/</guid>
+    <pubDate>Wed, 23 Dec 2026 12:00:37 GMT</pubDate>
+    <category>AI Business</category>
+    <description>Last year, there were four months in which AI startups raised more money than all other startups combined. In 2026, we’re still waiting for a month in which they didn’t.</description>
+  </item>
+  <item>
+    <title>Updates to Vercel Agent Investigations in Observability Plus</title>
+    <link>https://vercel.com/changelog/updates-to-vercel-agent-investigations-in-observability-plus</link>
+    <guid isPermaLink="true">https://vercel.com/changelog/updates-to-vercel-agent-investigations-in-observability-plus</guid>
+    <pubDate>Tue, 22 Dec 2026 22:00:00 GMT</pubDate>
+    <category>Web Dev</category>
+    <description>For teams created on or after December 22, Observability Plus will no longer include 10 Vercel Agent Investigations per billing cycle. Existing teams keep their current allowance and pricing. For new teams, standard Vercel Agent pricing applies from the first investigation, whether it runs…</description>
+  </item>
+  <item>
+    <title>The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra</title>
+    <link>https://openai.com/index/chatgpt-financial-services-updates</link>
+    <guid isPermaLink="true">https://openai.com/index/chatgpt-financial-services-updates</guid>
+    <pubDate>Tue, 22 Dec 2026 19:00:00 GMT</pubDate>
+    <category>Models &amp; Labs</category>
+    <description>Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.</description>
+  </item>
+  <item>
+    <title>What if your data analytics agent can learn in between requests?</title>
+    <link>https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/</link>
+    <guid isPermaLink="true">https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/</guid>
+    <pubDate>Tue, 22 Dec 2026 16:00:00 GMT</pubDate>
+    <category>Web Dev</category>
+    <description>This is a first step toward a self-improving analytics agent. The post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog .</description>
+  </item>
+  <item>
+    <title>Seedance 2.6 Flash now available on AI Gateway</title>
+    <link>https://vercel.com/changelog/seedance-2-6-flash-now-available-on-ai-gateway</link>
+    <guid isPermaLink="true">https://vercel.com/changelog/seedance-2-6-flash-now-available-on-ai-gateway</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Web Dev</category>
+    <description>Seedance 2.6 Flash from ByteDance is now available on AI Gateway . It is the lower-cost edition of Seedance 2.6 and generates video with native audio from text, a first frame, or image, video, and audio references. It can also edit or extend an existing clip. Compared with Seedance 2.5 Flash, it…</description>
   </item>
 </channel>
 </rss>
