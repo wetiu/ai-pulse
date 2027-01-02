@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2027-01-01T19:50:39.666Z",
-  "count": 272,
-  "focusCount": 164,
+  "generatedAt": "2027-01-02T06:07:41.110Z",
+  "count": 269,
+  "focusCount": 162,
   "topics": [
     "Game Dev",
     "Web Dev",
@@ -506,7 +506,7 @@
     {
       "title": "SpaceX used Anthropic AI to train Grok",
       "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-      "summary": "https://archive.ph/G6gAj , https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert... Comments URL: https://news.ycombinator.com/item?id=51121955 Points: 569 # Comments: 447",
+      "summary": "https://archive.ph/G6gAj , https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert... Comments URL: https://news.ycombinator.com/item?id=51121955 Points: 571 # Comments: 447",
       "source": "HN (AI 100+)",
       "feedTopic": "AI Business",
       "weight": 1.5,
@@ -632,7 +632,7 @@
     {
       "title": "California outlaws free AI tools that won't tag your pictures",
       "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
-      "summary": "Article URL: https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging Comments URL: https://news.ycombinator.com/item?id=51129875 Points: 194 # Comments: 102",
+      "summary": "Article URL: https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging Comments URL: https://news.ycombinator.com/item?id=51129875 Points: 194 # Comments: 103",
       "source": "HN (AI 100+)",
       "feedTopic": "AI Business",
       "weight": 1.5,
@@ -660,7 +660,7 @@
     {
       "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
       "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
-      "summary": "Article URL: https://soullessmusic.com/articles/biggest-ai-artists-december-2026 Comments URL: https://news.ycombinator.com/item?id=51113632 Points: 116 # Comments: 132",
+      "summary": "Article URL: https://soullessmusic.com/articles/biggest-ai-artists-december-2026 Comments URL: https://news.ycombinator.com/item?id=51113632 Points: 116 # Comments: 133",
       "source": "HN (AI 100+)",
       "feedTopic": "AI Business",
       "weight": 1.5,
@@ -674,7 +674,7 @@
     {
       "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
       "url": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
-      "summary": "Article URL: https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/ Comments URL: https://news.ycombinator.com/item?id=51103500 Points: 143 # Comments: 104",
+      "summary": "Article URL: https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/ Comments URL: https://news.ycombinator.com/item?id=51103500 Points: 145 # Comments: 107",
       "source": "HN (AI 100+)",
       "feedTopic": "AI Business",
       "weight": 1.5,
@@ -894,6 +894,20 @@
       "topic": "Web Dev",
       "importance": 9,
       "isFocus": true
+    },
+    {
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "summary": "<p>2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying that 95% of your code was written…",
+      "source": "Simon Willison",
+      "feedTopic": "Open Source",
+      "weight": 2,
+      "native": true,
+      "researchOnly": false,
+      "date": "2027-01-01T23:58:18.000Z",
+      "topic": "Models & Labs",
+      "importance": 8.9,
+      "isFocus": false
     },
     {
       "title": "Google’s Gemini AI code breach is being investigated by the FBI",
@@ -1260,20 +1274,6 @@
       "isFocus": true
     },
     {
-      "title": "Muse Glimmer 1.5 now available on AI Gateway",
-      "url": "https://vercel.com/changelog/muse-glimmer-1-5-now-available-on-ai-gateway",
-      "summary": "Muse Glimmer 1.5 from Meta is now available on AI Gateway. It is a 30B dense open-weight model that improves on Muse Glimmer 1.0 at coding and multi-step agentic tasks, with shorter reasoning traces and fewer tool calls. The context window grows from 131K to 1M tokens, and video is now a native…",
-      "source": "Vercel",
-      "feedTopic": "Web Dev",
-      "weight": 2,
-      "native": false,
-      "researchOnly": false,
-      "date": "2026-12-19T00:00:00.000Z",
-      "topic": "Web Dev",
-      "importance": 8.6,
-      "isFocus": true
-    },
-    {
       "title": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
       "url": "https://latent.space/p/2026-recap/",
       "summary": "I spent a year tweeting about JavaScript, TypeScript and React. Crickets. Then I watched JSConf Iceland from home, wrote up Dan Abramov’s React Suspense demo and Dan shared it. Was that luck? Gergely Orosz (@GergelyOrosz) (",
@@ -1414,20 +1414,6 @@
       "isFocus": true
     },
     {
-      "title": "Mistral AI discloses breach, asks users to rotate credentials",
-      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
-      "summary": "Article URL: https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/ Comments URL: https://news.ycombinator.com/item?id=51091536 Points: 168 # Comments: 27",
-      "source": "HN (AI 100+)",
-      "feedTopic": "AI Business",
-      "weight": 1.5,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-28T18:06:20.000Z",
-      "topic": "AI Business",
-      "importance": 8.4,
-      "isFocus": true
-    },
-    {
       "title": "Grok 1.8 details 🤖, Anthropic bio collabs 🧬, Pangram 4.2 ✍️",
       "url": "https://tldr.tech/ai/2026-12-25",
       "summary": "",
@@ -1537,6 +1523,20 @@
       "date": "2026-12-22T19:42:53.000Z",
       "topic": "AI Business",
       "importance": 8.3,
+      "isFocus": true
+    },
+    {
+      "title": "River-1-Base now available on AI Gateway",
+      "url": "https://vercel.com/changelog/river-1-base-now-available-on-ai-gateway",
+      "summary": "River-1-Base from River AI is now available on AI Gateway and is 50% off through January 8, 2027. It is an open-weight pretrained base model with 2.66T total parameters, 52.8B of them active per token, and a native 1M-token context window. River trained it with a focus on code, math, science, and…",
+      "source": "Vercel",
+      "feedTopic": "Web Dev",
+      "weight": 2,
+      "native": false,
+      "researchOnly": false,
+      "date": "2027-01-01T00:00:00.000Z",
+      "topic": "Web Dev",
+      "importance": 8.2,
       "isFocus": true
     },
     {
@@ -1694,20 +1694,6 @@
       "isFocus": true
     },
     {
-      "title": "Dive into agentic coding",
-      "url": "https://developer.apple.com/news/?id=35iax50x",
-      "summary": "Explore what it takes to work effectively with agents.",
-      "source": "Apple Developer",
-      "feedTopic": "App Dev",
-      "weight": 2,
-      "native": false,
-      "researchOnly": false,
-      "date": "2026-12-18T20:00:07.000Z",
-      "topic": "App Dev",
-      "importance": 8.2,
-      "isFocus": true
-    },
-    {
       "title": "2027 will be the year of the AI backlash",
       "url": "https://siliconangle.com/2027/01/01/2027-will-be-the-year-of-the-ai-backlash/",
       "summary": "A relatively slow week closing out 2026 left room for a lot of people to muse on how artificial intelligence will be less humanity’s big opportunity in 2027 than its biggest challenge. And it’s one that by most accounts we’re unprepared to meet. Wherever you turn, it seems, people are growing more…",
@@ -1773,6 +1759,20 @@
       "native": true,
       "researchOnly": false,
       "date": "2027-01-01T15:00:43.000Z",
+      "topic": "AI Business",
+      "importance": 8,
+      "isFocus": true
+    },
+    {
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "summary": "If 2026 has taught us anything, it's that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward. With Anthropic's recent fall from grace people are also re-learning that relying on a single vendor for…",
+      "source": "HN (AI 100+)",
+      "feedTopic": "AI Business",
+      "weight": 1.5,
+      "native": true,
+      "researchOnly": false,
+      "date": "2027-01-01T14:12:19.000Z",
       "topic": "AI Business",
       "importance": 8,
       "isFocus": true
@@ -1946,20 +1946,6 @@
       "isFocus": true
     },
     {
-      "title": "Claude’s office suite is a logical step toward workplace slopification",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-      "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over…",
-      "source": "The Verge AI",
-      "feedTopic": "AI Business",
-      "weight": 1.5,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-29T13:00:00.000Z",
-      "topic": "AI Business",
-      "importance": 7.6,
-      "isFocus": true
-    },
-    {
       "title": "AINews #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
       "url": "https://latent.space/p/ainews-declaude/",
       "summary": "December 28, 2026 — Gergely Orosz uninstalls Claude Desktop. Three of the top four stories on Hacker News were about Anthropic.",
@@ -2100,9 +2086,37 @@
       "isFocus": true
     },
     {
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "summary": "Article URL: https://arxiv.org/abs/2612.49265 Comments URL: https://news.ycombinator.com/item?id=51152038 Points: 191 # Comments: 32",
+      "source": "HN (AI 100+)",
+      "feedTopic": "AI Business",
+      "weight": 1.5,
+      "native": true,
+      "researchOnly": false,
+      "date": "2027-01-01T20:54:03.000Z",
+      "topic": "AI Business",
+      "importance": 7.2,
+      "isFocus": true
+    },
+    {
+      "title": "Crusader Kings III and AI Use",
+      "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
+      "summary": "Article URL: https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/ Comments URL: https://news.ycombinator.com/item?id=51148392 Points: 106 # Comments: 147",
+      "source": "HN (AI 100+)",
+      "feedTopic": "AI Business",
+      "weight": 1.5,
+      "native": true,
+      "researchOnly": false,
+      "date": "2027-01-01T16:24:32.000Z",
+      "topic": "AI Business",
+      "importance": 7.2,
+      "isFocus": true
+    },
+    {
       "title": "The frustrations of Show HN in the AI age",
       "url": "https://timjansen.id/p/feed/post/21",
-      "summary": "Article URL: https://timjansen.id/p/feed/post/21 Comments URL: https://news.ycombinator.com/item?id=51147905 Points: 183 # Comments: 126",
+      "summary": "Article URL: https://timjansen.id/p/feed/post/21 Comments URL: https://news.ycombinator.com/item?id=51147905 Points: 343 # Comments: 210",
       "source": "HN (AI 100+)",
       "feedTopic": "AI Business",
       "weight": 1.5,
@@ -2116,7 +2130,7 @@
     {
       "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
       "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
-      "summary": "Article URL: https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/ Comments URL: https://news.ycombinator.com/item?id=51147543 Points: 362 # Comments: 303",
+      "summary": "Article URL: https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/ Comments URL: https://news.ycombinator.com/item?id=51147543 Points: 446 # Comments: 391",
       "source": "HN (AI 100+)",
       "feedTopic": "AI Business",
       "weight": 1.5,
@@ -2128,23 +2142,9 @@
       "isFocus": true
     },
     {
-      "title": "Ask HN: What career will you switch to when AI replaces developers?",
-      "url": "https://news.ycombinator.com/item?id=51146328",
-      "summary": "Last time I posted this, 11 months ago: https://news.ycombinator.com/item?id=46796779 Comments URL: https://news.ycombinator.com/item?id=51146328 Points: 176 # Comments: 401",
-      "source": "HN (AI 100+)",
-      "feedTopic": "AI Business",
-      "weight": 1.5,
-      "native": true,
-      "researchOnly": false,
-      "date": "2027-01-01T13:04:49.000Z",
-      "topic": "AI Business",
-      "importance": 7.2,
-      "isFocus": true
-    },
-    {
       "title": "AI isn't out of control. Its CEOs are",
       "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
-      "summary": "Article URL: https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are Comments URL: https://news.ycombinator.com/item?id=51141318 Points: 188 # Comments: 49",
+      "summary": "Article URL: https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are Comments URL: https://news.ycombinator.com/item?id=51141318 Points: 194 # Comments: 49",
       "source": "HN (AI 100+)",
       "feedTopic": "AI Business",
       "weight": 1.5,
@@ -2158,7 +2158,7 @@
     {
       "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
       "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
-      "summary": "Article URL: https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions Comments URL: https://news.ycombinator.com/item?id=51139415 Points: 208 # Comments: 170",
+      "summary": "Article URL: https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions Comments URL: https://news.ycombinator.com/item?id=51139415 Points: 212 # Comments: 178",
       "source": "HN (AI 100+)",
       "feedTopic": "AI Business",
       "weight": 1.5,
@@ -2200,7 +2200,7 @@
     {
       "title": "Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation",
       "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
-      "summary": "Article URL: https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent Comments URL: https://news.ycombinator.com/item?id=51137617 Points: 103 # Comments: 36",
+      "summary": "Article URL: https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent Comments URL: https://news.ycombinator.com/item?id=51137617 Points: 105 # Comments: 37",
       "source": "HN (AI 100+)",
       "feedTopic": "AI Business",
       "weight": 1.5,
@@ -2312,7 +2312,7 @@
     {
       "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
       "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
-      "summary": "Article URL: https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html Comments URL: https://news.ycombinator.com/item?id=51102198 Points: 727 # Comments: 423",
+      "summary": "Article URL: https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html Comments URL: https://news.ycombinator.com/item?id=51102198 Points: 729 # Comments: 423",
       "source": "HN (AI 100+)",
       "feedTopic": "AI Business",
       "weight": 1.5,
@@ -2420,34 +2420,6 @@
       "topic": "Models & Labs",
       "importance": 7.2,
       "isFocus": false
-    },
-    {
-      "title": "SomebodyGPT – Humans Replace AI",
-      "url": "https://somebodygpt.com/",
-      "summary": "Article URL: https://somebodygpt.com/ Comments URL: https://news.ycombinator.com/item?id=51086663 Points: 403 # Comments: 184",
-      "source": "HN (AI 100+)",
-      "feedTopic": "AI Business",
-      "weight": 1.5,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-28T12:39:41.000Z",
-      "topic": "AI Business",
-      "importance": 7.2,
-      "isFocus": true
-    },
-    {
-      "title": "AI in 2050: Three obsessions and a utopia",
-      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
-      "summary": "Article URL: https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/ Comments URL: https://news.ycombinator.com/item?id=51079804 Points: 187 # Comments: 161",
-      "source": "HN (AI 100+)",
-      "feedTopic": "AI Business",
-      "weight": 1.5,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-28T00:19:36.000Z",
-      "topic": "AI Business",
-      "importance": 7.2,
-      "isFocus": true
     },
     {
       "title": "Quoting Sholto Douglas, Anthropic",
@@ -2598,7 +2570,7 @@
       "weight": 1,
       "native": true,
       "researchOnly": true,
-      "date": "2027-01-01T05:00:00.000Z",
+      "date": "2027-01-02T05:00:00.000Z",
       "topic": "Research",
       "importance": 6.9,
       "isFocus": false
@@ -2612,10 +2584,24 @@
       "weight": 1,
       "native": true,
       "researchOnly": true,
-      "date": "2027-01-01T05:00:00.000Z",
+      "date": "2027-01-02T05:00:00.000Z",
       "topic": "Research",
       "importance": 6.9,
       "isFocus": false
+    },
+    {
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands…",
+      "source": "The Verge AI",
+      "feedTopic": "AI Business",
+      "weight": 1.5,
+      "native": true,
+      "researchOnly": false,
+      "date": "2027-01-01T21:08:31.000Z",
+      "topic": "AI Business",
+      "importance": 6.9,
+      "isFocus": true
     },
     {
       "title": "Animating worlds",
@@ -2710,7 +2696,7 @@
       "weight": 1,
       "native": true,
       "researchOnly": true,
-      "date": "2027-01-01T05:00:00.000Z",
+      "date": "2027-01-02T05:00:00.000Z",
       "topic": "Research",
       "importance": 6.5,
       "isFocus": false
@@ -2822,7 +2808,7 @@
       "weight": 1,
       "native": true,
       "researchOnly": true,
-      "date": "2027-01-01T05:00:00.000Z",
+      "date": "2027-01-02T05:00:00.000Z",
       "topic": "Research",
       "importance": 6.1,
       "isFocus": false
@@ -2836,7 +2822,7 @@
       "weight": 1,
       "native": true,
       "researchOnly": true,
-      "date": "2027-01-01T05:00:00.000Z",
+      "date": "2027-01-02T05:00:00.000Z",
       "topic": "Research",
       "importance": 6.1,
       "isFocus": false
@@ -2856,20 +2842,6 @@
       "isFocus": false
     },
     {
-      "title": "Capturing a Diffusion Trajectory in a CUDA Graph Inside a Running Speech Service",
-      "url": "https://pytorch.org/blog/capturing-a-diffusion-trajectory-in-a-cuda-graph-inside-a-running-speech-service/",
-      "summary": "TL;DR torch.cuda.graph is simple to use in an isolated benchmark. Our harder lesson came when we moved a captured graph into a service where other work runs on other threads.... The post Capturing a Diffusion Trajectory in a CUDA Graph Inside a Running Speech Service appeared first on PyTorch .",
-      "source": "PyTorch",
-      "feedTopic": "Open Source",
-      "weight": 2,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-18T21:55:35.000Z",
-      "topic": "Open Source",
-      "importance": 6.1,
-      "isFocus": false
-    },
-    {
       "title": "Auditing Escalation Reliability in Healthcare LLM Agents: A Perturbation-Controlled Benchmark of Workflow-State Failures",
       "url": "https://arxiv.org/abs/2610.21270",
       "summary": "arXiv:2610.21270v4 Announce Type: replace Abstract: Trustworthy biomedical AI requires reliable action selection when evidence is missing, stale, conflicting, or late, not only accurate answers on static inputs. We instantiate an episode-level evaluation protocol as 400 synthetic healthcare…",
@@ -2878,7 +2850,7 @@
       "weight": 1,
       "native": true,
       "researchOnly": true,
-      "date": "2027-01-01T05:00:00.000Z",
+      "date": "2027-01-02T05:00:00.000Z",
       "topic": "Research",
       "importance": 6,
       "isFocus": false
@@ -2900,7 +2872,7 @@
     {
       "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
       "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
-      "summary": "Article URL: https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite Comments URL: https://news.ycombinator.com/item?id=51130327 Points: 527 # Comments: 543",
+      "summary": "Article URL: https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite Comments URL: https://news.ycombinator.com/item?id=51130327 Points: 530 # Comments: 549",
       "source": "HN (AI 100+)",
       "feedTopic": "AI Business",
       "weight": 1.5,
@@ -3046,7 +3018,7 @@
       "weight": 1,
       "native": true,
       "researchOnly": true,
-      "date": "2027-01-01T05:00:00.000Z",
+      "date": "2027-01-02T05:00:00.000Z",
       "topic": "Research",
       "importance": 5.300000000000001,
       "isFocus": false
@@ -3060,7 +3032,7 @@
       "weight": 1,
       "native": true,
       "researchOnly": true,
-      "date": "2027-01-01T05:00:00.000Z",
+      "date": "2027-01-02T05:00:00.000Z",
       "topic": "Research",
       "importance": 5.2,
       "isFocus": false
@@ -3074,7 +3046,7 @@
       "weight": 1,
       "native": true,
       "researchOnly": true,
-      "date": "2027-01-01T05:00:00.000Z",
+      "date": "2027-01-02T05:00:00.000Z",
       "topic": "Research",
       "importance": 5.2,
       "isFocus": false
@@ -3088,7 +3060,7 @@
       "weight": 1,
       "native": true,
       "researchOnly": true,
-      "date": "2027-01-01T05:00:00.000Z",
+      "date": "2027-01-02T05:00:00.000Z",
       "topic": "Research",
       "importance": 5.2,
       "isFocus": false
@@ -3102,7 +3074,7 @@
       "weight": 1,
       "native": true,
       "researchOnly": true,
-      "date": "2027-01-01T05:00:00.000Z",
+      "date": "2027-01-02T05:00:00.000Z",
       "topic": "Research",
       "importance": 5.2,
       "isFocus": false
@@ -3116,7 +3088,7 @@
       "weight": 1,
       "native": true,
       "researchOnly": true,
-      "date": "2027-01-01T05:00:00.000Z",
+      "date": "2027-01-02T05:00:00.000Z",
       "topic": "Research",
       "importance": 5.2,
       "isFocus": false
@@ -3130,7 +3102,7 @@
       "weight": 1,
       "native": true,
       "researchOnly": true,
-      "date": "2027-01-01T05:00:00.000Z",
+      "date": "2027-01-02T05:00:00.000Z",
       "topic": "Research",
       "importance": 5.2,
       "isFocus": false
@@ -3144,7 +3116,7 @@
       "weight": 1,
       "native": true,
       "researchOnly": true,
-      "date": "2027-01-01T05:00:00.000Z",
+      "date": "2027-01-02T05:00:00.000Z",
       "topic": "Research",
       "importance": 5.2,
       "isFocus": false
@@ -3256,7 +3228,7 @@
       "weight": 1,
       "native": true,
       "researchOnly": true,
-      "date": "2027-01-01T05:00:00.000Z",
+      "date": "2027-01-02T05:00:00.000Z",
       "topic": "Research",
       "importance": 4.9,
       "isFocus": false
@@ -3270,7 +3242,7 @@
       "weight": 1,
       "native": true,
       "researchOnly": true,
-      "date": "2027-01-01T05:00:00.000Z",
+      "date": "2027-01-02T05:00:00.000Z",
       "topic": "Research",
       "importance": 4.9,
       "isFocus": false
@@ -3284,7 +3256,7 @@
       "weight": 1,
       "native": true,
       "researchOnly": true,
-      "date": "2027-01-01T05:00:00.000Z",
+      "date": "2027-01-02T05:00:00.000Z",
       "topic": "Research",
       "importance": 4.9,
       "isFocus": false
@@ -3326,7 +3298,7 @@
       "weight": 1,
       "native": true,
       "researchOnly": true,
-      "date": "2027-01-01T05:00:00.000Z",
+      "date": "2027-01-02T05:00:00.000Z",
       "topic": "Research",
       "importance": 4.800000000000001,
       "isFocus": false
@@ -3340,7 +3312,7 @@
       "weight": 1,
       "native": true,
       "researchOnly": true,
-      "date": "2027-01-01T05:00:00.000Z",
+      "date": "2027-01-02T05:00:00.000Z",
       "topic": "Research",
       "importance": 4.800000000000001,
       "isFocus": false
@@ -3354,7 +3326,7 @@
       "weight": 1,
       "native": true,
       "researchOnly": true,
-      "date": "2027-01-01T05:00:00.000Z",
+      "date": "2027-01-02T05:00:00.000Z",
       "topic": "Research",
       "importance": 4.800000000000001,
       "isFocus": false
@@ -3368,7 +3340,7 @@
       "weight": 1,
       "native": true,
       "researchOnly": true,
-      "date": "2027-01-01T05:00:00.000Z",
+      "date": "2027-01-02T05:00:00.000Z",
       "topic": "Research",
       "importance": 4.800000000000001,
       "isFocus": false
@@ -3382,7 +3354,7 @@
       "weight": 1,
       "native": true,
       "researchOnly": true,
-      "date": "2027-01-01T05:00:00.000Z",
+      "date": "2027-01-02T05:00:00.000Z",
       "topic": "Research",
       "importance": 4.800000000000001,
       "isFocus": false
@@ -3396,7 +3368,7 @@
       "weight": 1,
       "native": true,
       "researchOnly": true,
-      "date": "2027-01-01T05:00:00.000Z",
+      "date": "2027-01-02T05:00:00.000Z",
       "topic": "Research",
       "importance": 4.800000000000001,
       "isFocus": false
@@ -3410,7 +3382,7 @@
       "weight": 1,
       "native": true,
       "researchOnly": true,
-      "date": "2027-01-01T05:00:00.000Z",
+      "date": "2027-01-02T05:00:00.000Z",
       "topic": "Research",
       "importance": 4.800000000000001,
       "isFocus": false
@@ -3424,7 +3396,7 @@
       "weight": 1,
       "native": true,
       "researchOnly": true,
-      "date": "2027-01-01T05:00:00.000Z",
+      "date": "2027-01-02T05:00:00.000Z",
       "topic": "Research",
       "importance": 4.800000000000001,
       "isFocus": false
@@ -3551,20 +3523,6 @@
       "native": true,
       "researchOnly": false,
       "date": "2026-12-22T23:49:26.000Z",
-      "topic": "Open Source",
-      "importance": 4.5,
-      "isFocus": false
-    },
-    {
-      "title": "datasette-import-from-url 0.1a1",
-      "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
-      "summary": "<p><strong>Release:</strong> <a href= https://github.com/datasette/datasette-import-from-url/releases/tag/0.1a1 >datasette-import-from-url 0.1a1</a></p> <p>The other of the two new plugins demonstrated in <a href= https://simonwillison.net/2026/Dec/18/search-open-data-portals/ >today's advent…",
-      "source": "Simon Willison",
-      "feedTopic": "Open Source",
-      "weight": 2,
-      "native": true,
-      "researchOnly": false,
-      "date": "2026-12-18T19:58:31.000Z",
       "topic": "Open Source",
       "importance": 4.5,
       "isFocus": false
