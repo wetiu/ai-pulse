@@ -5,7 +5,7 @@
   <link>https://wetiu.github.io/ai-pulse/</link>
   <atom:link href="https://wetiu.github.io/ai-pulse/feed.xml" rel="self" type="application/rss+xml" />
   <description>Important AI news for builders - game dev, web dev, app dev, art &amp; creative, and the AI business.</description>
-  <lastBuildDate>Sat, 02 Jan 2027 06:07:41 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 02 Jan 2027 13:40:25 GMT</lastBuildDate>
   <item>
     <title>SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic</title>
     <link>https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/</link>
@@ -93,6 +93,14 @@
     <pubDate>Tue, 22 Dec 2026 16:45:34 GMT</pubDate>
     <category>AI Business</category>
     <description>Beijing Moonshot AI Technology Co. Ltd. today announced the launch of Kimi K3.2 Flash, the company’s first smaller, high-efficiency model designed for speed and cost for everyday tasks. Across the industry, Flash models are comparatively smaller and designed as a good fit for high-volume tasks such…</description>
+  </item>
+  <item>
+    <title>Developers keep rubber-stamping requests from AI agents, so Google Deepmind is automating the checks</title>
+    <link>https://the-decoder.com/developers-keep-rubber-stamping-requests-from-ai-agents-so-google-is-automating-the-checks/</link>
+    <guid isPermaLink="true">https://the-decoder.com/developers-keep-rubber-stamping-requests-from-ai-agents-so-google-is-automating-the-checks/</guid>
+    <pubDate>Sat, 02 Jan 2027 13:14:11 GMT</pubDate>
+    <category>AI Business</category>
+    <description>Google Deepmind&#39;s new Security Oversight Agent combines fixed rules with a language model to review potentially risky actions before AI agents take them. In one week at Google, it reviewed more than 30 million actions. Rules alone handled about two-thirds of them. The article Developers keep…</description>
   </item>
   <item>
     <title>Nvidia’s biggest startup bets since 2023, from AI labs to robots</title>
@@ -319,6 +327,14 @@
     <description>&lt;p&gt;&lt;strong&gt;&lt;a href= https://datasette.io/videos/day-20-datasette-lite-web-component &gt;The &amp;lt;datasette-lite&amp;gt; Web Component (Datasette Advent Day 20)&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt; &lt;a href= https://lite.datasette.io/ &gt;Datasette Lite&lt;/a&gt; runs Datasette entirely in your web browser using Pyodide and WebAssembly…</description>
   </item>
   <item>
+    <title>Why AI isn&#39;t out to take over the world, according to a Google Deepmind researcher</title>
+    <link>https://the-decoder.com/why-ai-isnt-out-to-take-over-the-world-according-to-a-google-deepmind-researcher/</link>
+    <guid isPermaLink="true">https://the-decoder.com/why-ai-isnt-out-to-take-over-the-world-according-to-a-google-deepmind-researcher/</guid>
+    <pubDate>Sat, 02 Jan 2027 09:46:41 GMT</pubDate>
+    <category>AI Business</category>
+    <description>Google Deepmind&#39;s Sébastien Krier argues that we should treat AI as a resource we can control rather than a rival species. Instead of trying to read a black box&#39;s mind, we could manage AI risks by applying familiar engineering principles: divide responsibilities, restrict access, and monitor what…</description>
+  </item>
+  <item>
     <title>Anthropic discloses a second Claude data leak involving fraud detection vendor Sift</title>
     <link>https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/</link>
     <guid isPermaLink="true">https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/</guid>
@@ -364,7 +380,7 @@
     <guid isPermaLink="true">https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging</guid>
     <pubDate>Thu, 31 Dec 2026 08:00:01 GMT</pubDate>
     <category>AI Business</category>
-    <description>Article URL: https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging Comments URL: https://news.ycombinator.com/item?id=51129875 Points: 194 # Comments: 103</description>
+    <description>Article URL: https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging Comments URL: https://news.ycombinator.com/item?id=51129875 Points: 195 # Comments: 103</description>
   </item>
   <item>
     <title>Google pulls yet another Pixel AI feature that it hyped at launch</title>
@@ -429,14 +445,6 @@
     <pubDate>Thu, 31 Dec 2026 18:30:00 GMT</pubDate>
     <category>AI Business</category>
     <description>From Apple&#39;s repeatedly delayed Siri AI to OpenAI&#39;s messy super app launch, here&#39;s a look at the AI projects that shut down or missed expectations.</description>
-  </item>
-  <item>
-    <title>Washington&#39;s latest encryption warning names the algorithms companies should replace first</title>
-    <link>https://the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first/</link>
-    <guid isPermaLink="true">https://the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first/</guid>
-    <pubDate>Thu, 31 Dec 2026 09:55:57 GMT</pubDate>
-    <category>AI Business</category>
-    <description>Five US agencies, including the NSA, CISA, and NIST, have named the cryptographic algorithms companies should replace first as they move to post-quantum cryptography. Alongside particularly vulnerable algorithms like DSA, the agencies want companies to phase out P-256 and Ed25519 quickly.…</description>
   </item>
   <item>
     <title>Auto Routing is now available on AI Gateway</title>
@@ -533,14 +541,6 @@
     <pubDate>Tue, 22 Dec 2026 23:26:22 GMT</pubDate>
     <category>Models &amp; Labs</category>
     <description>Zuora moved its on-call incident-triage agent from Claude Sonnet 4.5 to the open-weight Qwen3.6-27B model using only production traces. With Amazon Bedrock AgentCore optimization and Amazon SageMaker AI multi-turn reinforcement learning, Zuora raised P2 incident recall from 45.3% to 93.3% on live…</description>
-  </item>
-  <item>
-    <title>AINews Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod</title>
-    <link>https://latent.space/p/ainews-gpt-live-1-2/</link>
-    <guid isPermaLink="true">https://latent.space/p/ainews-gpt-live-1-2/</guid>
-    <pubDate>Sat, 19 Dec 2026 06:17:33 GMT</pubDate>
-    <category>Models &amp; Labs</category>
-    <description>December 18, 2026 — OpenAI, Google and Thinking Machines released three live interaction models in three days.</description>
   </item>
   <item>
     <title>Car Dealers Learn AI Agents Drive Hard Bargains</title>
